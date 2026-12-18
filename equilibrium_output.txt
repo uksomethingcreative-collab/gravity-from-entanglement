@@ -1,0 +1,17 @@
+L=16: excitation energy 2.1983, sum of local energy changes 2.1983, fraction within r<=1: 0.98, r<=3: 1.00 (18s)
+ R  offset d | sites | dS_B = d<K_B> (exact) | local prediction 2pi sum beta deps | ratio
+ 2  0        |   33  | 15.0909                | 12.7327                             | 1.185
+ 2  1        |   33  | 11.2338                | 9.3035                             | 1.207
+ 3  0        |  123  | 22.1194                | 20.6349                             | 1.072
+ 3  1        |  123  | 18.4947                | 18.4008                             | 1.005
+ 3  2        |  123  | 12.4680                | 11.7146                             | 1.064
+ 4  0        |  257  | 28.8563                | 26.7079                             | 1.080
+ 4  1        |  257  | 25.6697                | 24.9584                             | 1.029
+ 4  2        |  257  | 20.0882                | 19.7120                             | 1.019
+/home/claude/quantum-gravity/equilibrium.py:32: RuntimeWarning: divide by zero encountered in divide
+  eps=np.log((nu+.5)/(nu-.5))
+/home/claude/quantum-gravity/equilibrium.py:32: RuntimeWarning: invalid value encountered in log
+  eps=np.log((nu+.5)/(nu-.5))
+ 5  0        |  515  | nan                | 33.9167                             | nan
+ 5  1        |  515  | nan                | 32.5284                             | nan
+ 5  2        |  515  | nan                | 28.3638                             | nan

@@ -1,0 +1,5 @@
+region size  2 lattice spacings: waves at that scale travel at 0.9003 c (Lorentz symmetry broken by 1.0e-01)
+region size  3 lattice spacings: waves at that scale travel at 0.9549 c (Lorentz symmetry broken by 4.5e-02)
+region size  4 lattice spacings: waves at that scale travel at 0.9745 c (Lorentz symmetry broken by 2.6e-02)
+region size  8 lattice spacings: waves at that scale travel at 0.9936 c (Lorentz symmetry broken by 6.4e-03)
+region size 16 lattice spacings: waves at that scale travel at 0.9984 c (Lorentz symmetry broken by 1.6e-03)

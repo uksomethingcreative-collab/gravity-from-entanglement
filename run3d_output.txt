@@ -1,0 +1,8 @@
+L=16 (4096 oscillators), massless field, fixed edges; baseline bond MI 0.0287 (18s)
+defect 0.05: bond stretch [6.01e-04 1.31e-04 3.87e-05 1.34e-05 4.61e-06] | log-log slope -3.69
+defect 0.10: bond stretch [1.19e-03 2.58e-04 7.65e-05 2.65e-05 9.11e-06] | log-log slope -3.69
+defect 0.20: bond stretch [2.32e-03 5.05e-04 1.50e-04 5.18e-05 1.78e-05] | log-log slope -3.70
+linearity (stretch ratio 0.2/0.1 and 0.1/0.05 at r=1.5): 1.96 1.98 (gravity: 2.00)
+additivity at bond r=1: A 8.769e-05 + B 8.557e-05 = 1.733e-04 vs both 1.732e-04 (ratio 1.000)
+additivity at bond r=2: A 4.786e-05 + B 4.640e-05 = 9.425e-05 vs both 9.422e-05 (ratio 1.000)
+additivity at bond r=3: A 2.398e-05 + B 2.308e-05 = 4.706e-05 vs both 4.704e-05 (ratio 1.000)

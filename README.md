@@ -1,0 +1,10 @@
+# Gravity from entanglement: tests of a "breathing whole" picture
+
+Numerical and analytic tests of whether gravity can grow out of entanglement held in balance: tabletop gravity-mediated
+entanglement, a lattice toy of space from mutual information, entanglement equilibrium (Jacobson), the clock part of gravity
+(PPN gamma), heavy fields and vacuum shifts. Results, sources and limits are in [NOTE.md](NOTE.md).
+
+Idea and direction: Josh Butler. Calculations and code: Claude (Anthropic). Everything positive here reproduces known physics in an
+explicit toy; the open question (why the balance holds) is stated in the note.
+
+Python 3, numpy, scipy, sympy. Each script runs standalone; outputs in `*_output.txt`.

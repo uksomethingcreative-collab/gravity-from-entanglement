@@ -1,0 +1,7 @@
+Bose et al. benchmark: m = 1e-14 kg, superposition dx = 250 um, closest approach 200 um, tau = 2.5 s
+m 1e-14 kg dx 250 um dmin 200 um tau 2.5 s | max branch phase 0.791 rad, entangling phase 0.314 rad | clock picture identical: True | concurrence (quantum clocks) 0.156 | clock lag in closest branch 9.3e-38 s (3.7e-38 of tau)
+m 1e-14 kg dx 250 um dmin 200 um tau 1.0 s | max branch phase 0.316 rad, entangling phase 0.126 rad | clock picture identical: True | concurrence (quantum clocks) 0.063 | clock lag in closest branch 3.7e-38 s (3.7e-38 of tau)
+m 1e-15 kg dx 100 um dmin  50 um tau 1.0 s | max branch phase 0.013 rad, entangling phase 0.007 rad | clock picture identical: True | concurrence (quantum clocks) 0.003 | clock lag in closest branch 1.5e-38 s (1.5e-38 of tau)
+m 1e-15 kg dx  20 um dmin  20 um tau 1.0 s | max branch phase 0.032 rad, entangling phase 0.011 rad | clock picture identical: True | concurrence (quantum clocks) 0.005 | clock lag in closest branch 3.7e-38 s (3.7e-38 of tau)
+
+Classical (mean-field) clocks: each mass sees the AVERAGE of the other's branches -> phases factorise -> concurrence 0 exactly.

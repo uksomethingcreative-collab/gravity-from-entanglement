@@ -1,0 +1,4 @@
+(recorded from the run on 2026-12-18; takes ~7 minutes)
+2D, 64x64: stretch [1.4e-02 7.8e-03 5.0e-03 3.5e-03 2.6e-03 2.0e-03 1.6e-03 1.3e-03 1.0e-03 8.4e-04 6.9e-04] | slope -1.49 (outer local slope ~ -1.9)
+3D, 20^3: stretch [1.2e-03 2.8e-04 8.8e-05 3.5e-05 1.5e-05] | slope -3.37 (outer local slopes -3.7, -4.2)
+squared correlator <x0 xr>^2 at r=2..6, log-log slope: -4.74

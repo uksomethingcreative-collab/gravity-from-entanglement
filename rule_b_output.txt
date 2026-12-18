@@ -1,0 +1,8 @@
+coherent lump: energy 2.1983 (sum of local energy 2.1983); covariance unchanged -> delta S = 0 for every region
+ R d | delta S (entanglement) | delta<K> (modular energy) | local 2 pi sum beta deps | ratio
+ 3 0 | 0 (exact)              | 22.1261                    | 19.9632                   | 1.108
+ 3 1 | 0 (exact)              | 18.5036                    | 17.7336                   | 1.043
+ 3 2 | 0 (exact)              | 12.4918                    | 11.0769                   | 1.128
+ 4 0 | 0 (exact)              | 28.8598                    | 26.1768                   | 1.102
+ 4 1 | 0 (exact)              | 25.6739                    | 24.4288                   | 1.051
+ 4 2 | 0 (exact)              | 20.0957                    | 19.1892                   | 1.047

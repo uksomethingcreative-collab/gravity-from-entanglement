@@ -1,0 +1,6 @@
+Rule A: psi = constant (rescaling)             dA|_V = +0.0000  (= 0.0000 x lap psi x R^4)
+Rule A: psi = x^2 (curves space, lap psi=2)    dA|_V = +3.3510  (= 1.6755 x lap psi x R^4)
+Rule A: psi = x^2+y^2+z^2 (lap psi=6)          dA|_V = +10.0531  (= 1.6755 x lap psi x R^4)
+Rule A: psi = -(x^2) (lap psi=-2)              dA|_V = -3.3510  (= 1.6755 x lap psi x R^4)
+  -> dA|_V = (8 pi/15) R^4 lap(psi): any lap(psi) > 0 (negative spatial curvature) raises area entanglement at fixed volume,
+     without limit and with no matter needed. Flat space is not a maximum: 'maximise entanglement' runs away.

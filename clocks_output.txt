@@ -1,0 +1,7 @@
+G_00 = 2*Derivative(Psi(x, y, z), (x, 2)) + 2*Derivative(Psi(x, y, z), (y, 2)) + 2*Derivative(Psi(x, y, z), (z, 2))
+G_xx = Derivative(Phi(x, y, z), (y, 2)) + Derivative(Phi(x, y, z), (z, 2)) - Derivative(Psi(x, y, z), (y, 2)) - Derivative(Psi(x, y, z), (z, 2))
+G_xy = -Derivative(Phi(x, y, z), x, y) + Derivative(Psi(x, y, z), x, y)
+
+Balance at rest only: G_00 = 8 pi G rho fixes Psi (bending of space); Phi (clocks, falling) is left free -> gamma = Psi/Phi undetermined.
+Balance in every frame: G_ij = 0 outside/inside a static dust source -> off-diagonal d_x d_y (Phi - Psi) = 0 and trace -> Phi = Psi
+(fields vanishing at infinity) -> gamma = 1 exactly, as Cassini requires (gamma - 1 = (2.1 +/- 2.3)e-5).

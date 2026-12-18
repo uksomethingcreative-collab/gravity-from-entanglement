@@ -1,0 +1,5 @@
+m=0.00 (Compton length inf): R=2 (mR=0.00): ratio 1.185  R=3 (mR=0.00): ratio 1.072  R=4 (mR=0.00): ratio 1.033 | eta 0.0287 -> G = 8.72 (18s)
+m=0.10 (Compton length 10.0): R=2 (mR=0.20): ratio 1.190  R=3 (mR=0.31): ratio 1.075  R=4 (mR=0.39): ratio 1.034 | eta 0.0284 -> G = 8.80 (18s)
+m=0.25 (Compton length 4.0): R=2 (mR=0.50): ratio 1.213  R=3 (mR=0.77): ratio 1.090  R=4 (mR=0.99): ratio 1.039 | eta 0.0272 -> G = 9.20 (18s)
+m=0.50 (Compton length 2.0): R=2 (mR=0.99): ratio 1.264  R=3 (mR=1.54): ratio 1.125  R=4 (mR=1.97): ratio 1.047 | eta 0.0240 -> G = 10.41 (18s)
+m=1.00 (Compton length 1.0): R=2 (mR=1.99): ratio 1.337  R=3 (mR=3.09): ratio 1.185  R=4 (mR=3.94): ratio 1.027 | eta 0.0171 -> G = 14.61 (18s)
