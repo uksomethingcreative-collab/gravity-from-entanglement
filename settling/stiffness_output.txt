@@ -1,0 +1,6 @@
+L=10 periodic, m0=0.2: E0(flat) = 1198.3106
+k=0.628: second variation per site +2.41663  (/k^2 = +6.1214)
+k=1.257: second variation per site +2.50066  (/k^2 = +1.5836)
+k=1.885: second variation per site +2.59881  (/k^2 = +0.7314)
+k=2.513: second variation per site +2.67444  (/k^2 = +0.4234)
+k=3.142: second variation per site +5.40483  (/k^2 = +0.5476)

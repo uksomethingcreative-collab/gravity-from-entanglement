@@ -1,0 +1,4 @@
+fit: second variation = a + b k^2 with a = 2.421 (flat 'vacuum-energy' cost), b = 0.0426 (bending stiffness)
+range of the induced gravity (screening length) sqrt(b/a) = 0.133 lattice spacings
+ratio a/b = 57 : the cosmological-constant-like term beats the gravity-like term at every scale above ~0.13 spacings
+(k = pi point excluded: cos at the Nyquist wavenumber has mean square 1, not 1/2; 5.405/2 = 2.70 fits the trend)
