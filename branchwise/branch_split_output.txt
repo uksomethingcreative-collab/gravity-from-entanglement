@@ -1,0 +1,6 @@
+                       d<K_A>     dS_A
+branch 1 (in A)        8.7475   -0.0267
+branch 2 (in B)        0.0000    0.0000
+superposition          4.3745    0.6578
+average of branches    4.3738   -0.0133
+excess in sup over branch average: d<K> 7.5e-04,  dS 0.6711  (ln 2 = 0.6931)
