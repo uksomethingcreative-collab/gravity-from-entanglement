@@ -1,0 +1,8 @@
+T1 BMV entangling phase: law = Newton per branch (branch_bmv.py: ratio 1.02); tendency = 0 exactly
+T2 Page-Geilker (coin puts B left or right, decoheres): field on probe
+   law: follows the realised position (kick 2.0 or -1.0)
+   tendency, no collapse: average kick 0.50 every run -> contradicts the 1981 result (field followed the realised position)
+   tendency + collapse: follows the realised position -> passes
+T3 signalling: Bob's probe distribution, Alice measures Z vs X
+   law:                 difference (total variation) 0.0e+00 -> no signal
+   tendency + collapse: difference 0.391 -> Bob guesses Alice's choice right 69.6% per run; ~28 runs for 99% confidence
