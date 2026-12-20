@@ -41,3 +41,11 @@ Limits and status:
 - The ingredients are known (first law <=> linearised constraints, 1312.7856; Lambda as an integration constant, 1404.2284,
   2008.04805). We did not find them combined before in one explicit model where local balance gives Newton and vacuum energy
   decouples; the literature check was not exhaustive.
+
+## Test 2 on a bigger grid (full_model_big.py, 18^3 = 5832 sites, 17496 regions of radius 2-4)
+- (a) Particle: the profile follows the box's own Newton profile out to r = 8 (psi r/(G E) falls from ~1.05 to ~0.14 against Newton's
+  0.99 to 0.16). Best-fit overall strength 1.09-1.17 x Newton (smoothness weight 1e-2 to 1e-4), with point-by-point ripples of 18-23%.
+  The ~10-15% excess matches the matter side's own first-law excess on the lattice (delta<K> above the local prediction by 2-20% for
+  regions of radius 2-4); the ripples come from un-blurring those lattice imperfections.
+- (b) Vacuum shift: area part d eta = -0.0134 (G shift); remainder 3.9% rms of the area part; its pull is 1.7e-3 of what the vacuum
+  energy would give if it gravitated (2.6e-3 on the 14^3 grid), independent of the smoothness weight.

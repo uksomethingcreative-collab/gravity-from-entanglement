@@ -1,0 +1,18 @@
+L=18 setup 84s, E=2.288
+  region 0 / 17496 (84s)
+  region 3000 / 17496 (85s)
+  region 6000 / 17496 (86s)
+  region 9000 / 17496 (93s)
+  region 12000 / 17496 (101s)
+  region 15000 / 17496 (138s)
+(a) lam 1e-04 psi r/(G E) at r=1..8: [1.112 1.013 1.194 0.45  0.554 0.603 0.383 0.171] | ratio to lattice Newton in same box: [1.13 1.14 1.58 0.7  1.04 1.44 1.28 1.05]
+(a) lam 1e-03 psi r/(G E) at r=1..8: [1.104 1.012 1.171 0.46  0.537 0.576 0.386 0.163] | ratio to lattice Newton in same box: [1.12 1.14 1.55 0.72 1.01 1.37 1.29 1.01]
+(a) lam 1e-02 psi r/(G E) at r=1..8: [1.051 0.99  1.046 0.506 0.483 0.478 0.373 0.14 ] | ratio to lattice Newton in same box: [1.06 1.11 1.38 0.79 0.91 1.14 1.25 0.86]
+    lattice Newton in this box, psi r/(G E): [0.988 0.891 0.756 0.64  0.531 0.419 0.299 0.162]
+(b) lam 1e-04 vacuum: d eta -0.01342, remainder rms 3.9% of area part; pull at centre = 1.72e-03 of 'if it gravitated'
+(b) lam 1e-03 vacuum: d eta -0.01342, remainder rms 3.9% of area part; pull at centre = 1.72e-03 of 'if it gravitated'
+(b) lam 1e-02 vacuum: d eta -0.01342, remainder rms 3.9% of area part; pull at centre = 1.70e-03 of 'if it gravitated'
+total 186s
+lam 1e-04: best-fit strength relative to Newton A = 1.167; point-by-point scatter about A*Newton: rms 0.161 (23% of the mean)
+lam 1e-03: best-fit strength relative to Newton A = 1.155; point-by-point scatter about A*Newton: rms 0.152 (22% of the mean)
+lam 1e-02: best-fit strength relative to Newton A = 1.091; point-by-point scatter about A*Newton: rms 0.112 (18% of the mean)
