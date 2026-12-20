@@ -1,0 +1,8 @@
+(a) thermal mode, Fock truncation 4000
+  n=1e-06     S num 0.0000148155 formula 0.0000148155 | C num 0.0001908686 formula 0.0001908686
+  n=0.001     S num 0.0079082551 formula 0.0079082551 | C num 0.0477786235 formula 0.0477786235
+  n=0.05      S num 0.2010162861 formula 0.2010162861 | C num 0.4866286359 formula 0.4866286359
+  n=0.5       S num 0.9547712524 formula 0.9547712524 | C num 0.9052117206 formula 0.9052117206
+  n=3         S num 2.2493405785 formula 2.2493405785 | C num 0.9931316977 formula 0.9931316977
+  n=20        S num 4.0203257211 formula 4.0203257211 | C num 0.9998016503 formula 0.9998016503
+(b) two coupled oscillators H = (p1^2+p2^2)/2 + (x1^2+x2^2)/2 + g (x1-x2)^2/2, Fock cutoff 60 per mode
