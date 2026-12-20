@@ -3,7 +3,7 @@ Exact d<K_A> = Tr((rho'_A - rho_A) K_A), K_A = -log rho_A of the ground state; l
  - free control (large N) via correlation matrices;
  - ED for Delta = 0 (must match control at the same N) and interacting Delta.
 Fermion creation via Jordan-Wigner: c_j^dag = prod_{k<j}(-2 S^z_k) S^+_j. XX part (S+S- + h.c.)/2 = hopping +1/2: dispersion cos k,
-filled for cos k < 0; packet carrier k = pi/2 - q (empty side); c^dag on filled modes vanishes, so O|0> is automatically projected."""
+filled for cos k < 0; packet carrier k = pi/2 - q (empty side); c^dag on filled modes vanishes, so at Delta = 0 O|0> is automatically projected (not exactly for Delta != 0; irrelevant to the test, which is linear in rho_1)."""
 import numpy as np, scipy.sparse as sp, scipy.sparse.linalg as spl, sys
 def beta_w(N,l):
     x=np.arange(N)+1.0; L=N+1.0; lA=l+0.5

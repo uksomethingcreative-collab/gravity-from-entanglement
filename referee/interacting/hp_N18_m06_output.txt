@@ -1,0 +1,20 @@
+N=18 Delta=-0.60  E0(Sz=0)=-4.608098136777  E0(Sz=1)=-4.579903272589  gap(Sz=0)=0.0963
+  refine it 0  |H psi - E psi| = 3.74e-15
+  refine it 1  |H psi - E psi| = 6.69e-27
+  refine it 2  |H psi - E psi| = 6.27e-39
+  refine it 3  |H psi - E psi| = 7.05e-51
+  refine it 4  |H psi - E psi| = 1.5e-59
+  l=5  v=0.5675  local 8.27423 | exact(hp) 8.02183 ratio 0.9695 | floor1e-12 0.9607 1e-14 0.9656 1e-16 0.9682 | weight on w<1e-12: 1.279e-02, min w 1.3e-21
+     tiny modes (w, d_i) largest |d|: [('3.2e-13', '5.2e-03'), ('2.3e-15', '3.8e-03'), ('6.8e-17', '1.3e-03'), ('4.0e-18', '1.2e-03')]
+  l=6  v=0.5675  local 9.68434 | exact(hp) 9.43119 ratio 0.9739 | floor1e-12 0.9468 1e-14 0.9587 1e-16 0.9655 | weight on w<1e-12: 3.502e-02, min w 3.7e-32
+     tiny modes (w, d_i) largest |d|: [('9.8e-14', '6.8e-03'), ('3.7e-15', '4.4e-03'), ('7.1e-18', '4.0e-03'), ('5.9e-13', '3.7e-03')]
+  l=7  v=0.5675  local 11.18883 | exact(hp) 10.95190 ratio 0.9788 | floor1e-12 0.9291 1e-14 0.9452 1e-16 0.9566 | weight on w<1e-12: 4.737e-02, min w 5.2e-38
+     tiny modes (w, d_i) largest |d|: [('5.2e-13', '7.1e-03'), ('1.3e-14', '5.2e-03'), ('9.5e-19', '3.6e-03'), ('7.3e-17', '3.2e-03')]
+  l=8  v=0.5675  local 12.75839 | exact(hp) 12.54131 ratio 0.9830 | floor1e-12 0.9055 1e-14 0.9267 1e-16 0.9426 | weight on w<1e-12: 8.147e-02, min w 9.4e-42
+     tiny modes (w, d_i) largest |d|: [('8.1e-14', '1.3e-02'), ('4.7e-13', '6.5e-03'), ('3.4e-13', '5.8e-03'), ('6.3e-13', '4.9e-03')]
+  l=9  v=0.5675  local 14.56633 | exact(hp) 14.48257 ratio 0.9942 | floor1e-12 0.8777 1e-14 0.9090 1e-16 0.9277 | weight on w<1e-12: 1.160e-01, min w 1.6e-50
+     tiny modes (w, d_i) largest |d|: [('1.3e-13', '2.2e-02'), ('1.5e-14', '2.2e-02'), ('5.8e-16', '5.3e-03'), ('2.4e-17', '4.1e-03')]
+
+real	1m48.510s
+user	1m48.081s
+sys	0m0.142s

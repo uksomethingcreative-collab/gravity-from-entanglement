@@ -30,3 +30,37 @@ Interactions do not visibly break the local balance at these sizes: for moderate
 
 ## Known
 The lattice Bisognano-Wichmann form for interacting critical chains has been studied before (e.g. Giudici, Mendes-Santos, Calabrese & Dalmonte 2018, XXZ via BW; Mendes-Santos et al. 2019, corrections). Not yet checked in detail. Our first-law test with a particle probe is consistent with that work, so expect this to be known-type.
+
+# Referee check (referee/interacting/REPORT.md); corrections supersede the tables above
+**Confirmed**
+- Setup: XXZ convention, v (Giudici et al., Eq. 28), Jordan-Wigner construction.
+- The boundary-interval beta (Cardy-Tonni 1608.01283, Eq. 42).
+- The ED code, against the free method.
+
+**Wording.** This is a test of the operator (BW) form of K on a particle state, not of the first law; the state change is O(1).
+
+**Precision (high).** The floor scan gives lower bounds, not converged values: on near-pure modes d_i >= 0, so flooring only lowers the result. The real limit is Schmidt values below about 1e-16, which cannot be stored next to values of order 1; up to 12% of the change sits on such modes, some down to 1e-50. The referee refined the ground states to 60-90 digits:
+
+| Delta | N | l | ratio (high precision) |
+|---|---|---|---|
+| -0.6 | 16 | 5 / 6 / 7 / 8 | 0.970 / 0.975 / 0.982 / 0.995 |
+| -0.6 | 18 | 5-9 | 0.970 -> 0.994 |
+| -0.3 | 16 | 5-8 | about 1.01 |
+| +0.3 | 16 | 5-8 | 1.02-1.03 |
+| +0.6 | 16 | 5-8 | 1.03-1.04 |
+| free, N = 400 | | 10 / 20 / 40 / 80 / 160 | 1.016 / 1.009 / 1.0065 / 1.0057 / 1.0052 |
+
+- The free collapse at l >= 40 was the 1e-15 clip, not physics. The earlier 1.002 at l = 20 was contaminated; the true value is 1.009.
+- Strong attraction is NOT 3-7% low: it rises toward 1 with l. At fixed l the ratio falls slowly with N, so the large-l limit is still open.
+
+**Offsets (medium).** Moving the cut by half a site changes the ratio by 10-20% at l = 6-8 and by 5% at l = 20. Agreement at the 2-4% level at these sizes is therefore weak evidence; only trends with l are informative.
+
+**Revised reading.** Across -0.6 <= Delta <= 0.6, the operator BW form holds to within a few per cent, the same as the free control, and the attractive case approaches 1 as l grows. 'Interactions do not break the local balance' is an interpretation, within the cut-offset ambiguity, not a measured difference.
+
+**Literature**
+- Giudici, Mendes-Santos, Calabrese & Dalmonte 1807.01322: XXZ, about 2% errors that shrink with L.
+- Mendes-Santos, Giudici, Dalmonte & Rajabpour 1906.00471 (PRB 100, 155122): Delta = 0, 0.5, 0.9.
+- Zhang et al. 2003.00315: XX and Ising chains.
+- The conclusion is known. The particle-probe test on the attractive side was not found in the literature, but it adds little.
+
+**Next, if pursued.** Larger l at fixed l/N (DMRG, or refined ED at N = 20-22), fitting an effective cut offset or velocity for each Delta.

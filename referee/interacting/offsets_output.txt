@@ -1,0 +1,20 @@
+N= 16 l= 6  x=j+1.0 Leff=N+1 lA=l+0.5  ratio 1.0203
+N= 16 l= 6  x=j+1.0 Leff=N+1 lA=l+0.0  ratio 1.2302
+N= 16 l= 6  x=j+1.0 Leff=N+1 lA=l+1.0  ratio 0.8689
+N= 16 l= 6  x=j+0.5 Leff=N+0 lA=l+0.5  ratio 0.8954
+N= 16 l= 6  x=j+1.0 Leff=N+0 lA=l+0.5  ratio 1.0060
+N= 16 l= 8  x=j+1.0 Leff=N+1 lA=l+0.5  ratio 1.0216
+N= 16 l= 8  x=j+1.0 Leff=N+1 lA=l+0.0  ratio 1.1873
+N= 16 l= 8  x=j+1.0 Leff=N+1 lA=l+1.0  ratio 0.8898
+N= 16 l= 8  x=j+0.5 Leff=N+0 lA=l+0.5  ratio 0.9032
+N= 16 l= 8  x=j+1.0 Leff=N+0 lA=l+0.5  ratio 0.9926
+N=400 l=10  x=j+1.0 Leff=N+1 lA=l+0.5  ratio 1.0160
+N=400 l=10  x=j+1.0 Leff=N+1 lA=l+0.0  ratio 1.1177
+N=400 l=10  x=j+1.0 Leff=N+1 lA=l+1.0  ratio 0.9329
+N=400 l=10  x=j+0.5 Leff=N+0 lA=l+0.5  ratio 0.9505
+N=400 l=10  x=j+1.0 Leff=N+0 lA=l+0.5  ratio 1.0160
+N=400 l=20  x=j+1.0 Leff=N+1 lA=l+0.5  ratio 1.0024
+N=400 l=20  x=j+1.0 Leff=N+1 lA=l+0.0  ratio 1.0492
+N=400 l=20  x=j+1.0 Leff=N+1 lA=l+1.0  ratio 0.9601
+N=400 l=20  x=j+0.5 Leff=N+0 lA=l+0.5  ratio 0.9691
+N=400 l=20  x=j+1.0 Leff=N+0 lA=l+0.5  ratio 1.0024

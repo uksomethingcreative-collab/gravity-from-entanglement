@@ -1,0 +1,20 @@
+N=16 Delta=+0.00  E0(Sz=0)=-4.918975723730  E0(Sz=1)=-4.826707364266  gap(Sz=0)=0.1845
+  l=5  v=1.0000  local 6.75491 | exact(hp) 6.91608 ratio 1.0239 | floor1e-12 1.0239 1e-14 1.0239 1e-16 1.0239 | weight on w<1e-12: 2.650e-08, min w 6.5e-16
+  l=6  v=1.0000  local 7.72776 | exact(hp) 7.88499 ratio 1.0203 | floor1e-12 1.0203 1e-14 1.0203 1e-16 1.0203 | weight on w<1e-12: 2.007e-06, min w 1.0e-23
+  l=7  v=1.0000  local 8.85645 | exact(hp) 9.03675 ratio 1.0204 | floor1e-12 1.0204 1e-14 1.0204 1e-16 1.0204 | weight on w<1e-12: 1.520e-05, min w 3.0e-33
+  l=8  v=1.0000  local 10.03345 | exact(hp) 10.25022 ratio 1.0216 | floor1e-12 1.0193 1e-14 1.0216 1e-16 1.0216 | weight on w<1e-12: 1.578e-02, min w 4.0e-46
+N=16 Delta=+0.30  E0(Sz=0)=-5.448597798261  E0(Sz=1)=-5.321226633717  gap(Sz=0)=0.2118
+  l=5  v=1.1835  local 6.99376 | exact(hp) 7.20803 ratio 1.0306 | floor1e-12 1.0306 1e-14 1.0306 1e-16 1.0306 | weight on w<1e-12: 6.272e-04, min w 3.2e-14
+  l=6  v=1.1835  local 8.02054 | exact(hp) 8.22998 ratio 1.0261 | floor1e-12 1.0245 1e-14 1.0257 1e-16 1.0260 | weight on w<1e-12: 2.458e-03, min w 4.9e-21
+  l=7  v=1.1835  local 9.20962 | exact(hp) 9.43766 ratio 1.0248 | floor1e-12 1.0205 1e-14 1.0224 1e-16 1.0238 | weight on w<1e-12: 4.458e-03, min w 2.2e-29
+  l=8  v=1.1835  local 10.43961 | exact(hp) 10.69865 ratio 1.0248 | floor1e-12 1.0146 1e-14 1.0201 1e-16 1.0219 | weight on w<1e-12: 2.057e-02, min w 1.9e-39
+N=16 Delta=+0.60  E0(Sz=0)=-6.038373903278  E0(Sz=1)=-5.873325678807  gap(Sz=0)=0.2273
+  l=5  v=1.3552  local 7.44252 | exact(hp) 7.72773 ratio 1.0383 | floor1e-12 1.0383 1e-14 1.0383 1e-16 1.0383 | weight on w<1e-12: 4.025e-04, min w 6.4e-13
+  l=6  v=1.3552  local 8.59057 | exact(hp) 8.87091 ratio 1.0326 | floor1e-12 1.0284 1e-14 1.0317 1e-16 1.0325 | weight on w<1e-12: 8.590e-03, min w 5.3e-19
+  l=7  v=1.3552  local 9.90903 | exact(hp) 10.20558 ratio 1.0299 | floor1e-12 1.0172 1e-14 1.0232 1e-16 1.0276 | weight on w<1e-12: 1.812e-02, min w 1.6e-26
+  l=8  v=1.3552  local 11.27121 | exact(hp) 11.59504 ratio 1.0287 | floor1e-12 1.0038 1e-14 1.0152 1e-16 1.0203 | weight on w<1e-12: 3.776e-02, min w 6.4e-36
+N=16 Delta=-0.30  E0(Sz=0)=-4.456374043472  E0(Sz=1)=-4.396174716220  gap(Sz=0)=0.1498
+  l=5  v=0.7990  local 6.95543 | exact(hp) 7.04517 ratio 1.0129 | floor1e-12 1.0119 1e-14 1.0127 1e-16 1.0129 | weight on w<1e-12: 1.968e-03, min w 3.0e-18
+  l=6  v=0.7990  local 8.00762 | exact(hp) 8.09961 ratio 1.0115 | floor1e-12 1.0074 1e-14 1.0094 1e-16 1.0107 | weight on w<1e-12: 5.630e-03, min w 2.2e-27
+  l=7  v=0.7990  local 9.20829 | exact(hp) 9.33269 ratio 1.0135 | floor1e-12 1.0044 1e-14 1.0078 1e-16 1.0102 | weight on w<1e-12: 7.175e-03, min w 6.6e-37
+  l=8  v=0.7990  local 10.47899 | exact(hp) 10.65897 ratio 1.0172 | floor1e-12 0.9994 1e-14 1.0060 1e-16 1.0095 | weight on w<1e-12: 2.197e-02, min w 1.1e-43

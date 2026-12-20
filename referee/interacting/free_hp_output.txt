@@ -1,0 +1,9 @@
+N=400 l=20 dps=120  exact(hp) 17.86494  local 17.70828  ratio 1.0088   (double code: exact 17.7514 ratio 1.0024)  min(z,1-z)=8.68e-28
+N=400 l=40 dps=120  exact(hp) 35.89749  local 35.66496  ratio 1.0065   (double code: exact 30.8603 ratio 0.8653)  min(z,1-z)=2.67e-58
+N=400 l=80 dps=120  exact(hp) 73.13910  local 72.72776  ratio 1.0057   (double code: exact 34.2445 ratio 0.4709)  min(z,1-z)=4.11e-122
+N=400 l=80 dps=200  exact(hp) 73.13910  local 72.72776  ratio 1.0057   (double code: exact 34.2445 ratio 0.4709)  min(z,1-z)=4.83e-122
+N=400 l=160 dps=400  exact(hp) 159.16948  local 158.34005  ratio 1.0052   (double code: exact 34.4676 ratio 0.2177)  min(z,1-z)=1.49e-274
+
+real	0m52.011s
+user	0m51.758s
+sys	0m0.135s
