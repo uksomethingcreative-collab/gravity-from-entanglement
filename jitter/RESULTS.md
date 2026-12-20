@@ -23,3 +23,35 @@ All of the above is known; running it here validates the code but is not a resul
 ## Possible next corners
 1. **Induced gravity sets the noise level.** If 1/4G comes from matter fields' entanglement (Sakharov / Jacobson species picture, as in settling/), then <K> = A/4G while Var(K) = (C/S)(A/4G). VZ's noise strength alpha would then scale with the matter content's C/S (about 3.6 for a free scalar here) rather than being 1. The caveat is that both numbers depend on the regulator (heat kernel gives 1), so the question is whether any regulator-independent combination survives.
 2. **The Oppenheim link.** The 'balance on averages plus noise' version must satisfy Oppenheim's trade-off (decoherence x diffusion >= bound). Is modular-energy noise of the VZ size enough to satisfy it, and what decoherence does it then imply for BMV-type experiments?
+
+# Step 2: is there a grid-independent combination? (regulators.py, regulators3d.py)
+Same continuum field (massless scalar), different lattice regularisations, each normalised to dispersion k^2 at small k.
+
+**2D, L = 56, disks R = 4-16 (area-law slopes)**
+
+| regulator | S slope | C slope | C/S |
+|---|---|---|---|
+| nearest neighbour | 0.503 | 1.354 | 2.694 |
+| + diagonals (9-point) | 0.443 | 1.191 | 2.690 |
+| 4th-order stencil | 0.559 | 1.463 | 2.620 |
+| NN + mass m^2 = 0.01 (IR change, not a regulator change) | 0.474 | 1.322 | 2.787 |
+
+**3D, L = 20, balls R = 3-6**
+
+| regulator | S at R = 6 | C/S at R = 3 / 4 / 5 / 6 |
+|---|---|---|
+| nearest neighbour | 13.09 | 3.553 / 3.575 / 3.636 / 3.636 |
+| 4th-order stencil | 14.94 | 3.429 / 3.451 / 3.509 / 3.509 |
+| face diagonals | 7.96 | 3.764 / 3.743 / 3.755 / 3.781 |
+
+**Finding.** Changing the grid moves the entropy coefficient, and with it the induced 1/G, by up to 26% in 2D and about 1.9x in 3D. The ratio C/S moves by only about 3% in 2D and about 7% in 3D (3.51-3.78).
+- So across lattice-type (sharp, discrete) cutoffs the jitter-to-gravity ratio is nearly fixed: about 2.6-2.7 in 2D and about 3.5-3.8 in 3D for a free scalar.
+- Smooth heat-kernel regularisation gives 1 (de Boer et al. 1807.07357), as does holographic Einstein gravity.
+
+**Reading (tentative).** If gravity is induced by matter entanglement with a physical, discrete-like cutoff, VZ-type jitter should be enhanced by C/S (about 3.5 for a scalar) relative to VZ's alpha = 1. A smooth or holographic cutoff gives 1. So the jitter strength would carry information about what kind of cutoff space has. VZ's alpha ~ 1 is already under modest pressure from LIGO and the Holometer, and a factor of about 3.5 would push harder.
+
+**Caveats**
+- Small regions (R <= 6 in 3D).
+- Only free scalars; matter content mixes the ratio, which is a weighted average over species.
+- Not yet checked whether this robustness is already known; literature check running.
+- The step from C/S to alpha assumes the VZ framework with G induced entirely by these fields.
