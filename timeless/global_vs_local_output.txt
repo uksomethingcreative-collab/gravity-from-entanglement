@@ -1,0 +1,4 @@
+Poisson (balance at every point): psi(r) r = [0.972 0.859 0.709 0.578 0.453 0.322]  local slopes [-1.18 -1.47 -1.71 -2.09 -2.87]
+whole box only (1 balance)             psi(r)/psi_Poisson(r): [0.2  0.42 0.68 0.91 1.06 0.97] | local slopes [-0.09 -0.29 -0.67 -1.43 -3.36] (0s)
+all balls radius >= 6 (6750 balances)  psi(r)/psi_Poisson(r): [1. 1. 1. 1. 1. 1.] | local slopes [-1.18 -1.47 -1.71 -2.09 -2.87] (157s)
+(smaller radii not run: the radius >= 6 family, balls of one large size centred on every site, already reproduces Poisson exactly)
