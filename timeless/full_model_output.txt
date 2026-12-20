@@ -1,0 +1,14 @@
+setup 15s; particle energy E = 2.288
+balances computed 55s
+   smoothness weight 1e-04: psi*r/(G E) at r=1..5: [1.123 0.935 1.018 0.394 0.294]
+   smoothness weight 1e-03: psi*r/(G E) at r=1..5: [1.11  0.933 1.009 0.39  0.302]
+   smoothness weight 1e-02: psi*r/(G E) at r=1..5: [1.04  0.917 0.934 0.398 0.306]
+(a) particle: psi(r)/psi_Newton(r) at r=1..5: [1.153 1.113 1.495 0.742 0.805]  psi*r/(G E): [1.11  0.933 1.009 0.39  0.302]
+(b) vacuum shift: delta S per ball = -1.1572 (interior mean); area-law part d eta = -0.01311 per unit area per unit dm2 -> absorbed as G shift
+    remainder after area part: interior mean 5.29e-03, rms 5.02e-02 (3.4% of the area part)
+    psi from the balance (per unit dm2) at r=1..5: [0.0431 0.052  0.0488 0.0349 0.0639]
+    psi IF vacuum energy gravitated:               [16.58   15.6313 14.1242 11.9562  8.9908]
+    ratio balance/gravitating at the centre: 2.63e-03
+    smoothness weight 1e-04: ratio at centre 2.64e-03
+    smoothness weight 1e-02: ratio at centre 2.59e-03
+total 60s
