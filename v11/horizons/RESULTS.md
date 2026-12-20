@@ -21,10 +21,10 @@
 
 | case | Gamma |
 |---|---|
-| BMV bead held at Earth's surface (a = g) | ~3e-73 per second |
-| 1 microgram, 1 mm, a = 1e12 g | ~4e-25 per second |
-| Planck mass, 1 mm, a = 1e20 g | ~2e+2 per second |
+| BMV bead held at Earth's surface (a = g) | ~3e-61 per second |
+| 1 microgram, 1 mm, a = 1e12 g | ~4e-14 per second |
+| Planck mass, 1 mm, a = 1e20 g | ~2e+13 per second |
 
-Note that a lab on Earth is not eternally accelerated in flat space, so the a = g row only shows the scale.
+The last row is outside the formula's range (a d/c^2 is about 100, not << 1), so it only shows a trend. A lab on Earth is not eternally accelerated in flat space, so the a = g row only shows the scale.
 
 **Reading under the branch law.** Without a horizon, gentle branches can rejoin. With one, the horizon keeps absorbing the 'which branch' difference, so the split grows the longer it is held. The tree branches for good at horizons, and slowness does not help. This reproduces DSW's mechanism in our framework. The same Rindler thermal state is the one behind the modular (Bisognano-Wichmann) clock we have used throughout.
