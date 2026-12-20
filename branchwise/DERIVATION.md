@@ -25,8 +25,25 @@ Region A (61 sites) on the half-filled fermion chain. Branch 1 has a particle in
    - Decoherence of the geometry branches makes measured fields follow the realised configuration (Page-Geilker).
 5. **Why the published version fails.** Writing the balance with S rather than K builds in a quantity that is not linear in the state, so it cannot be imposed as an operator constraint. The ln-2 excess shows the mismatch concretely.
 
+## Step 3: 'law' implies the operator form (law_implies_branches.py)
+**Definition of law.** The balance <C> = 0 holds for every state the system can be in, not just for the actual state's average.
+
+**Polarisation identity.** For Hermitian C on a complex space V, <psi|C|psi> = 0 for every psi in V implies P_V C P_V = 0. So a law is automatically an operator constraint on the allowed states, and the promotion in Step 2 is no longer an extra assumption.
+
+**Toy.**
+- Branch-correlated states span{|1>|a1*>, |2>|a2*>} satisfy <C> = 0 for every superposition: max 0 over 1000 random states.
+- The 'tendency' state (|1>+|2>)|a_mean>, one shared geometry, is balanced on average (4e-16). Its branches, though, are each off by +-4.37, and they are states the system could be in. So it is not a law.
+
+**The entropy form cannot be a law.** Balance written with S cannot hold for every state of a linear space, because S is not linear (the ln 2 excess). Balance written with K can, as an operator identity.
+
+**Chain of reasoning.** Balance is a law => holds for every state => operator identity (polarisation) => branch-correlated geometry (linearity) => BMV entanglement, Page-Geilker, no signalling. Expectation values => Jacobson's equation.
+
+The remaining assumptions are:
+- the geometry (area) is itself a quantum variable;
+- 'every state' means every state in the physical space, Harlow's code subspace.
+
 ## Caveats
-- The step that promotes the balance to an operator is an assumption: that the balance is a gauge constraint rather than a statistical law. It is motivated by Faulkner et al. but not proven here.
+- Step 3 replaces the bare promotion with one physical premise: the balance is a law (holds for every allowed state), plus a quantum area. The polarisation step itself is elementary maths, and the structure matches Harlow's code-subspace JLMS.
 - The area operator in flat space is not defined in this toy.
 
 ## Literature check (agent report, 20 Dec 2026; mostly abstracts or model summaries of the text)

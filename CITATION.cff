@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gravity from entanglement: tests of a breathing-whole picture"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Butler
+    given-names: Josh
+repository-code: "https://github.com/uksomethingcreative-collab/gravity-from-entanglement"
+abstract: "Lattice and analytic tests of whether gravity can emerge from entanglement held in balance (Jacobson's entanglement equilibrium). Gravity must track modular energy, not entanglement; the balance is a constraint, needs to hold in every frame (PPN gamma = 1), and must hold as a law in every branch of a superposition, which separates it from semiclassical gravity on BMV, Page-Geilker and no-signalling. Positive results reproduce known physics; corrections from an independent check are documented."

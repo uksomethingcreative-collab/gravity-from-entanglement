@@ -1,6 +1,6 @@
 # Gravity from entanglement: tests of a "breathing whole" picture
 
-Josh Butler, with calculations by Claude (Anthropic). Working note, revised 20 December 2026 after an independent referee check and an extended-precision rerun (`timeless/RESULTS.md`, `precision/RESULTS.md`, `referee/`).
+Josh Butler, with calculations by Claude (Anthropic). Version 1.0, 20 December 2026. Revised after an independent referee check and an extended-precision rerun (`timeless/RESULTS.md`, `precision/RESULTS.md`, `referee/`), then extended with a 1D chain (`chain1d/`) and the branch rule (`branchwise/`).
 
 ## Summary
 
@@ -12,6 +12,9 @@ We tested one idea from Josh's book *The Breathing Whole*: that gravity is clock
 3. **The balance is a constraint, not a settled state.** Letting space settle to minimise the field's zero-point energy (Sakharov induced gravity) gives gravity that is screened, with a range of 0.13 lattice spacings, because the vacuum-energy term dominates. This is the cosmological constant problem appearing inside the toy.
 4. **The clock part of gravity needs the balance in every frame.** For a static weak field, balance only for regions at rest fixes the bending of space but leaves the clock part (g₀₀, what makes slow bodies fall) free. Balance for regions in every state of motion forces PPN γ = 1, as Cassini requires.
 5. **BMV tabletop tests.** The gravitational phase equals each mass's own ticking rate times its gravitational clock lag. "Each branch keeps its own clock" predicts entanglement. The rival "one shared clock" versions are excluded or squeezed by data.
+
+6. **On a 1D chain the local balance holds to 0.3–1%** for regions of 10–80 sites (free fermions, `chain1d/`). A classical-style wave with the same energy as a particle changes no region's entanglement, exactly, yet carries the same modular energy. So gravity tracks energy (Section 8).
+7. **The balance has to be a law that holds in every branch.** The local balance cannot tell a particle in two places at once from one in an unknown place. Imposed on averages (Jacobson's semiclassical form), it predicts no BMV entanglement. It also fails Page–Geilker (1981) or, with collapse, allows faster-than-light signalling. Requiring the balance for every allowed state turns it, by the polarisation identity, into an operator constraint. Linearity then gives each branch its own geometry, which reproduces the BMV phase, passes Page–Geilker and allows no signalling. This mirrors known results (JLMS, Harlow) in a flat-space, Jacobson setting. Only experiments decide between this and "classical gravity plus noise" (Section 9).
 
 **Approximate results** (limited by lattice size). Adding the balance rule to the toy makes a particle gravitate with roughly Newton's profile. This works only to the extent that the lattice's modular Hamiltonian is local, and on regions we can afford (radius ≤ 4) it is local only to within 8–30%, depending on the state. Earlier claims of "within a few per cent" were numerical artefacts and are withdrawn (Section 7).
 
@@ -120,6 +123,33 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
 - The excess grows for smoother particles, so it is not a lattice-scale-particle effect. Most likely it is slow convergence of the lattice modular Hamiltonian to the Bisognano–Wichmann form near the region's edge.
 - Larger regions are beyond exact computation here. In the continuum, for conformal fields, the local form is a theorem.
 
+## 8. A 1D chain (`chain1d/`)
+- The massless boson chain has a zero-mode problem, so a half-filled free-fermion chain (a c = 1 conformal field, Fermi velocity 2) is used instead.
+- Exact δ⟨K⟩ against the local (Bisognano–Wichmann) prediction gives ratios of 1.003–1.011 for R = 10–80. At larger R the result collapses, which is the precision limit flagged by the weight on near-pure modes. This confirms that the 3D toy's 8–30% gap came from small regions.
+- **Case 1.** A particle and a local phase-twist "density wave" with the same energy both satisfy the local balance to 0.3%, but the wave leaves every region's entropy exactly unchanged.
+- **Case 2.** A particle superposed between two distant regions and a 50/50 mixture have identical local balances (to 2×10⁻⁴, packet tails). Their A–B mutual information differs: 1.34 ≈ 2 ln 2 for the superposition, against at most ln 2 for the mixture.
+
+## 9. The branch rule (`branchwise/`; details in `branchwise/RESULTS.md` and `DERIVATION.md`)
+- **BMV.** Balance imposed per branch gives the entangling phase to 2% (lattice). Balance on averages gives exactly 0.
+- **Which side splits.** Modular energy splits linearly across branches (to 8×10⁻⁴), while entropy carries an extra 0.67 ≈ ln 2 of "which branch" entanglement. The entropy form therefore cannot be imposed state by state.
+- **Law ⇒ operator.** If the balance holds for every allowed state, the polarisation identity makes it an operator constraint (A/4G + K = const on the physical subspace). Linearity then forces branch-correlated geometry. Its expectation value is Jacobson's equation.
+- **Law against tendency:**
+
+  | | Law | Tendency (averages) |
+  |---|---|---|
+  | BMV | entanglement | none |
+  | Page–Geilker | passes | fails without collapse |
+  | Signalling | none | with collapse, Bob reads Alice's choice 70% per run |
+  | Escape route | — | classical gravity plus noise (Diósi–Penrose, Oppenheim) |
+
+- **What is known.**
+  - The operator relation (JLMS 1512.06431; Harlow 1607.03901), where K is linear and S picks up a Shannon term across area sectors.
+  - Gravitational dressing (Donnelly–Giddings 1607.01025).
+  - The BMV phase from superposed geometries (Christodoulou–Rovelli 1808.05842; Belenchia et al. 1807.07015).
+  - Semiclassical models give none (Struyve 2510.20991).
+  - At weak field the law version is ordinary perturbative quantum gravity.
+- **Possibly new.** The flat-space framing that joins Jacobson's equilibrium, the "law ⇒ operator" step, and BMV / Page–Geilker. No paper found, but the search was not exhaustive.
+
 ## Literature context
 
 - **Entanglement equilibrium:** Jacobson 1505.04753.
@@ -129,13 +159,17 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
 - **Critiques of the unimodular solution to the cosmological constant problem:** Padilla & Saltas, 1409.3573; Carballo-Rubio, Garay & García-Moreno, 2207.08499.
 - **Non-conformal fields:** Casini, Galante & Myers, 1601.00528; Speranza, 1602.01380.
 - **Global constraint with internal clocks:** Singh & Friedrich, 2304.01263.
+- **Operator area / modular Hamiltonian:** Jafferis, Lewkowycz, Maldacena & Suh, 1512.06431; Harlow, 1607.03901.
+- **Semiclassical gravity tests and BMV:** Page & Geilker, PRL 47, 979 (1981); Bose et al., 1707.06050; Marletto & Vedral, 1707.06036; Struyve, 2510.20991; Oppenheim et al., 2203.01982; Kent, 2010.11811 and 2405.20506.
 
 At most, an explicit free-lattice illustration might be new. We found no identical paper, but the search was not exhaustive.
 
 ## Open questions
 
-- Why does the balance hold?
-- Does a sharper test separate "gravity sourced by energy" from "gravity sourced by entanglement"? The next step is a 1D chain, where large regions are affordable and the local form can be checked exactly.
+- Why does the balance hold? Even as a law, it is posited, not explained.
+- **Strong gravity.** Do branch-wise geometries differ from perturbative quantum gravity when the branches' geometries are very different?
+- **Flat space.** A proper area operator, and a statement of JLMS there.
+- **Experiments.** BMV entanglement (supports the law) or unexplained gravitational noise / diffusion (supports classical gravity plus noise).
 
 ## Reproducing
 
