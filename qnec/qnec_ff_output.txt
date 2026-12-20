@@ -1,0 +1,6 @@
+QNEC on a free-fermion ring (N=802). gap = 2pi T_kk - S'' - 6 S'^2 must be >= 0
+ q=0.30 sigma= 8 E=0.2949 | min gap -2.75e-08 (at T=1.58e-07, S''=+1.02e-06, 6S'^2=2.22e-11) | min weak gap -2.75e-08 | vacuum |S''| max 7.4e-13 | integrated 2pi T 0.951 vs int(S''+6S'^2) 0.096
+ q=0.30 sigma=16 E=0.2954 | min gap -4.97e-13 (at T=0.00e+00, S''=+4.97e-13, 6S'^2=1.62e-25) | min weak gap -4.97e-13 | vacuum |S''| max 7.4e-13 | integrated 2pi T 0.950 vs int(S''+6S'^2) 0.062
+ q=0.15 sigma=16 E=0.1494 | min gap -6.24e-11 (at T=4.50e-09, S''=+2.83e-08, 6S'^2=7.16e-14) | min weak gap -6.24e-11 | vacuum |S''| max 7.4e-13 | integrated 2pi T 0.472 vs int(S''+6S'^2) 0.050
+ q=0.15 sigma=32 E=0.1494 | min gap -8.39e-11 (at T=2.24e-12, S''=+9.80e-11, 6S'^2=8.18e-19) | min weak gap -8.39e-11 | vacuum |S''| max 7.4e-13 | integrated 2pi T 0.465 vs int(S''+6S'^2) 0.029
+ q=0.60 sigma= 8 E=0.5635 | min gap -6.80e-13 (at T=0.00e+00, S''=+6.80e-13, 6S'^2=8.59e-26) | min weak gap -6.80e-13 | vacuum |S''| max 7.4e-13 | integrated 2pi T 1.946 vs int(S''+6S'^2) 0.112
