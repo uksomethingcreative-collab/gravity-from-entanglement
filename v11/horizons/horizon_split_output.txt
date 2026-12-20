@@ -1,0 +1,14 @@
+check Sp(0): numeric limit 3.350584e-04, formula 3.350583e-04, small-d form d^2 a^3/(12 pi^2) = 3.377373e-04
+D(T)/(G m^2), d = 0.2, ramps r = 2:
+   T  | inertial | accelerated a=1 | Gamma*T prediction
+    5 | 9.957e-03 | 2.936e-02 | 1.053e-02
+   10 | 9.898e-03 | 3.988e-02 | 2.105e-02
+   20 | 9.876e-03 | 6.094e-02 | 4.210e-02
+   40 | 9.871e-03 | 1.030e-01 | 8.421e-02
+   80 | 9.852e-03 | 1.872e-01 | 1.684e-01
+scaling of the rate Gamma with a and d (predict d^2 a^3):
+   a=0.5 d=0.2  Gamma/(G m^2) = 2.647e-04   d^2 a^3/(6 pi) = 2.653e-04
+   a=1.0 d=0.2  Gamma/(G m^2) = 2.105e-03   d^2 a^3/(6 pi) = 2.122e-03
+   a=2.0 d=0.2  Gamma/(G m^2) = 1.645e-02   d^2 a^3/(6 pi) = 1.698e-02
+   a=1.0 d=0.1  Gamma/(G m^2) = 5.295e-04   d^2 a^3/(6 pi) = 5.305e-04
+   a=1.0 d=0.4  Gamma/(G m^2) = 8.226e-03   d^2 a^3/(6 pi) = 8.488e-03
