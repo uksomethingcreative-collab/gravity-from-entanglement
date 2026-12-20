@@ -1,0 +1,2 @@
+dipole (no recoil)   static S = 0.3741 | D_dyn/D_static at tau = (16, 32, 64, 128): 2.1e-01 5.3e-02 3.2e-03 1.6e-04 | tail ~ tau^-3.5
+recoil (quadrupole)  static S = 0.8439 | D_dyn/D_static at tau = (16, 32, 64, 128): 1.7e-02 1.4e-03 7.9e-05 4.2e-06 | tail ~ tau^-4.0

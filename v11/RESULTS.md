@@ -58,3 +58,38 @@ Diosi-Penrose collapse (a 'tendency plus noise' model) gives a rate E_G/hbar tha
   - It is the BMV effect seen through a clock: 'each bead keeps its own clock', made operational.
 - **B's own clock losing visibility is not a discriminator.** That is the Zych et al. effect in an external field (1105.4531). Both versions predict it, because the external potential differs between the two locations either way.
 - **Penrose's 'which time?' objection.** In the constrained (timeless) picture, time is whatever physical clock you read. Different clocks give different, but each well-defined, relational evolutions. The ambiguity becomes a choice of reference clock, not an inconsistency. This matches quantum-reference-frame treatments (literature check pending).
+
+# Recoil follow-up (recoil.py)
+**Set-up.** With recoil (mass and an equal 'lab' mass move +-d/2, so the centre of mass is fixed), the source difference has no dipole. This matches real gravity, where the leading radiation is quadrupole. d = 8, hold 400.
+
+**D_dyn / D_static by ramp time tau:**
+
+| tau | 16 | 32 | 64 | 128 | tail |
+|---|---|---|---|---|---|
+| no recoil (dipole) | 2.1e-1 | 5.3e-2 | 3.2e-3 | 1.6e-4 | tau^-3.5 |
+| recoil (quadrupole) | 1.7e-2 | 1.4e-3 | 7.9e-5 | 4.2e-6 | tau^-4.0 |
+
+- Recoil cuts the permanent part by 10-40x.
+- With recoil the tail is tau^-4, consistent with the quadrupole graviton number N ~ (m/m_P)^2 (d/c tau)^4 of Belenchia et al.
+- Caveat: the no-recoil tail (-3.5) is steeper than the naive dipole -2. The smooth sin^2 ramp and the finite box both suppress it, so the dipole exponent here is not clean.
+
+# Literature check (agent, 20 Dec 2026)
+**Known**
+- Branches split for good only when the difference is radiated, and slow recombination is reversible: Unruh 1110.2199 ('false loss of coherence'); Belenchia et al. 1807.07015, 1905.04496.
+- Belenchia et al. 1905.04496 add that adiabatic recombination does not restore coherence if a second body has interacted with the field.
+- The coherence threshold Q < (cT)^2 gives m ~ m_P at T ~ d/c (Belenchia et al.).
+- Horizons make the split permanent even for slow processes, with decoherence growing in time: Danielson, Satishchandran & Wald 2205.06279; for any Killing horizon, 2301.00026.
+- The static overlap exp(-(m/m_P)^2 ln(d/a)/pi) is a standard coherent-state calculation, not new.
+
+**Diosi-Penrose**
+- tau = hbar / Delta E_DP. Donadi et al. 2111.13490 bound the smearing radius R0 > 0.54e-10 m, which rules out the parameter-free version.
+- Variants survive (2610.35608).
+
+**Penrose's time objection**
+- It is recast relationally by Castro-Ruiz et al. 1908.10165, Giacomini & Brukner 2012.13754 and Foo, Mann & Zych 2302.03259. Our Page-Wootters result fits that line. It is not a consensus answer, and nobody derives E_G/hbar from it.
+- Zych et al. 1105.4531: proper time as which-path information (B's own clock in branch_clocks.py).
+
+**Possibly new (modest)**
+- One toy showing the static overlap exp(-D) and the fast-ramp irreversible limit of about 2D together; the factor 2 was not seen stated anywhere.
+- The probe-clock-in-the-superposed-source's-field test as an explicit law-versus-tendency discriminator, in a Page-Wootters constraint picture.
+- An explicit side-by-side of the branch law (splitting only by radiation or horizons) with Diosi-Penrose (spontaneous collapse).
