@@ -1,0 +1,14 @@
+(a) symbols: omega^2(k)/k^2 at small k along axis / diagonal; min over BZ (k!=0) of omega^2/k^2; max omega^2
+  2D NN    sum of weights 0.00e+00  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.406  max w2 7.999
+  2D NNN   sum of weights 3.33e-16  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.273  max w2 5.333
+  2D 4th   sum of weights 2.78e-16  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.541  max w2 10.666
+  3D NN    sum of weights 0.00e+00  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.408  max w2 11.998
+  3D 4th   sum of weights 4.16e-16  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.546  max w2 15.992
+  3D face  sum of weights 2.22e-16  w2/k2 1.000000  w2/k2 1.000000  min w2/k2 0.138  max w2 5.332
+(b) 3D infinite-volume balls (sites with |x-c|^2<=R^2, c at a half-integer point as in regulators3d.py)
+  M= 64 NN    R=3 S=4.551 C/S=2.9328  R=6 S=14.674 C/S=3.2786
+  M= 64 4th   R=3 S=5.069 C/S=2.8896  R=6 S=16.533 C/S=3.2026
+  M= 64 face  R=3 S=3.098 C/S=2.7993  R=6 S=9.550 C/S=3.2090
+  M=128 NN    R=3 S=3.913 C/S=3.3675  R=4 S=6.372 C/S=3.4003  R=5 S=9.959 C/S=3.4703  R=6 S=13.802 C/S=3.4799  R=8 S=24.998 C/S=3.4837  R=10 S=38.109 C/S=3.5209
+  M=128 4th   R=3 S=4.429 C/S=3.2700  R=4 S=7.220 C/S=3.3020  R=5 S=11.299 C/S=3.3680  R=6 S=15.660 C/S=3.3759  R=8 S=28.392 C/S=3.3765  R=10 S=43.308 C/S=3.4105
+  M=128 face  R=3 S=2.462 C/S=3.4507  R=4 S=4.008 C/S=3.4517  R=5 S=6.298 C/S=3.4844  R=6 S=8.677 C/S=3.5217  R=8 S=15.500 C/S=3.5550  R=10 S=23.646 C/S=3.5967

@@ -1,0 +1,28 @@
+2D L=48 R=16, 812 modes: max|nu1-nu2| = 4.42e-14
+   eig(XP)  clip 1e-15: S 7.90719040  C 21.45744492  C/S 2.713662
+   eig(XP)  clip 1e-12: S 7.90719042  C 21.45744533  C/S 2.713662
+   eig(XP)  clip 1e-10: S 7.90719180  C 21.45747576  C/S 2.713666
+   eig(XP)  min n -3.11e-15, #modes n<1e-8: 636, #n<0: 263
+   sym      clip 1e-15: S 7.90719040  C 21.45744492  C/S 2.713662
+   sym      clip 1e-12: S 7.90719042  C 21.45744533  C/S 2.713662
+   sym      clip 1e-10: S 7.90719180  C 21.45747576  C/S 2.713666
+   sym      min n -4.73e-14, #modes n<1e-8: 636, #n<0: 251
+   modes with n<0.01: 776, share of S 0.1545, share of C 0.2728
+   modes with n<0.0001: 713, share of S 0.0008, share of C 0.0030
+   modes with n<1e-06: 681, share of S 0.0000, share of C 0.0001
+3D L=20 R=6, 912 modes: max|nu1-nu2| = 4.22e-15
+   eig(XP)  clip 1e-15: S 13.08577510  C 47.58489149  C/S 3.636383
+   eig(XP)  clip 1e-12: S 13.08577510  C 47.58489163  C/S 3.636383
+   eig(XP)  clip 1e-10: S 13.08577571  C 47.58490503  C/S 3.636384
+   eig(XP)  min n -1.61e-15, #modes n<1e-8: 379, #n<0: 46
+   sym      clip 1e-15: S 13.08577510  C 47.58489149  C/S 3.636383
+   sym      clip 1e-12: S 13.08577510  C 47.58489163  C/S 3.636383
+   sym      clip 1e-10: S 13.08577571  C 47.58490503  C/S 3.636384
+   sym      min n -5.83e-15, #modes n<1e-8: 379, #n<0: 48
+   modes with n<0.01: 845, share of S 0.3991, share of C 0.5246
+   modes with n<0.0001: 572, share of S 0.0007, share of C 0.0018
+   modes with n<1e-06: 518, share of S 0.0000, share of C 0.0001
+radial l=   0: float64 S 6.375845e-01 C 9.664229e-01 (min n -1.5e-15) | mpmath40 S 6.375845e-01 C 9.664229e-01 (min n -1.0e-40)
+radial l=  30: float64 S 5.589148e-02 C 2.146984e-01 (min n -1.4e-15) | mpmath40 S 5.589148e-02 C 2.146984e-01 (min n -4.6e-41)
+radial l= 300: float64 S 8.255254e-05 C 9.115029e-04 (min n -1.6e-15) | mpmath40 S 8.255254e-05 C 9.115028e-04 (min n -2.8e-40)
+radial l=1500: float64 S 2.061389e-07 C 3.588786e-06 (min n -7.8e-16) | mpmath40 S 2.061378e-07 C 3.588751e-06 (min n -2.6e-40)

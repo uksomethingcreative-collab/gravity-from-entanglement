@@ -48,7 +48,7 @@ Same continuum field (massless scalar), different lattice regularisations, each 
 - So across lattice-type (sharp, discrete) cutoffs the jitter-to-gravity ratio is nearly fixed: about 2.6-2.7 in 2D and about 3.5-3.8 in 3D for a free scalar.
 - Smooth heat-kernel regularisation gives 1 (de Boer et al. 1807.07357), as does holographic Einstein gravity.
 
-**Reading (tentative).** If gravity is induced by matter entanglement with a physical, discrete-like cutoff, VZ-type jitter should be enhanced by C/S (about 3.5 for a scalar) relative to VZ's alpha = 1. A smooth or holographic cutoff gives 1. So the jitter strength would carry information about what kind of cutoff space has. VZ's alpha ~ 1 is already under modest pressure from LIGO and the Holometer, and a factor of about 3.5 would push harder.
+**Reading (tentative; superseded, see referee section).** If gravity is induced by matter entanglement with a physical, discrete-like cutoff, VZ-type jitter should be enhanced by C/S (about 3.5 for a scalar) relative to VZ's alpha = 1. A smooth or holographic cutoff gives 1. So the jitter strength would carry information about what kind of cutoff space has. VZ's alpha ~ 1 is already under modest pressure from LIGO and the Holometer, and a factor of about 3.5 would push harder.
 
 **Caveats**
 - Small regions (R <= 6 in 3D).
@@ -78,4 +78,19 @@ What survives:
 - Within one family (full cubic stencils) the ratio is nearly fixed (about ±4%) while S itself changes by up to 1.9x. Literature check: no paper compares stencils; 1807.07357 calls the ratio scheme-dependent.
 - Every sharp cutoff tried gives C/S well above 1, in the range 3.5-5.
 
-**Reading (revised).** If gravity is induced by free-field entanglement with a sharp cutoff, VZ-type jitter would be enhanced by a factor of roughly 3.5-5 over alpha = 1. The exact factor depends on the cutoff's structure, not just its size; only smooth or holographic cutoffs give 1. That makes the jitter strength a probe of the cutoff's type, but not a clean number.
+**Reading (revised; see referee section).** If gravity is induced by free-field entanglement with a sharp cutoff, VZ-type jitter would be enhanced by a factor of roughly 3.5-5 over alpha = 1. The exact factor depends on the cutoff's structure, not just its size; only smooth or holographic cutoffs give 1. That makes the jitter strength a probe of the cutoff's type, but not a clean number.
+
+# Referee check (referee/jitter/REPORT.md)
+**Confirmed**
+- The S and C formulas, checked against brute-force density matrices to 10 digits.
+- Precision: the two eigenvalue methods agree to 4e-14, clipping does not bias C/S, and 40-digit runs agree.
+- The 3D box: the infinite-volume result is within about 1%.
+- 1+1D: on an infinite chain both slopes are 1/3 exactly. The earlier 0.322/0.325 were finite-chain effects, and C/S approaches 1 only logarithmically (0.94 at l = 2048).
+
+**Corrections**
+- **Like-for-like comparison.** Step 3 compared cubic finite-R totals (3.5-3.8) with a fitted radial area coefficient. Fitting area coefficients for the cubic stencils out to R = 10 gives about 3.8-4.0, with fits that are not fully stable. The radial ratio, with a converged l-sum (lmax = 4000 plus a tail), is 5.02, not 4.98. So the gap is about 3.8-4.0 (cubic) vs 5.0 (radial) vs 1 (heat kernel).
+- **Step 2 superseded.** 'Nearly fixed' holds only within one hand-picked family of cubic stencils. The third 3D stencil is a softer 18-neighbour stencil, not 'face diagonals added'. The 2D 'IR-only' mass case has mR of about 1.6, so it is not IR-only, and it moves C/S by 3.5%, more than the regulator spread.
+- **Why C/S depends on the regulator.** About half of C comes from weakly entangled modes (n < 0.01), and per mode C/S is about ln(1/n). That makes C/S a UV-tail quantity.
+- **Reading, revised (major).** The mapping from C/S to the VZ alpha assumes the induced 1/4G equals the lattice area term of S. That identification (Susskind-Uglum, Jacobson) is established in heat-kernel regularisation, which is exactly where C/S = 1. Matter content, gauge edge and contact terms, xi R phi^2 couplings, graviton contributions and VZ's own O(1) factors could all move the result, and a factor of 3.5-5 is within the uncertainty of the current bounds. So:
+
+> If 1/4G is identified with the lattice area term, the VZ amplitude scales by C/S (about 4-5 for sharp lattice cutoffs, 1 for heat-kernel or holographic ones). Whether that identification holds outside heat-kernel regularisation is open. 'Pushes harder on bounds' is withdrawn.

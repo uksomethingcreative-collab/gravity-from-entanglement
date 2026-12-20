@@ -1,0 +1,18 @@
+N=120 n=10: lmax2000 C/S 5.0197 | lmax4000 C/S 5.0219 | +tail C/S 5.0229 (tail exps S 2.83 C 2.64; tail share C 0.024%)
+N=120 n=15: lmax2000 C/S 5.0162 | lmax4000 C/S 5.0202 | +tail C/S 5.0221 (tail exps S 2.82 C 2.61; tail share C 0.048%)
+N=120 n=20: lmax2000 C/S 5.0125 | lmax4000 C/S 5.0188 | +tail C/S 5.0219 (tail exps S 2.80 C 2.59; tail share C 0.077%)
+N=120 n=25: lmax2000 C/S 5.0085 | lmax4000 C/S 5.0173 | +tail C/S 5.0218 (tail exps S 2.80 C 2.57; tail share C 0.111%)
+N=120 n=30: lmax2000 C/S 5.0041 | lmax4000 C/S 5.0158 | +tail C/S 5.0218 (tail exps S 2.79 C 2.56; tail share C 0.151%)
+N=120 n=40: lmax2000 C/S 4.9944 | lmax4000 C/S 5.0124 | +tail C/S 5.0219 (tail exps S 2.77 C 2.52; tail share C 0.243%)
+   N=120 fit quad       (n=10..30, tail-corrected): S 0.2954 n^2, C 1.4836 n^2, ratio 5.022
+   N=120 fit quad+ln    (n=10..30, tail-corrected): S 0.2954 n^2, C 1.4837 n^2, ratio 5.023
+   N=120 fit a n^2+c+ln (n=10..30, tail-corrected): S 0.2993 n^2, C 1.5029 n^2, ratio 5.022
+N=240 n=10: lmax2000 C/S 5.0195 | lmax4000 C/S 5.0217 | +tail C/S 5.0227 (tail exps S 2.83 C 2.64; tail share C 0.024%)
+N=240 n=15: lmax2000 C/S 5.0160 | lmax4000 C/S 5.0200 | +tail C/S 5.0219 (tail exps S 2.82 C 2.61; tail share C 0.048%)
+N=240 n=20: lmax2000 C/S 5.0123 | lmax4000 C/S 5.0186 | +tail C/S 5.0217 (tail exps S 2.80 C 2.59; tail share C 0.077%)
+N=240 n=25: lmax2000 C/S 5.0083 | lmax4000 C/S 5.0171 | +tail C/S 5.0215 (tail exps S 2.80 C 2.57; tail share C 0.111%)
+N=240 n=30: lmax2000 C/S 5.0039 | lmax4000 C/S 5.0155 | +tail C/S 5.0215 (tail exps S 2.79 C 2.56; tail share C 0.151%)
+N=240 n=40: lmax2000 C/S 4.9941 | lmax4000 C/S 5.0121 | +tail C/S 5.0216 (tail exps S 2.77 C 2.52; tail share C 0.243%)
+   N=240 fit quad       (n=10..30, tail-corrected): S 0.2954 n^2, C 1.4836 n^2, ratio 5.022
+   N=240 fit quad+ln    (n=10..30, tail-corrected): S 0.2954 n^2, C 1.4838 n^2, ratio 5.022
+   N=240 fit a n^2+c+ln (n=10..30, tail-corrected): S 0.2993 n^2, C 1.5029 n^2, ratio 5.021

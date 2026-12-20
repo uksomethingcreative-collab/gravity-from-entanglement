@@ -1,4 +1,4 @@
-"""3D check of regulator (in)dependence of C/S: NN vs fourth-order stencil vs NN+face-diagonal (12 neighbours), Dirichlet L = 20."""
+"""3D check of regulator (in)dependence of C/S: NN vs fourth-order stencil vs softer 18-neighbour stencil (axis + face diagonals), Dirichlet L = 20."""
 import numpy as np
 from capacity import SC_b
 L=20; n=L**3; idx=np.arange(n).reshape(L,L,L)
@@ -12,7 +12,7 @@ nn={(0,0,0):6.0}; f4={(0,0,0):7.5}; fd={(0,0,0):6.0}
 for ax in range(3):
     for s in (1,-1):
         e=[0,0,0]; e[ax]=s; nn[tuple(e)]=-1.0; f4[tuple(e)]=-4/3; e2=[0,0,0]; e2[ax]=2*s; f4[tuple(e2)]=1/12
-# face-diagonal stencil: weights chosen so small-k dispersion is k^2: centre 4, axis -1/3, face diagonals -1/6
+# softer 18-neighbour stencil (axis + face diagonals), small-k dispersion k^2: centre 4, axis -1/3, face diagonals -1/6
 fd={(0,0,0):4.0}
 for ax in range(3):
     for s in (1,-1):
