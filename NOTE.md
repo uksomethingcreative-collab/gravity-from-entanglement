@@ -1,92 +1,142 @@
-# Gravity from entanglement: three tests of a "breathing whole" picture
+# Gravity from entanglement: tests of a "breathing whole" picture
 
-Josh Butler, with calculations by Claude (Anthropic). Working note, 18 December 2026.
+Josh Butler, with calculations by Claude (Anthropic). Working note, revised 20 December 2026 after an independent referee check and an extended-precision rerun (`timeless/RESULTS.md`, `precision/RESULTS.md`, `referee/`).
 
 ## Summary
 
-We tested one idea from Josh's book *The Breathing Whole*: that gravity is clocks disagreeing, and that space and gravity grow out of entanglement held in balance. Three routes, each checked against data or exact calculation:
+We tested one idea from Josh's book *The Breathing Whole*: that gravity is clocks disagreeing, and that space and gravity grow out of entanglement held in balance. Every positive result reproduces known physics, mainly Jacobson's entanglement equilibrium (arXiv:1505.04753), induced gravity and linearised general relativity. Nothing here explains *why* the balance holds. What the work does give is a checked, reproducible map of which readings of "balance" survive and which fail.
 
-1. **Tabletop entanglement (BMV) experiments.** The gravitational phase between two masses in superposition is exactly each mass's own ticking (mc²/ħ ≈ 10³⁶ s⁻¹ for 10⁻¹⁴ kg) multiplied by its gravitational clock lag (≈10⁻³⁷ s). The picture must choose: each branch keeps its own clock (predicts entanglement, same as standard quantum gravity), or the whole keeps one time (no entanglement, but the classical-gravity versions are excluded or squeezed by data). Josh chose "each branch keeps its own clock".
-2. **A lattice toy of space from entanglement.** Distance defined by mutual information. A lump of energy stretches this space in the right direction, linearly and additively, but the effect falls as ~1/r⁴, not gravity's 1/r. Adding the *balance rule* (entanglement equilibrium, Jacobson 2015) gives 1/r with the right strength, because the toy's modular Hamiltonian is local to a few per cent.
-3. **Which balance?** "Maximise entanglement" runs away. "Conserve entanglement" would make classical bodies weightless. What works is a balance of *modular energy*: energy timed by each region's own modular clock. It gives the clock part of gravity (what makes things fall) with PPN γ = 1 only if the balance holds for every moving observer, i.e. no shared time of the whole. Space's own entanglement can play the balancing partner for heavy matter and for shifts of the vacuum, at the toy's precision.
+**Robust results** (exact, analytic, or not sensitive to numerical precision):
+1. **Entanglement read directly as distance is not gravity.** In a lattice field, a lump of energy stretches mutual-information distance in the right direction, linearly and additively, but the effect falls as ~1/r⁴ in 3D and ~1/r² in 2D, not as 1/r.
+2. **Gravity must track energy, not entanglement.** "Maximise entanglement" runs away: space can raise its own entanglement without limit by curving. "Conserve entanglement" fails: a classical lump (coherent state) changes no region's entanglement, exactly, so it would not gravitate. What can work is a balance of *modular energy*, meaning energy weighted by each region's own modular clock (Jacobson's rule).
+3. **The balance is a constraint, not a settled state.** Letting space settle to minimise the field's zero-point energy (Sakharov induced gravity) gives gravity that is screened, with a range of 0.13 lattice spacings, because the vacuum-energy term dominates. This is the cosmological constant problem appearing inside the toy.
+4. **The clock part of gravity needs the balance in every frame.** For a static weak field, balance only for regions at rest fixes the bending of space but leaves the clock part (g₀₀, what makes slow bodies fall) free. Balance for regions in every state of motion forces PPN γ = 1, as Cassini requires.
+5. **BMV tabletop tests.** The gravitational phase equals each mass's own ticking rate times its gravitational clock lag. "Each branch keeps its own clock" predicts entanglement. The rival "one shared clock" versions are excluded or squeezed by data.
 
-**What is and isn't new.** Every positive result reproduces known physics (Jacobson's entanglement equilibrium, induced gravity, linearised GR) in an explicit numerical toy. Nothing here derives *why* the balance holds. That remains open, and it is the target of the next step (a model in which space and matter settle into balance by themselves).
+**Approximate results** (limited by lattice size). Adding the balance rule to the toy makes a particle gravitate with roughly Newton's profile. This works only to the extent that the lattice's modular Hamiltonian is local, and on regions we can afford (radius ≤ 4) it is local only to within 8–30%, depending on the state. Earlier claims of "within a few per cent" were numerical artefacts and are withdrawn (Section 7).
 
 ## 1. Gravity-mediated entanglement (`bmv.py`)
 
 Benchmark of Bose et al. (arXiv:1707.06050): m = 10⁻¹⁴ kg, Δx = 250 µm, closest approach 200 µm, τ = 2.5 s.
+- Branch phases are up to 0.79 rad; the entangling phase is 0.31 rad; concurrence is 0.16.
+- The clock lag between branches is about 9×10⁻³⁸ s, against a ticking rate mc²/h = 1.4×10³⁶ s⁻¹.
+- The phase written as m c² Δτ/ħ equals the Newtonian form (the reading of Christodoulou and Rovelli, arXiv:1808.05842).
 
-| Quantity | Value |
-|---|---|
-| Largest branch phase G m² τ/(ħ r) | 0.79 rad |
-| Entangling phase | 0.31 rad |
-| Concurrence (branch-sourced clocks) | 0.16 |
-| Clock lag between branches | ≈9×10⁻³⁸ s |
-| Bead ticking rate mc²/h | 1.4×10³⁶ s⁻¹ |
-
-The phase written as m c² Δτ/ħ is identical to the Newtonian form (the reading of Christodoulou and Rovelli, arXiv:1808.05842).
-
-| Version of the picture | Prediction | Status (December 2026) |
+| Version | Prediction | Status (December 2026) |
 |---|---|---|
 | Each branch keeps its own clock | Entanglement | Untested; needs ~10⁹× the current mass-superposition record (~1.7×10⁵ Da, arXiv:2507.21211) |
-| One shared clock, continuous (Oppenheim) | No entanglement plus diffusion | Excluded by ~20 orders of magnitude (arXiv:2203.01982) |
-| One shared clock, discrete jumps | No entanglement plus jumps | A narrow window survives; tightened by ≥15 orders (arXiv:2403.08912) |
-| Diósi–Penrose collapse | Superpositions decay | Parameter-free version excluded (arXiv:2111.13490) |
+| One shared clock, continuous (Oppenheim) | No entanglement, plus diffusion | Excluded by ~20 orders of magnitude (arXiv:2203.01982) |
+| One shared clock, discrete jumps | No entanglement, plus jumps | Narrow window, tightened by ≥15 orders (arXiv:2403.08912) |
+| Diósi–Penrose | Superpositions decay | Parameter-free version excluded (arXiv:2111.13490) |
 
-A positive result would be consistent with the chosen version but would not single it out (arXiv:1804.11315, 2206.00558).
+A positive result would be consistent with "each branch keeps its own clock" but would not single it out (arXiv:1804.11315, 2206.00558).
 
 ## 2. Space from entanglement (`emergent.py`, `run3d.py`, `run2d_and_big3d.py`)
 
-Free massless scalar on a cubic lattice with fixed edges; emergent bond length d = −log(I/I_ref) from nearest-neighbour mutual information (Cao, Carroll, Michalakis, arXiv:1606.08444); a local defect as the energy.
+Free massless scalar on a cubic lattice; emergent bond length d = −log(I/I_ref) from nearest-neighbour mutual information (arXiv:1606.08444); a local defect plays the energy.
 
 | Gravity's signature | Toy |
 |---|---|
-| Energy stretches nearby space | Yes |
-| Proportional to the energy | Yes (ratio 1.96–1.98 when doubled) |
-| Two sources add | Yes (ratio 1.000) |
-| Long range, 1/r in 3D | No: ~1/r⁴ in 3D (outer local slopes −3.7, −4.2), ~1/r² in 2D (−1.9) |
+| Energy stretches nearby space | yes |
+| Proportional to the energy | yes (ratio 1.96–1.98 when the energy is doubled) |
+| Two sources add | yes (ratio 1.000) |
+| Long range, 1/r in 3D | **no**: ~1/r⁴ in 3D (outer local slopes −3.7, −4.2), ~1/r² in 2D (−1.9) |
 
-Reason: entanglement is built from field correlations (∝ 1/r^(d−1)); a local change enters squared.
+Reason: entanglement is built from field correlations (∝ 1/r^(d−1)), and a local change enters squared.
 
-## 3. Adding the balance rule (`equilibrium.py`, `equilibrium_profile.py`)
-
-Rule: in every ball, space's own entanglement (area term, coefficient 1/4G) changes to cancel the change in matter's, at fixed volume. With a local modular Hamiltonian this is Poisson's equation; analytically, for a point energy E, the conformal factor is ψ = GE/r.
-
-The non-trivial input, the locality of the lattice's modular Hamiltonian, was tested with a one-particle excitation (98% of its energy within one site): exact δS_B = δ⟨K_B⟩ against the local prediction 2π Σ β δε gives a ratio of 1.005–1.08 for balls of radius 3–4 and about 1.2 for radius 2. The resulting profile in an 81³ box gives ψ·r/E = 1.06, 1.04, 0.97, 0.94 at r = 1–4, with local slopes from −1.03 to −1.2 (`equilibrium_bigbox_output.txt`). Taking space's own entanglement to be the field's vacuum entanglement gives an area-law coefficient η = 0.029–0.030 per unit area, so the induced G is about 8–9 lattice units.
-
-## 4. Which balance works? (`rules.py`, `rule_b.py`, `clocks.py`)
+## 3. Which balance? (`rules.py`, `rule_b.py`, `clocks.py`)
 
 | Reading | Result |
 |---|---|
-| A. Maximise total entanglement | Fails: δA at fixed volume = (8π/15) R⁴ ∇²ψ, so space can raise its own entanglement without limit by curving |
-| B. Conserve entanglement | Fails: a classical lump (coherent state) changes no region's entanglement, so it would not gravitate |
-| C. Balance of modular energy | Works: a particle and a classical lump of equal energy give the same δ⟨K⟩ (22.12 vs 22.13 at R = 3) and the same gravity |
+| A. Maximise total entanglement | Fails. δA at fixed volume = (8π/15) R⁴ ∇²ψ, so space raises its own entanglement without limit by curving. |
+| B. Conserve entanglement | Fails. A coherent state changes no region's entanglement (exact), so classical bodies would not gravitate. |
+| C. Balance of modular energy, δA/4G = −2π δ⟨K⟩ | A particle and a classical lump of equal energy give the same δ⟨K⟩ and so the same gravity. This is Jacobson's rule. |
 
-**Clocks.** For the linearised static metric, G₀₀ = 2∇²Ψ, G_xx = (∂_y² + ∂_z²)(Φ − Ψ) and G_xy = −∂_x∂_y(Φ − Ψ). A balance imposed only on regions at rest fixes Ψ (the bending of space) and leaves Φ, the part that makes slow bodies fall, undetermined. A balance for regions in every state of motion forces Φ = Ψ, i.e. γ = 1 (Cassini: γ − 1 = (2.1 ± 2.3)×10⁻⁵). The lattice's own Lorentz symmetry at the sizes used is good to 3–5% (`lorentz_check.txt`). This step is linearised GR plus Jacobson's all-frames argument, not something the toy derived.
+**Clocks.** Linearised static metric (sympy): G₀₀ = 2∇²Ψ, G_xx = (∂_y² + ∂_z²)(Φ − Ψ), G_xy = −∂_x∂_y(Φ − Ψ).
+- Balance at rest only fixes Ψ.
+- Balance in every frame also gives G_ij = 0 for static dust, so Φ = Ψ and γ = 1 (Cassini: γ − 1 = (2.1 ± 2.3)×10⁻⁵).
+- This step is linearised GR plus Jacobson's all-frames argument. The toy did not derive it.
 
-## 5. Is space's own entanglement a viable partner? (`massive.py`, `massive_offset.py`, `improved.py`, `vacuum_shift.py`)
+## 4. The balance rule in the toy (`equilibrium.py`, `equilibrium_profile.py`)
 
-**Heavy matter.** Locality ratio with the conformally improved energy density, balls of radius 4:
+With a *local* modular Hamiltonian, the rule is Poisson's equation. Analytically, for a point energy E, the conformal factor is ψ = GE/r.
 
-| Field mass (Compton length) | Particle at centre | 1 site off | 2 sites off |
-|---|---|---|---|
-| 0 (∞) | 1.017 | 1.004 | 0.998 |
-| 0.5 (2) | 1.033 | 1.039 | 1.025 |
-| 1.0 (1) | 1.015 | 1.043 | 1.053 |
+The analytic step was confirmed by the referee: δA|_V = ∫ 2β ∇²ψ dV, and for ψ = a/|x−c|, δA|_V = −4πa(R² − d²)/R.
 
-Heavy fields add only 2–5% non-locality up to mR = 4. Space's own entanglement weakens with mass: η = 0.0287 → 0.0171 and the induced G rises from 8.7 to 14.6 lattice units, so light fields set G.
+The non-trivial input is locality on the lattice. Exact values, with the improved energy density and a particle at the ball's centre:
 
-**Shifting the vacuum** (the obstacle raised in arXiv:1601.00528 and 1602.01380). For dS_ball/dm²:
-- an area term alone fits within 2.4–3.0% rms;
-- the R⁴ (cosmological-constant-like) term is negligible;
-- the area coefficient matches the directly measured η(m).
+| Region radius | Massless | m² = 0.25 |
+|---|---|---|
+| 2 | ~1.2 | 1.24 (small box) |
+| 3 | 1.01–1.07 | 1.14 (small box) |
+| 4 (45-digit arithmetic, 16³ box) | 1.08 | 1.12 |
 
-So a vacuum shift moves the induced G and does not break the balance. A continuum R² log R piece cannot be excluded: at most ~10% of the area term over R = 1.7–4.5. In the real world the shift is unobservable (d ln G/d ln m² ~ (m/cutoff)²).
+For smoother particles at radius 4 (massless), the ratio grows: 1.14 for σ = 1 and 1.29 for σ = 2 (`precision/`).
 
-## Open problem and next step
+Taking space's own entanglement to be the field's vacuum entanglement (induced gravity) gives an area-law coefficient η ≈ 0.029 per unit area and G ≈ 8–9 lattice units. Heavier fields contribute less: η falls to 0.017 at m = 1, so G = 14.6 there.
 
-Why does the balance hold? Jacobson assumes it; holography derives it only for AdS (arXiv:1312.7856, 1705.03026); recent work makes it consistent but still assumes GR (arXiv:2306.01837). Josh's candidate is that "the whole settles back towards balance": space and matter sectors trade energy until balanced. Testing that needs an interacting, thermalising model, which the Gaussian toy is not. That is the next build.
+## 5. Settling to minimum energy (`settling/stiffness.py`)
+
+Space's shape is free, and its only cost is the field's own zero-point energy. The second variation per site for ripples of wavenumber k is a + b k², with a = 2.42 and b = 0.043. So flat space is stable, but the induced gravity is screened, with a range √(b/a) = 0.13 lattice spacings. The vacuum-energy term dominates.
+
+## 6. A timeless whole: global vs local balance (`timeless/`)
+
+**Test 1.** With one balance for the whole box, the response to a lump is a featureless parabola, with no local pull. With balances for regions centred on every site, Poisson's equation is recovered exactly. The referee's corrections:
+- The family used radii 6 *and* 7.
+- Exact recovery is the invertibility of a noiseless square system on a finite box (condition numbers 10⁵–10⁶).
+- In infinite space a single radius is not invertible: the kernel's Fourier transform is ∝ j₂(kR), which has zeros.
+- The global case is close to automatic.
+
+Reading this as evidence that every place keeps its own clock (many-fingered time) is interpretation, not a result.
+
+**Test 2.** Here δ⟨K_B⟩ is computed from the field for regions of radius 2–4 centred on every site of 14³ and 18³ boxes.
+
+*(a) A particle.* It gravitates with roughly the box's own Newton profile out to r = 8:
+- best-fit strength 1.09–1.17 × Newton, with point-by-point ripples of ~20%;
+- against same-box Newton at 14³, the point-by-point ratios are 1.17, 1.12, 1.51, 0.75 and 0.78;
+- the least-squares balance residual is 15%;
+- the radius-4 inputs were under-counted by 6–10% in double precision (Section 7).
+
+*(b) A shift of the vacuum.* This is dominated by an area-law change, i.e. a shift of the induced G. The "does not gravitate" outcome is largely built in: δ⟨K⟩ measures energy with the old Hamiltonian, and a shifted vacuum's old-H energy is zero at first order. This is consistent with the known result that thermodynamic and entanglement-equilibrium derivations give unimodular gravity (Alonso-Serrano & Liška, arXiv:2008.04805, 2112.06301). The cosmological constant becomes a free integration constant; its value is not explained.
+
+## 7. Independent check and precision (`referee/`, `precision/`)
+
+**The referee confirmed:**
+- the area formula and its point-source case;
+- the −2G factor and ψ = GM/r;
+- the Gaussian modular-Hamiltonian construction;
+- the first law (δ⟨K⟩ = δS to four digits for vacuum shifts).
+
+**The referee found:**
+- a mislabelled family in test 1;
+- the wrong comparison baseline in test 2(a);
+- the built-in nature of 2(b);
+- an overstated novelty claim;
+- a precision problem: in regions of radius ≥ 3 the particle's δ⟨K⟩ is dominated by modes within 10⁻¹³–10⁻¹⁷ of purity.
+
+**Extended-precision rerun (30–45 digits, from the lattice's exact sine modes):**
+- Radius ≤ 3: double precision was accurate.
+- Radius 4: double precision under-reported δ⟨K⟩ by 6–10%. The true local ratios are 1.08 (massless) and 1.12 (m² = 0.25); earlier values near 1.02 were artefacts.
+- The excess grows for smoother particles, so it is not a lattice-scale-particle effect. Most likely it is slow convergence of the lattice modular Hamiltonian to the Bisognano–Wichmann form near the region's edge.
+- Larger regions are beyond exact computation here. In the continuum, for conformal fields, the local form is a theorem.
+
+## Literature context
+
+- **Entanglement equilibrium:** Jacobson 1505.04753.
+- **First law ⇔ linearised constraints:** Faulkner, Guica, Hartman, Myers, Van Raamsdonk, 1312.7856.
+- **Weak-field Einstein from Hilbert-space entanglement:** Cao & Carroll, 1712.02803.
+- **Unimodular gravity from thermodynamics and entanglement:** Alonso-Serrano & Liška, 2008.04805 and 2112.06301.
+- **Critiques of the unimodular solution to the cosmological constant problem:** Padilla & Saltas, 1409.3573; Carballo-Rubio, Garay & García-Moreno, 2207.08499.
+- **Non-conformal fields:** Casini, Galante & Myers, 1601.00528; Speranza, 1602.01380.
+- **Global constraint with internal clocks:** Singh & Friedrich, 2304.01263.
+
+At most, an explicit free-lattice illustration might be new. We found no identical paper, but the search was not exhaustive.
+
+## Open questions
+
+- Why does the balance hold?
+- Does a sharper test separate "gravity sourced by energy" from "gravity sourced by entanglement"? The next step is a 1D chain, where large regions are affordable and the local form can be checked exactly.
 
 ## Reproducing
 
-Python 3 with numpy, scipy and sympy. Each script runs on its own and writes the numbers above, mostly in 0.5–5 minutes on two cores (`run2d_and_big3d.py` takes about 7). Outputs are in the `*_output.txt` files.
+Python 3 with numpy, scipy, sympy and mpmath. Each script runs on its own, and outputs are in the `*_output.txt` files and the `RESULTS.md` files. The extended-precision radius-4 runs take about 18 minutes each.

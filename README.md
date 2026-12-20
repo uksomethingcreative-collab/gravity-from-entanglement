@@ -5,6 +5,7 @@ entanglement, a lattice toy of space from mutual information, entanglement equil
 (PPN gamma), heavy fields and vacuum shifts. Results, sources and limits are in [NOTE.md](NOTE.md).
 
 Idea and direction: Josh Butler. Calculations and code: Claude (Anthropic). Everything positive here reproduces known physics in an
-explicit toy; the open question (why the balance holds) is stated in the note.
+explicit toy; the open question (why the balance holds) is stated in the note. The note was revised on 20 December 2026 after an
+independent referee check (`referee/`) and an extended-precision rerun (`precision/`): several earlier claims were corrected or withdrawn.
 
 Python 3, numpy, scipy, sympy. Each script runs standalone; outputs in `*_output.txt`.
