@@ -1,0 +1,9 @@
+constraint satisfied exactly, branch by branch (physical states = null space)
+visibility of B's superposition at far-clock times t = 0 .02 .05 .1 .15 .2
+no clocks ticking                           1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+probe clock A (beside B) ticking            1.0000 0.9801 0.8776 0.5403 0.0707 0.4161
+  prediction |cos(w dPhi_A t/2)|            1.0000 0.9801 0.8776 0.5403 0.0707 0.4161
+B's own internal clock ticking              1.0000 0.9950 0.9689 0.8776 0.7317 0.5403
+  prediction |cos(w dPhi_B t/2)|            1.0000 0.9950 0.9689 0.8776 0.7317 0.5403
+tendency (averaged geometry): probe clock A ticks at the same averaged rate in both branches -> visibility stays 1.0000
+Relative phase rate between B's branches (no clocks ticking), in far-clock units: 1000 = m(dPhi_A + dPhi_B) = 1000.0
