@@ -1,0 +1,17 @@
+Strain-like noise PSD (1/Hz) at scale L:
+   scale                        minimal CQ (TD/DP)   VZ alpha=1     ratio TD/VZ
+   LIGO arm 4 km                4.4e-82            2.7e-43        2e-39
+   Holometer 40 m               4.4e-80            2.7e-43        2e-37
+   GQuEST 5 m                   3.5e-79            2.7e-43        1e-36
+   BMV separation 250 um        7.0e-75            2.7e-43        3e-32
+   BMV bead size 1 um           1.7e-72            2.7e-43        6e-30
+
+BMV bead: M = 1e-14 kg, radius 0.88 um, separation 250 um
+   minimal CQ (DP, smearing = bead size): decoherence 172 /s -> coherence time 5.8 ms (BMV needs ~2.5 s)
+   (DP with atomic-scale smearing R0 ~ 1e-10 m, allowed by Gran Sasso, is larger still)
+   if VZ-sized jitter is CQ's classical noise (matching at scale 3e-04 m): forced decoherence ~ 4e-30 /s
+   if VZ-sized jitter is CQ's classical noise (matching at scale 1e-06 m): forced decoherence ~ 1e-27 /s
+
+Reading: minimal CQ gravity predicts BMV fails by losing coherence (~5 ms), with no entanglement anyway.
+CQ gravity WITH VZ-sized jitter (far above its minimum noise) is allowed by the trade-off to have negligible decoherence:
+then BMV keeps coherence but shows no entanglement, and the jitter is the visible sign (GQuEST-type).
