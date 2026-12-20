@@ -1,0 +1,16 @@
+(1) static: D_static = pi (m/m_P)^2 S(d)
+   d =  1 a:  S = 0.1517
+   d =  2 a:  S = 0.2295
+   d =  4 a:  S = 0.3045
+   d =  8 a:  S = 0.3741
+   d = 16 a:  S = 0.4372
+   S grows like 0.096 ln d (continuum: 1/(2 pi^2) * 2 = 0.101)
+(2) dynamic, d = 8: irreversible part after split-hold-recombine (hold H = 200)
+   ramp tau =   0.1:  D_dyn / D_static = 1.9581
+   ramp tau =   1.0:  D_dyn / D_static = 1.7421
+   ramp tau =   4.0:  D_dyn / D_static = 0.8450
+   ramp tau =  16.0:  D_dyn / D_static = 0.1884
+   ramp tau =  64.0:  D_dyn / D_static = 0.0010
+   BMV bead 1e-14 kg  (m/m_P)^2 = 2.1e-13
+   Planck mass        (m/m_P)^2 = 1.0e+00
+   1 mg               (m/m_P)^2 = 2.1e+03
