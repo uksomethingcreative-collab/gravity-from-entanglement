@@ -1,0 +1,3 @@
+D=12 dx=6: entangling phase per unit time  branch-wise 0.11356 | Newton (continuum) 0.11111 | ratio 1.022 | on averages 0.0e+00
+D=16 dx=8: entangling phase per unit time  branch-wise 0.08483 | Newton (continuum) 0.08333 | ratio 1.018 | on averages 0.0e+00
+D=20 dx=4: entangling phase per unit time  branch-wise 0.00853 | Newton (continuum) 0.00833 | ratio 1.024 | on averages 0.0e+00
