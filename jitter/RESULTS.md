@@ -55,3 +55,27 @@ Same continuum field (massless scalar), different lattice regularisations, each 
 - Only free scalars; matter content mixes the ratio, which is a weighted average over species.
 - Not yet checked whether this robustness is already known; literature check running.
 - The step from C/S to alpha assumes the VZ framework with G induced entirely by these fields.
+
+# Step 3: radial lattice check (radial.py), after the literature check
+Srednicki radial discretisation (3+1D massless scalar, N = 120 radial sites, angular momentum summed to convergence), spheres of radius n = 10-30.
+
+| n | 10 | 15 | 20 | 25 | 30 |
+|---|---|---|---|---|---|
+| C/S | 5.020 | 5.016 | 5.013 | 5.008 | 5.004 |
+
+- Quadratic fits give S = 0.2945 n^2 and C = 1.466 n^2, so the area-coefficient ratio is 4.98.
+- This reproduces 1807.07357 (about 5) and 2407.16028 (S coefficient 0.29).
+
+**Correction to step 2.** C/S is NOT regulator-independent across lattice-type cutoffs. In 3+1D:
+
+| cutoff | C/S |
+|---|---|
+| smooth heat kernel | 1 |
+| full cubic lattices, three stencils | 3.5-3.8 (small regions, still drifting slightly with R) |
+| radial-only lattice | 5.0 |
+
+What survives:
+- Within one family (full cubic stencils) the ratio is nearly fixed (about ±4%) while S itself changes by up to 1.9x. Literature check: no paper compares stencils; 1807.07357 calls the ratio scheme-dependent.
+- Every sharp cutoff tried gives C/S well above 1, in the range 3.5-5.
+
+**Reading (revised).** If gravity is induced by free-field entanglement with a sharp cutoff, VZ-type jitter would be enhanced by a factor of roughly 3.5-5 over alpha = 1. The exact factor depends on the cutoff's structure, not just its size; only smooth or holographic cutoffs give 1. That makes the jitter strength a probe of the cutoff's type, but not a clean number.
