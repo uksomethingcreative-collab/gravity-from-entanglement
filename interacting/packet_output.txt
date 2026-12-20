@@ -1,0 +1,18 @@
+free control (correlation matrices): ratio exact/local, energy fraction inside A
+   N= 18 l=  8  exact 9.7928  local 9.6243  ratio 1.0175  inside 1.000
+   N= 18 l= 10  exact 12.5050  local 12.2711  ratio 1.0191  inside 1.002
+   N=400 l= 10  exact 9.8906  local 9.7350  ratio 1.0160  inside 1.001
+   N=400 l= 20  exact 17.7514  local 17.7083  ratio 1.0024  inside 1.000
+   N=400 l= 40  exact 30.8603  local 35.6650  ratio 0.8653  inside 1.000
+   N=400 l= 80  exact 34.2445  local 72.7278  ratio 0.4709  inside 1.000
+   N=400 l=160  exact 34.4676  local 158.3400  ratio 0.2177  inside 1.000
+ED N=18 Delta=+0.0 v=1.000 l= 8  exact 9.7931  local 9.6243  ratio 1.0175  inside 1.000  weight on near-pure modes 1e-03
+ED N=18 Delta=+0.0 v=1.000 l=10  exact 20.0510  local 12.2711  ratio 1.6340  inside 1.002  weight on near-pure modes 3e-02
+ED N=18 Delta=+0.3 v=1.184 l= 8  exact 10.8464  local 10.0117  ratio 1.0834  inside 1.000  weight on near-pure modes 2e-02
+ED N=18 Delta=+0.3 v=1.184 l=10  exact 22.9555  local 12.7794  ratio 1.7963  inside 1.001  weight on near-pure modes 5e-02
+ED N=18 Delta=+0.6 v=1.355 l= 8  exact 13.3602  local 10.8087  ratio 1.2361  inside 1.000  weight on near-pure modes 3e-02
+ED N=18 Delta=+0.6 v=1.355 l=10  exact 27.1400  local 13.8628  ratio 1.9578  inside 1.001  weight on near-pure modes 8e-02
+ED N=18 Delta=-0.3 v=0.799 l= 8  exact 11.5888  local 10.0563  ratio 1.1524  inside 1.000  weight on near-pure modes 2e-02
+ED N=18 Delta=-0.3 v=0.799 l=10  exact 24.5682  local 12.8873  ratio 1.9064  inside 1.002  weight on near-pure modes 7e-02
+ED N=18 Delta=-0.6 v=0.568 l= 8  exact 22.4325  local 12.7584  ratio 1.7583  inside 1.001  weight on near-pure modes 8e-02
+ED N=18 Delta=-0.6 v=0.568 l=10  exact 43.6327  local 16.6121  ratio 2.6266  inside 1.002  weight on near-pure modes 2e-01
