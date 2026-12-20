@@ -1,0 +1,20 @@
+N=1200 half-filled fermion chain; packet width sigma = R/3, carrier k_F + q
+ q=0.1:   R | exact d<K> | local (2pi/vF) sum beta deps | ratio | energy inside | packet weight on near-pure modes
+          10 |    4.5753 |    4.5469 | 1.0062 | 0.995 | 5.7e-05
+          20 |    6.3817 |    6.3629 | 1.0030 | 1.002 | 3.3e-04
+          40 |   11.4055 |   11.3572 | 1.0043 | 0.999 | 1.3e-02
+          80 |   22.5941 |   22.4853 | 1.0048 | 0.997 | 3.3e-01
+         160 |   31.6080 |   44.8047 | 0.7055 | 0.997 | 9.7e-01
+         240 |   31.9543 |   67.1224 | 0.4761 | 0.997 | 9.9e-01
+ q=0.3:   R | exact d<K> | local (2pi/vF) sum beta deps | ratio | energy inside | packet weight on near-pure modes
+          10 |    8.9311 |    8.8353 | 1.0108 | 1.001 | 1.1e-03
+          20 |   17.0739 |   16.9694 | 1.0062 | 0.998 | 5.0e-02
+          40 |   30.2939 |   33.5140 | 0.9039 | 0.998 | 9.5e-01
+          80 |   31.9458 |   66.5594 | 0.4800 | 0.997 | 9.9e-01
+         160 |   32.0856 |  132.6278 | 0.2419 | 0.997 | 9.9e-01
+         240 |   32.1124 |  198.6913 | 0.1616 | 0.997 | 1.0e+00
+ R | state | energy | delta S_A | delta<K_A> exact | local (2pi/vF) sum beta deps | ratio
+ 20 | particle      | 0.2261 | = d<K> (first law) | 6.3817 | 6.3629 | 1.0030
+ 20 | density wave  | 0.2261 | 0 (exact)          | 6.1362 | 6.1184 | 1.0029   (twist amplitude 2.318)
+ 40 | particle      | 0.2004 | = d<K> (first law) | 11.4055 | 11.3572 | 1.0043
+ 40 | density wave  | 0.2004 | 0 (exact)          | 10.7018 | 10.6725 | 1.0028   (twist amplitude 3.080)
