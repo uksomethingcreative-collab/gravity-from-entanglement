@@ -1,4 +1,4 @@
-# Towards deriving the branch rule (draft, 20 Dec 2026; literature check pending)
+# Towards deriving the branch rule (draft, 20 Dec 2026)
 
 ## Step 1: which side of the balance can split across branches? (chain1d/branch_split.py)
 Region A (61 sites) on the half-filled fermion chain. Branch 1 has a particle in A, branch 2 has it far away in B, and the third state is their superposition.
@@ -28,4 +28,20 @@ Region A (61 sites) on the half-filled fermion chain. Branch 1 has a particle in
 ## Caveats
 - The step that promotes the balance to an operator is an assumption: that the balance is a gauge constraint rather than a statistical law. It is motivated by Faulkner et al. but not proven here.
 - The area operator in flat space is not defined in this toy.
-- AdS/CFT has an operator relation of this shape (JLMS, 1512.06431: boundary modular Hamiltonian = A_hat/4G + bulk modular Hamiltonian). How much of the above is already known there, or in gravitational-dressing work, is being checked.
+
+## Literature check (agent report, 20 Dec 2026; mostly abstracts or model summaries of the text)
+**Already known**
+- Operator area: JLMS 1512.06431, Eq. 1.2, gives K_bdy = A_hat/4G + K_bulk as an operator equation. It assumes AdS/CFT, small perturbations of one background, and leading order in G.
+- Harlow 1607.03901 has the algebraic version. The area sits in the centre of the algebra, and superposing area sectors adds a Shannon term. So Step 1 (K linear, S picks up ln 2) is a lattice illustration of this known structure, not a new effect.
+- Gravitational constraints force dressing (Donnelly-Giddings 1607.01025).
+- Branch-wise geometry gives the BMV phase (Christodoulou-Rovelli 1808.05842; Belenchia et al. 1807.07015), while semiclassical models give none (Struyve 2510.20991).
+- Caveat on the derivation itself: Jacobson's first law is essentially the integrated linearised Hamiltonian constraint, so promoting it to an operator is close to standard linearised canonical quantum gravity. Step 2 therefore re-derives perturbative quantum gravity's prediction rather than adding new physics.
+
+**Possibly new (no paper found)**
+- Joining Jacobson's flat-space entanglement equilibrium, JLMS/Harlow-style operator area, and BMV/Page-Geilker in one framing: operator constraint (per branch) versus expectation values (average), with the ln-2 branch entropy as exactly what the averaged equation can't account for.
+- Searches found no flat-space JLMS, no operator-valued Jacobson equation, and no holography-BMV paper. That is weak evidence of absence.
+
+**Hedges**
+- In Jacobson's setting K is the fixed vacuum modular Hamiltonian, so its linearity is automatic; the substantive point is the non-linearity of S.
+- A superposition of macroscopically distinct geometries strains JLMS's one-background assumption; Harlow's separate area sectors are the closer analogue.
+- A BMV signal alone may not prove gravity is quantum (Kent 2405.20506; Di Biagio 2511.02683; Danielson-Satishchandran-Wald 2112.10798).
