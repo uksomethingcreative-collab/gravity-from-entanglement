@@ -1,0 +1,2 @@
+L=16 R=4 m2=0.0 sigma=1.0: E=0.8795057 (571s)
+exact delta<K> = 11.1393 | local (improved) 9.7552 | ratio 1.142 | fraction of energy inside the ball 0.979 (1079s)

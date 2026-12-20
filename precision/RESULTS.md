@@ -23,3 +23,16 @@ lattice's exact sine modes (no double-precision step), against double precision 
 - The particle is localised at the lattice scale (98% of its energy within one site), where the lattice's dispersion is far from
   relativistic; Bisognano-Wichmann locality is only expected for excitations smooth on the lattice scale. A smooth wave-packet test
   is the natural next check.
+
+## Smooth particle (mp_smooth.py; 16^3, R = 4, massless, 45 digits; Gaussian-smeared field excitation of width sigma)
+| Particle | E | fraction of energy inside the ball | exact delta<K> | local (improved) | exact/local |
+|---|---|---|---|---|---|
+| single site (mp_check.py) | 2.198 | ~0.98 | 29.184 | 27.128 | 1.08 |
+| sigma = 1 | 0.880 | 0.979 | 11.139 | 9.755 | 1.14 |
+| sigma = 2 | 0.476 | 0.757 | 4.584 | 3.545 | 1.29 |
+The excess grows as the particle is spread out, so it is NOT caused by the particle being localised at the lattice scale (that
+explanation, offered above, is withdrawn). Most likely the lattice modular Hamiltonian deviates from the Bisognano-Wichmann form
+near the edge of the region (known to converge slowly towards the continuum), and smoother packets put more energy near the edge.
+Regions of radius 4 are the practical limit for exact computation here. Conclusion: on these lattices, the local balance holds only
+roughly (8-30% depending on the state); quantitative "Newton's strength" claims from the toy are not reliable beyond that level.
+In the continuum, for conformal fields, Bisognano-Wichmann locality is a theorem.
