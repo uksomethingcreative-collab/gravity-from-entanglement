@@ -1,0 +1,13 @@
+mode N stride sigma | core median R | maxR [1e-4,1e-2] | maxR [1e-6,1e-4] | max R (T>1e-7Tmax) | min gap
+one   802 1   6 | 0.178 | 1.004 | 1.514 | 1.514 | -4.26e-07
+one   802 1   8 | 0.164 | 0.956 | 1.051 | 1.057 | -4.16e-08
+one   802 1  12 | 0.172 | 0.867 | 0.982 | 1.002 | -1.46e-11
+/home/claude/gravity-from-entanglement/referee/qnec/check_pipeline.py:37: RuntimeWarning: divide by zero encountered in divide
+  M=Tc.max(); R=(Spp+6*Sp**2-2*np.pi*(Tm-Tc))/(2*np.pi*Tc)  # excess over the (saturating) vacuum, per unit excitation energy
+one   802 1  16 | 0.129 | 0.792 | 0.938 | 0.962 | +1.76e-11
+one   802 1  24 | 0.088 | 0.626 | 0.827 | 0.875 | +1.74e-11
+one   802 2   6 | 0.139 | 1.518 | 4.051 | 4.051 | -2.88e-05
+one   802 2   8 | 0.142 | 1.164 | 1.519 | 1.519 | -4.16e-06
+one   802 2  12 | 0.164 | 0.955 | 1.155 | 1.214 | -7.05e-08
+one   802 2  16 | 0.126 | 0.837 | 1.030 | 1.072 | -1.54e-09
+one   802 2  24 | 0.087 | 0.641 | 0.858 | 0.899 | +3.34e-11

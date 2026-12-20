@@ -32,3 +32,25 @@ Saturation ratio R = (S'' + 6S'^2)/(2 pi T). The QNEC requires R <= 1.
 - Finite differences in lambda use steps of one site.
 - T_kk = T_{--} = energy density assumes purely right-moving content. The packet has slight dispersion (group velocity cos q).
 - Novelty: no lattice QNEC test was found in a first search; a citation search is pending.
+
+# Referee check (referee/qnec/REPORT.md); supersedes parts of the findings above
+**Normalisation confirmed** (matches Kibe-Roy 2503.17448, Eq. 1.2):
+- T_kk = T_{--} = the full vacuum-subtracted energy density for a right-mover.
+- lambda advances by 2 per step.
+- An independent chiral thermal state (which saturates in the continuum) gives R = 1.013 / 1.003 / 1.0007 at beta = 10 / 20 / 40, stable in L and in step size.
+- An independent re-implementation reproduces the table to 3 decimals. N = 1602 matches N = 802. The clip is harmless.
+
+**New finding (from the referee's check).** For the near-saturating chiral thermal state, R - 1 is about +1.3/beta^2. The lattice overshoots the QNEC by O((a/l)^2) at every scale, not only at a 2-site scale. Finding 3 above ('holds on scales >= ~2 sites') is therefore withdrawn as stated. The correct statement is that lattice corrections violate the bound at relative order (a/l)^2 for states near saturation, while states far from saturation (single-particle cores) satisfy it with a large margin.
+
+**Step dependence (major).** With even-only steps (d lambda = 4), max R is 4.07 / 1.51 / 1.22 / 1.07 / 0.92 for sigma = 6 / 8 / 12 / 16 / 24. So the 'sigma >= 16 stays below 1' threshold and the 2-site scale come from the finite-difference method. 'Tails approach saturation' is not shown to survive the continuum limit: in the 1e-6 to 1e-4 band, R falls with sigma (0.98 / 0.93 / 0.83).
+
+**Interpretation (moderate)**
+- At the energy peak R is negative (S'' < 0), so the 'core median' mixes signs.
+- From a q scan, q sigma R is about 0.6 once q sigma >= 5, while R sits near 0.2 for q sigma of 1-3. So the 1/(q sigma) scaling is only asymptotic.
+- The link to Ecker et al. 1901.04499 (holographic, large c) is a loose analogy only.
+- The group velocity is cos q, so the packet is not purely right-moving (about a 2% effect).
+- The two-endpoint region is not strictly the single-cut QNEC; a single-cut version agrees within 1-2%. At sigma = 24 the far endpoint causes a spurious -3.4e-7 gap.
+
+**Novelty.** No lattice QNEC numerics were found, but the citation search failed (Semantic Scholar blocked, INSPIRE query unsuccessful). Still unconfirmed.
+
+**Possible next step.** Derive the O((a/beta)^2) lattice correction for the chiral thermal state analytically (from the cos-k dispersion), to check its coefficient (about 1.3) and sign. It is a small, sharp and possibly new result.

@@ -1,0 +1,16 @@
+sigma=12 two: min gap -2.45e-11 at step 15 (T/Tmax=4.0e-08, of 200 steps); core R at steps c-3..c+3: -0.005 -0.037 -0.057 -0.063 -0.054 -0.032 0.001
+sigma=12 one: min gap +2.56e-06 at step 16 (T/Tmax=1.0e-07, of 200 steps); core R at steps c-3..c+3: -0.004 -0.036 -0.056 -0.063 -0.055 -0.033 -0.001
+sigma=24 two: min gap -3.44e-07 at step 198 (T/Tmax=-1.2e-28, of 200 steps); core R at steps c-3..c+3: -0.025 -0.029 -0.032 -0.033 -0.032 -0.029 -0.024
+/home/claude/gravity-from-entanglement/referee/qnec/check_details.py:14: RuntimeWarning: divide by zero encountered in divide
+  R=(Spp+6*Sp**2)/(2*np.pi*Tm); c=np.argmax(Tm)
+sigma=24 one: min gap +2.56e-06 at step 198 (T/Tmax=0.0e+00, of 200 steps); core R at steps c-3..c+3: -0.024 -0.029 -0.032 -0.033 -0.032 -0.029 -0.024
+core median R (T>0.1Tmax), two-endpoint, stride 1, and q*sigma*R
+ q=0.15 sigma= 8  medianR=0.232  q*sigma*R=0.28  weightedR=0.091
+ q=0.15 sigma=16  medianR=0.223  q*sigma*R=0.54  weightedR=0.092
+ q=0.15 sigma=32  medianR=0.126  q*sigma*R=0.61  weightedR=0.059
+ q=0.30 sigma= 8  medianR=0.161  q*sigma*R=0.39  weightedR=0.084
+ q=0.30 sigma=16  medianR=0.127  q*sigma*R=0.61  weightedR=0.057
+ q=0.30 sigma=32  medianR=0.067  q*sigma*R=0.64  weightedR=0.031
+ q=0.60 sigma= 8  medianR=0.112  q*sigma*R=0.54  weightedR=0.050
+ q=0.60 sigma=16  medianR=0.061  q*sigma*R=0.59  weightedR=0.028
+ q=0.60 sigma=32  medianR=0.032  q*sigma*R=0.61  weightedR=0.015
