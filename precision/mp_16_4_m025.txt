@@ -1,0 +1,14 @@
+L=16 R=4 m2=0.25: 257 ball sites, 4096 modes, E=2.2883161 (532s)
+exact delta<K> = 31.652774  (1073s)
+largest modular energies eps and their share of delta<K>:
+   nu-1/2 = 3.966e-17  eps = 37.7661  share 0.537
+   nu-1/2 = 1.284e-14  eps = 31.9858  share 0.000
+   nu-1/2 = 1.284e-14  eps = 31.9858  share 0.000
+   nu-1/2 = 2.236e-14  eps = 31.4315  share 0.181
+   nu-1/2 = 2.581e-14  eps = 31.2878  share 0.000
+   nu-1/2 = 2.581e-14  eps = 31.2878  share 0.000
+   nu-1/2 = 2.626e-14  eps = 31.2708  share 0.050
+   nu-1/2 = 7.175e-13  eps = 27.963  share 0.001
+double precision, clip 1e-14: delta<K> = 29.1907
+double precision, clip 1e-12: delta<K> = 26.2163
+double precision, clip 1e-10: delta<K> = 22.3088
