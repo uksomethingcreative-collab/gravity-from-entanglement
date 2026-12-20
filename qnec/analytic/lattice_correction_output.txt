@@ -1,0 +1,7 @@
+I0 = 3.2898681337 (pi^2/3 = 3.2898681337)   I2 = 15.1525252720 (7 pi^4/30 = 22.7287879079)
+s = pi/(6b) [1 + 2.3029/b^2], e = pi/(12 b^2) [1 + 3.4544/b^2]  ->  R = 1 + 1.1515 / b^2  (closed form: ?)
+beta= 10  exact lattice R (L >> beta) = 1.013248   expansion 1 + 1.151/b^2 = 1.011515
+beta= 20  exact lattice R (L >> beta) = 1.002960   expansion 1 + 1.151/b^2 = 1.002879
+beta= 40  exact lattice R (L >> beta) = 1.000724   expansion 1 + 1.151/b^2 = 1.000720
+beta= 80  exact lattice R (L >> beta) = 1.000180   expansion 1 + 1.151/b^2 = 1.000180
+referee's finite-L measurement (check_thermal.py, L ~ 3 beta, interval minus half vacuum): 1.013 / 1.003 / 1.0007 at beta 10/20/40
