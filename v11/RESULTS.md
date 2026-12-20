@@ -23,12 +23,12 @@ Split, hold, recombine (d = 8a, hold 200a/c, smooth ramps of duration tau). What
 |---|---|---|---|---|---|
 | D_dyn / D_static | 1.96 | 1.74 | 0.85 | 0.19 | 0.001 |
 
-- Slow separations (tau >> d/c) leave no record, so the branches can recombine.
+- Slow separations (tau >> d/c) leave no radiated record, so the branches can recombine, provided nothing else has interacted with the field difference.
 - Fast ones (tau of order d/c) leave radiation, and the branching is permanent.
-- In BMV, tau / (d/c) is about 1e12 and the mass is tiny, so the law predicts the coherence survives.
+- In BMV, tau / (d/c) is about 1e12 and the mass is tiny, so little is lost to radiation. But the beads still become entangled with each other through the field difference, which is the BMV effect itself.
 
 ## Reading
-Branch geometries split for good only when the difference is radiated away. That needs Planck-scale masses moved at near light-speed timescales, or, presumably, extreme environments such as horizons. Gentle superpositions of gentle geometries can rejoin.
+Branch geometries split for good when the difference is radiated away, or when any other system that feels the field difference records it (the other BMV bead, or a probe clock). Referee correction: the earlier 'only by radiation' was overstated. That needs Planck-scale masses moved at near light-speed timescales, or, presumably, extreme environments such as horizons. Gentle superpositions of gentle geometries can rejoin.
 
 ## Contrast with the noise version
 Diosi-Penrose collapse (a 'tendency plus noise' model) gives a rate E_G/hbar that grows with the gravitational self-energy, with no reversibility. The two make different predictions, which experiments could separate.
@@ -52,12 +52,14 @@ Diosi-Penrose collapse (a 'tendency plus noise' model) gives a rate E_G/hbar tha
 | prediction | 1 | .995 | .969 | .878 | .732 | .540 |
 
 **Findings.**
+- **Referee: this script illustrates, it does not test.** The physical states are written by hand, the constraint check is a tautology, the visibility is abs(cos(w dPhi t/2)) by construction, and the tendency row is printed text.
 - **Time is well defined.** Read off a physical clock, conditional evolution is defined in every branch, and no global time is needed. The relative phase between B's branches is m(dPhi_A + dPhi_B) per unit far-clock time (1000, exact): ticking rate times clock lag, as in option 1.
 - **A clock beside a superposed mass becomes a which-branch detector.** Its ticking rate depends on B's branch, so B's interference visibility oscillates as abs(cos(w dPhi t/2)).
-  - This is the discriminating signal: under the tendency (one averaged geometry), A ticks at the same averaged rate in both branches and the visibility stays 1.
+  - Under no-collapse mean-field gravity, A ticks at the averaged rate in both branches and the visibility stays 1. But Page-Geilker already rules that version out, and noise models such as Diosi-Penrose also reduce B's visibility. The distinctive signature is the oscillation and revival, or A-B correlations.
+  - Referee: this is the same physics as BMV (a branch-dependent interaction energy) and is already published: Castro-Ruiz, Giacomini & Brukner, 'Entanglement of quantum clocks through gravity', arXiv:1507.01955 (PNAS 2017).
   - It is the BMV effect seen through a clock: 'each bead keeps its own clock', made operational.
 - **B's own clock losing visibility is not a discriminator.** That is the Zych et al. effect in an external field (1105.4531). Both versions predict it, because the external potential differs between the two locations either way.
-- **Penrose's 'which time?' objection.** In the constrained (timeless) picture, time is whatever physical clock you read. Different clocks give different, but each well-defined, relational evolutions. The ambiguity becomes a choice of reference clock, not an inconsistency. This matches quantum-reference-frame treatments (literature check pending).
+- **Penrose's 'which time?' objection.** In the constrained (timeless) picture, time is whatever physical clock you read. Different clocks give different, but each well-defined, relational evolutions. The ambiguity becomes a choice of reference clock, not an inconsistency. Referee: overstated. The toy's shared far-away clock and fixed background supply exactly the time identification Penrose says is missing, so it does not answer him. The relational line is in Castro-Ruiz et al. 1908.10165 and related work.
 
 # Recoil follow-up (recoil.py)
 **Set-up.** With recoil (mass and an equal 'lab' mass move +-d/2, so the centre of mass is fixed), the source difference has no dipole. This matches real gravity, where the leading radiation is quadrupole. d = 8, hold 400.
@@ -66,12 +68,12 @@ Diosi-Penrose collapse (a 'tendency plus noise' model) gives a rate E_G/hbar tha
 
 | tau | 16 | 32 | 64 | 128 | tail |
 |---|---|---|---|---|---|
-| no recoil (dipole) | 2.1e-1 | 5.3e-2 | 3.2e-3 | 1.6e-4 | tau^-3.5 |
+| no recoil (dipole) | 2.1e-1 | 5.3e-2 | 3.2e-3 | 1.6e-4 | tau^-3.5 (box artefact) |
 | recoil (quadrupole) | 1.7e-2 | 1.4e-3 | 7.9e-5 | 4.2e-6 | tau^-4.0 |
 
-- Recoil cuts the permanent part by 10-40x.
+- Recoil cuts the permanent part by 10-40x here, but that factor is box-specific; in the continuum the suppression grows like (tau/d)^2, about 8x to 1000x across this range.
 - With recoil the tail is tau^-4, consistent with the quadrupole graviton number N ~ (m/m_P)^2 (d/c tau)^4 of Belenchia et al.
-- Caveat: the no-recoil tail (-3.5) is steeper than the naive dipole -2. The smooth sin^2 ramp and the finite box both suppress it, so the dipole exponent here is not clean.
+- Referee correction (major): the lattice tails are box artefacts, because at large tau every box mode sits in the ramp's fast-falling tail. In the continuum (referee/v11/check_ramps.py), the dipole tail is -2.0 for both sin^2 and sin^4 ramps, while the lattice gave -4.3/-4.0 (sin^2, L = 64/128) and -11.5/-3.6 (sin^4). The quadrupole continuum tail is -4.0 (sin^4) and about -3.8 (sin^2, an extra log from the ramp's kink). So the -4 above is the right answer only partly for the right reason.
 
 # Literature check (agent, 20 Dec 2026)
 **Known**
@@ -89,7 +91,8 @@ Diosi-Penrose collapse (a 'tendency plus noise' model) gives a rate E_G/hbar tha
 - It is recast relationally by Castro-Ruiz et al. 1908.10165, Giacomini & Brukner 2012.13754 and Foo, Mann & Zych 2302.03259. Our Page-Wootters result fits that line. It is not a consensus answer, and nobody derives E_G/hbar from it.
 - Zych et al. 1105.4531: proper time as which-path information (B's own clock in branch_clocks.py).
 
-**Possibly new (modest)**
-- One toy showing the static overlap exp(-D) and the fast-ramp irreversible limit of about 2D together; the factor 2 was not seen stated anywhere.
-- The probe-clock-in-the-superposed-source's-field test as an explicit law-versus-tendency discriminator, in a Page-Wootters constraint picture.
-- An explicit side-by-side of the branch law (splitting only by radiation or horizons) with Diosi-Penrose (spontaneous collapse).
+**Possibly new (modest, after referee)**
+- An explicit side-by-side of the branch law (splitting by radiation, by records in other systems, or by horizons) with Diosi-Penrose (spontaneous collapse).
+- Withdrawn: the 'factor 2' (each sudden jump radiates one static dressing difference and the two add; on the lattice it swings from 1.87 to 2.22 with hold time). Withdrawn: the probe clock as new (Castro-Ruiz, Giacomini & Brukner 1507.01955).
+
+Referee report: referee/v11/REPORT.md. The horizons/ calculation was added after the referee pass and has not been refereed.

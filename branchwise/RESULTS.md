@@ -25,7 +25,7 @@ Law: the balance holds in every branch. Tendency: it holds on averages only (sem
 | T2 Page-Geilker 1981 | passes | **fails** | passes |
 | T3 signalling (Alice's Z/X choice visible in Bob's probe) | none (exactly 0) | n/a | **signals**: total variation 0.39, Bob right 70% per run |
 
-- The law version passes T2 and T3 by construction, because it is linear quantum mechanics with branch-correlated geometry.
+- The law version passes T2 and T3 by construction, because it is linear quantum mechanics with branch-correlated geometry. In the script, T1 and T2 are printed text and T3's 'law' rows are the same expression typed twice, so this table is an illustration, not a test. The tendency-plus-collapse signalling is the known Gisin/Polchinski argument.
 - The tendency version needs collapse to pass T2. With collapse, mean-field gravity becomes a non-linear Schrodinger equation, which allows faster-than-light signalling (T3). This is a known result (Gisin-type non-linearity; discussed for Schrodinger-Newton in the literature), reproduced here in a two-branch toy.
 - The tendency's only escape is classical gravity plus intrinsic noise (Diosi-Penrose, Oppenheim's classical-quantum gravity, 2203.01982). The noise washes out the signal, but then T1 gives no entanglement and the noise itself must show up as decoherence or diffusion. That is experimentally constrained and being tested now.
 - So the tests that decide between the two are real experiments: BMV (law: entanglement; tendency+noise: none) and decoherence/diffusion bounds. Neither can be settled by computation.

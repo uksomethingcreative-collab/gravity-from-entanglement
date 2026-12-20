@@ -14,7 +14,7 @@ We tested one idea from Josh's book *The Breathing Whole*: that gravity is clock
 5. **BMV tabletop tests.** The gravitational phase equals each mass's own ticking rate times its gravitational clock lag. "Each branch keeps its own clock" predicts entanglement. The rival "one shared clock" versions are excluded or squeezed by data.
 
 6. **On a 1D chain the local balance holds to 0.3–1%** for regions of 10–80 sites (free fermions, `chain1d/`). A classical-style wave with the same energy as a particle changes no region's entanglement, exactly, yet carries the same modular energy. So gravity tracks energy (Section 8).
-7. **The balance has to be a law that holds in every branch.** The local balance cannot tell a particle in two places at once from one in an unknown place. Imposed on averages (Jacobson's semiclassical form), it predicts no BMV entanglement. It also fails Page–Geilker (1981) or, with collapse, allows faster-than-light signalling. Requiring the balance for every allowed state turns it, by the polarisation identity, into an operator constraint. Linearity then gives each branch its own geometry, which reproduces the BMV phase, passes Page–Geilker and allows no signalling. This mirrors known results (JLMS, Harlow) in a flat-space, Jacobson setting. Only experiments decide between this and "classical gravity plus noise" (Section 9).
+7. **The balance has to be a law that holds in every branch.** The local balance cannot tell a particle in two places at once from one in an unknown place. Imposed on averages (Jacobson's semiclassical form), it predicts no BMV entanglement. It also fails Page–Geilker (1981) or, with collapse, allows faster-than-light signalling. Imposed as an operator constraint (the linearised Hamiltonian constraint quantised, i.e. standard perturbative quantum gravity), the balance gives each branch its own geometry. That reproduces the BMV phase, passes Page–Geilker and allows no signalling. This is known physics (JLMS, Harlow, the BMV literature) seen through Jacobson's flat-space balance; a referee check showed our attempt to *derive* the operator form from 'law' needs an extra premise (Section 9). Only experiments decide between this and "classical gravity plus noise" (Section 9).
 
 **Approximate results** (limited by lattice size). Adding the balance rule to the toy makes a particle gravitate with roughly Newton's profile. This works only to the extent that the lattice's modular Hamiltonian is local, and on regions we can afford (radius ≤ 4) it is local only to within 8–30%, depending on the state. Earlier claims of "within a few per cent" were numerical artefacts and are withdrawn (Section 7).
 
@@ -131,8 +131,8 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
 
 ## 9. The branch rule (`branchwise/`; details in `branchwise/RESULTS.md` and `DERIVATION.md`)
 - **BMV.** Balance imposed per branch gives the entangling phase to 2% (lattice). Balance on averages gives exactly 0.
-- **Which side splits.** Modular energy splits linearly across branches (to 8×10⁻⁴), while entropy carries an extra 0.67 ≈ ln 2 of "which branch" entanglement. The entropy form therefore cannot be imposed state by state.
-- **Law ⇒ operator.** If the balance holds for every allowed state, the polarisation identity makes it an operator constraint (A/4G + K = const on the physical subspace). Linearity then forces branch-correlated geometry. Its expectation value is Jacobson's equation.
+- **Which side splits.** Modular energy splits linearly across branches (to 8×10⁻⁴), while entropy carries an extra 0.67 ≈ ln 2 of "which branch" entanglement. So Jacobson's first-order entropy form cannot be imposed state by state; Harlow's version, which includes the Shannon term, can.
+- **Law ⇒ operator (weaker than first claimed).** The polarisation identity turns 'the balance holds in expectation for every state of V' into P_V C P_V = 0, not C|ψ⟩ = 0, and the result depends on the choice of V: the averaged-geometry state also passes if V is just its own span. Branch-correlated geometry follows only with an extra premise: every matter configuration has an allowed balanced state (with C diagonal). With that premise stated, the step is a re-expression of standard linearised canonical quantum gravity, not a derivation of it. (Referee, `referee/v11/REPORT.md`.)
 - **Law against tendency:**
 
   | | Law | Tendency (averages) |
@@ -148,7 +148,7 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
   - The BMV phase from superposed geometries (Christodoulou–Rovelli 1808.05842; Belenchia et al. 1807.07015).
   - Semiclassical models give none (Struyve 2510.20991).
   - At weak field the law version is ordinary perturbative quantum gravity.
-- **Possibly new.** The flat-space framing that joins Jacobson's equilibrium, the "law ⇒ operator" step, and BMV / Page–Geilker. No paper found, but the search was not exhaustive.
+- **Possibly new (modest).** A flat-space framing that sets Jacobson's equilibrium on expectation values against its operator form, and compares the two on BMV and Page–Geilker. No paper found, but the search was not exhaustive. The illustrative scripts (`law_vs_tendency.py`, `law_implies_branches.py`) build their key outcomes in; they illustrate, not test.
 
 ## Literature context
 
