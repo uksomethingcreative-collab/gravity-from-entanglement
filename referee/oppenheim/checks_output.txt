@@ -1,0 +1,15 @@
+1. DP rate, Diosi master eq (G/2hbar) / TD kappa=2 total :  86 /s
+   DP rate, Penrose E_G=G*intint drho drho/r, tau=hbar/E_G: 172 /s  (script)
+   TD feedback potential noise with kappa=1: hbar G/(1 |x-y|)
+   TD feedback potential noise with kappa=2: hbar G/(2 |x-y|)
+   granular self-term N G m^2/R0 = 2.5e-40 J vs smooth 9.1e-33 J (ratio 3e-08): 'larger still' is negligible
+2. L=4000     ratio 1.6e-39 ; lp_red/L = 2.0e-38
+2. L=5        ratio 1.3e-36 ; lp_red/L = 1.6e-35
+2. L=0.00025  ratio 2.6e-32 ; lp_red/L = 3.2e-31
+3. script S_VZ=2.7e-43 /Hz ; LLCZ printed peak (2.62e-23)^2=6.9e-46 ; script/peak=394
+   mode suppression at f=1 Hz, L=250 um: (wL/c)^2=2.7e-23 (no IR cut), (wL/c)^4=7.5e-46 (IR cut)
+   VZ at BMV modes: 7.4e-66 or 2.0e-88 vs S_TD(250um)=7.0e-75
+4. dephasing of bead by VZ-sized Phi noise: 1e+31 /s  (same formula with S_TD gives 72 /s = DP order: check)
+   acceleration ASD at smoothing 0.001 m: 5e-02 m/s^2/rtHz (LISA Pathfinder ~1e-15)
+   acceleration ASD at smoothing 1 m: 5e-05 m/s^2/rtHz (LISA Pathfinder ~1e-15)
+   CQ diffusion window (Janse et al.): 1e-35..1e-24 = 11 orders; claimed excess over minimal: 30-39 orders
