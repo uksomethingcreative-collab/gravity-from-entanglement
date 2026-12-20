@@ -1,4 +1,5 @@
-"""General result: with density of states g(eps) = (1/v)(1 + kappa eps^2 + ...) near the Fermi point (particle-hole symmetric),
+"""NOTE (referee): docstring coefficients below were drafts; correct values: I2 = 7 pi^4/45, s ~ 1 + (7pi^2/15) kappa T^2, e ~ 1 + (7pi^2/10) kappa T^2, R = 1 + (7pi^2/30) kappa T^2; cos band kappa=1/2 -> 7pi^2/60.
+General result: with density of states g(eps) = (1/v)(1 + kappa eps^2 + ...) near the Fermi point (particle-hole symmetric),
   s = s0 [1 + (7 pi^2/30) kappa T^2],  e = e0 [1 + (7 pi^2/20) kappa T^2],  R = 6 s^2/(2 pi e) = 1 + (7 pi^2/60) kappa T^2.
 (I2 = 7 pi^4/45, I0 = pi^2/3.) Cosine band: eps = sin p -> kappa = +1/2 -> 7 pi^2/120 ... times 2? check: here T = 1/beta and
 the cos band gives coefficient 7 pi^2/60 = 1.1515 with kappa = 1/2 -> formula must be (7 pi^2/30) kappa. Verify numerically with

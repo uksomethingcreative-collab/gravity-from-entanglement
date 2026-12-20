@@ -1,0 +1,9 @@
+L=  30 S_chiral - S_vac/2   S'=0.053830  R=1.013458
+L=  30 S_chiral (no split)  S'=0.059394  R=1.222991
+L= 100 S_chiral - S_vac/2   S'=0.053824  R=1.013272
+L= 100 S_chiral (no split)  S'=0.055491  R=1.076028
+L= 200 S_chiral - S_vac/2   S'=0.053824  R=1.013255
+L= 200 S_chiral (no split)  S'=0.054657  R=1.044622
+L= 400 S_chiral - S_vac/2   S'=0.053824  R=1.013251
+L= 400 S_chiral (no split)  S'=0.054240  R=1.028918
+exact thermodynamic limit (beta=10): R = 1.013248, s = 0.053824; no-split S_chiral has S' = s + 1/(6L) + ...

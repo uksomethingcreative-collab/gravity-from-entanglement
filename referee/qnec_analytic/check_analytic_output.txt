@@ -1,0 +1,46 @@
+int x^3 f 7*pi**4/120 = 5.682196976983476  numeric 5.682196976983477
+int x^3 n pi**4/15 = 6.493939402266829  numeric 6.493939402266822
+fermion int x f = pi**2/12  int x^3 f = 7*pi**4/120    boson int x n = pi**2/6  int x^3 n = pi**4/15
+I0 = 3.2898681337 vs pi^2/3 = 3.2898681337 ; I2 = 15.1525252720 vs 7pi^4/45 = 15.1525252720
+fermion: s rel coeff 7*pi**2/15*kappa T^2, e rel coeff 7*pi**2/10*kappa T^2, R-1 = 7*pi**2/30*kappa T^2 = 2.30291 kappa T^2
+    T_kk = e        : R-1 = 7*pi**2/30 kappa T^2  (+2.3029)
+    T_kk = j_E      : R-1 = 14*pi**2/15 kappa T^2  (+9.2116)
+    T_kk = Ts/2     : R-1 = 7*pi**2/15 kappa T^2  (+4.6058)
+    T_kk = Pi       : R-1 = 0 kappa T^2  (+0.0000)
+    T_kk = (e+Pi)/2 : R-1 = 7*pi**2/60 kappa T^2  (+1.1515)
+boson: s rel coeff 4*pi**2/15*kappa T^2, e rel coeff 2*pi**2/5*kappa T^2, R-1 = 2*pi**2/15*kappa T^2 = 1.31595 kappa T^2
+    T_kk = e        : R-1 = 2*pi**2/15 kappa T^2  (+1.3159)
+    T_kk = j_E      : R-1 = 8*pi**2/15 kappa T^2  (+5.2638)
+    T_kk = Ts/2     : R-1 = 4*pi**2/15 kappa T^2  (+2.6319)
+    T_kk = Pi       : R-1 = 0 kappa T^2  (+0.0000)
+    T_kk = (e+Pi)/2 : R-1 = pi**2/15 kappa T^2  (+0.6580)
+
+exact numerics: R for several T_kk definitions (chiral, L >> beta)
+sin p (cos band)  beta=  0.5  R[e]=0.854493  R[j_E]=1.650224  R[Ts/2]=0.323664  R[Pi]=0.697889  R[(e+Pi)/2]=0.768292   (R[e]-1)*b^2=-0.0364
+sin p (cos band)  beta=  1.0  R[e]=0.963169  R[j_E]=1.778766  R[Ts/2]=0.607345  R[Pi]=0.794634  R[(e+Pi)/2]=0.870822   (R[e]-1)*b^2=-0.0368
+sin p (cos band)  beta=  2.0  R[e]=1.082883  R[j_E]=1.794145  R[Ts/2]=0.977029  R[Pi]=0.917450  R[(e+Pi)/2]=0.993326   (R[e]-1)*b^2=0.3315
+sin p (cos band)  beta=  5.0  R[e]=1.062876  R[j_E]=1.305770  R[Ts/2]=1.114353  R[Pi]=0.985818  R[(e+Pi)/2]=1.022897   (R[e]-1)*b^2=1.5719
+sin p (cos band)  beta= 10.0  R[e]=1.013248  R[j_E]=1.057336  R[Ts/2]=1.027956  R[Pi]=0.998248  R[(e+Pi)/2]=1.005692   (R[e]-1)*b^2=1.3248
+sin p (cos band)  beta= 20.0  R[e]=1.002960  R[j_E]=1.011996  R[Ts/2]=1.005980  R[Pi]=0.999949  R[(e+Pi)/2]=1.001452   (R[e]-1)*b^2=1.1840
+sin p (cos band)  beta= 40.0  R[e]=1.000724  R[j_E]=1.002907  R[Ts/2]=1.001452  R[Pi]=0.999997  R[(e+Pi)/2]=1.000361   (R[e]-1)*b^2=1.1592
+sinh p            beta=  0.5  R[e]=0.611348  R[j_E]=0.192587  R[Ts/2]=0.438847  R[Pi]=0.906885  R[(e+Pi)/2]=0.730352   (R[e]-1)*b^2=-0.0972
+sinh p            beta=  1.0  R[e]=0.756618  R[j_E]=0.380445  R[Ts/2]=0.616802  R[Pi]=0.947752  R[(e+Pi)/2]=0.841468   (R[e]-1)*b^2=-0.2434
+sinh p            beta=  2.0  R[e]=0.875785  R[j_E]=0.620123  R[Ts/2]=0.787479  R[Pi]=0.978656  R[(e+Pi)/2]=0.924367   (R[e]-1)*b^2=-0.4969
+sinh p            beta=  5.0  R[e]=0.964918  R[j_E]=0.873047  R[Ts/2]=0.934370  R[Pi]=0.996770  R[(e+Pi)/2]=0.980586   (R[e]-1)*b^2=-0.8770
+sinh p            beta= 10.0  R[e]=0.989472  R[j_E]=0.959393  R[Ts/2]=0.979486  R[Pi]=0.999580  R[(e+Pi)/2]=0.994500   (R[e]-1)*b^2=-1.0528
+sinh p            beta= 20.0  R[e]=0.997193  R[j_E]=0.988891  R[Ts/2]=0.994430  R[Pi]=0.999964  R[(e+Pi)/2]=0.998576   (R[e]-1)*b^2=-1.1230
+sinh p            beta= 40.0  R[e]=0.999285  R[j_E]=0.997148  R[Ts/2]=0.998573  R[Pi]=0.999998  R[(e+Pi)/2]=0.999641   (R[e]-1)*b^2=-1.1440
+predictions (7pi^2/30)*0.5 = 1.1515 ; Pi-definition leading term vanishes -> check O(T^4)
+
+chiral bosons, eps = 2 sin(p/2): dp/deps = 1/sqrt(1-eps^2/4) -> kappa = 1/8 ; predicted R-1 = (2pi^2/15)(1/8) T^2 = 0.1645 T^2
+   beta=  5  R-1=+7.4262e-03  (R-1) b^2 = 0.1857
+   beta= 10  R-1=+1.6852e-03  (R-1) b^2 = 0.1685
+   beta= 20  R-1=+4.1362e-04  (R-1) b^2 = 0.1654
+   beta= 40  R-1=+1.0296e-04  (R-1) b^2 = 0.1647
+
+Lorentz-invariant: massless Dirac + massive Dirac(m=1). Ratio with c = c_IR = 1 (should be <= 1 if the 6/c QNEC applied with c_IR):
+   beta= 0.5  R(c_IR=1) = 1.9630   R(c_UV=2) = 0.9815
+   beta= 1.0  R(c_IR=1) = 1.8628   R(c_UV=2) = 0.9314
+   beta= 2.0  R(c_IR=1) = 1.5785   R(c_UV=2) = 0.7892
+   beta= 5.0  R(c_IR=1) = 1.0804   R(c_UV=2) = 0.5402
+   beta=20.0  R(c_IR=1) = 1.0000   R(c_UV=2) = 0.5000

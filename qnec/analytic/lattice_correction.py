@@ -1,4 +1,5 @@
-"""Lattice correction to QNEC saturation for the chiral thermal state of the free-fermion chain (eps = -cos k, v_F = 1, c = 1).
+"""NOTE (referee): docstring coefficients below were drafts; correct values: I2 = 7 pi^4/45, s ~ 1 + (7pi^2/15) kappa T^2, e ~ 1 + (7pi^2/10) kappa T^2, R = 1 + (7pi^2/30) kappa T^2; cos band kappa=1/2 -> 7pi^2/60.
+Lattice correction to QNEC saturation for the chiral thermal state of the free-fermion chain (eps = -cos k, v_F = 1, c = 1).
 For an interval L >> beta, S_R(L) = s L + const, so S' = s, S'' -> 0 and the QNEC ratio is R = 6 s^2 / (2 pi e) = 3 s^2/(pi e),
 s, e = entropy and energy density of the right movers (vacuum-subtracted energy). Continuum: s = pi/(6 beta), e = pi/(12 beta^2), R = 1.
 Lattice: right movers near k_F, p = k - pi/2, eps = sin p, density of states dp/d eps = 1/sqrt(1 - eps^2) = 1 + eps^2/2 + ...
