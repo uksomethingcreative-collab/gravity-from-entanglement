@@ -9,6 +9,6 @@ Idea and direction: Josh Butler. Calculations and code: Claude (Anthropic). Ever
 explicit toy; the open question (why the balance holds) is stated in the note. The note was revised on 20 December 2026 after an
 independent referee check (`referee/`) and an extended-precision rerun (`precision/`): several earlier claims were corrected or withdrawn.
 
-Version 1.0 (20 December 2026).
+Version 1.0 (20 December 2026). Later, in-progress work on lattice tests of the QNEC lives in `qnec/` (status in NOTE.md).
 
-Python 3, numpy, scipy, sympy, mpmath. Each script runs standalone; outputs in `*_output.txt`.
+Python 3; see requirements.txt (numpy, scipy, sympy, mpmath; TeNPy for the interacting runs). Each script runs standalone; outputs in `*_output.txt`.

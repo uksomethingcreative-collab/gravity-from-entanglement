@@ -150,6 +150,16 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
   - At weak field the law version is ordinary perturbative quantum gravity.
 - **Possibly new (modest).** A flat-space framing that sets Jacobson's equilibrium on expectation values against its operator form, and compares the two on BMV and Page–Geilker. No paper found, but the search was not exhaustive. The illustrative scripts (`law_vs_tendency.py`, `law_implies_branches.py`) build their key outcomes in; they illustrate, not test.
 
+
+## QNEC work (after v1.0) -- IN PROGRESS, not refereed as a whole
+Lattice tests of the 1+1D quantum null energy condition (QNEC), 2 pi <T_kk> >= S'' + (6/c)(S')^2. Each folder has its own RESULTS/referee notes.
+- `qnec/` : free-fermion ring, moving wave packet. The bound holds for single-particle states, with a large gap; claims about the tails and 'violations' were withdrawn after the referee check.
+- `qnec/analytic/` : chiral thermal state, R = 1 + (7 pi^2/30) kappa T^2 (exact; verified). The 'lattice violation' framing is WITHDRAWN: the result depends on the lattice definition of T_kk (it vanishes with the crystal-momentum definition), and a Lorentz-invariant theory shows the same effect. Textbook Sommerfeld physics.
+- `qnec/kick/` : smooth 'kick' states (CFT-saturating) on free and interacting (XXZ, TeNPy) chains, run under a pre-registered plan.
+  R -> 1 as the kick widens for every interaction strength tested. No interaction effect is resolved; this is a null result (scan/SUMMARY.md).
+- `qnec/kick/estimator/`, `qnec/kick/step2/` : a better estimator, and a matched interacting-minus-free comparison that aims to bound any interaction effect. Ongoing; the null check is being debugged (see step2/NOTES.md).
+- Novelty: no lattice QNEC numerics were found in quick searches, but a proper citation search has not yet been done. No novelty is claimed.
+
 ## Literature context
 
 - **Entanglement equilibrium:** Jacobson 1505.04753.

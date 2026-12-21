@@ -1,0 +1,5 @@
+numpy
+scipy
+sympy
+mpmath
+physics-tenpy>=1.1   # interacting (XXZ) runs: qnec/kick/tebd_kick.py, interacting/
