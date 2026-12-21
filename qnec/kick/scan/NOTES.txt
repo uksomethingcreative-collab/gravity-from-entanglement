@@ -81,3 +81,5 @@ Two-point rates |R-1| (mix) ~ w^-p from w=8 -> 12: Delta=0: 0.0695 -> 0.0433, p 
   Luttinger K (this convention): K = pi/(2(pi - arccos Delta)): 1 (Delta=0), 1.5 (-0.5), 0.75 (+0.5). The plan-referee's umklapp candidate
   w^-(4K-2) gives 2 / 4 / 1; measured rates are pre-asymptotic (free p=1.17 vs band-curvature 2), but the ORDERING test is: E3 (+0.5) should
   converge slower than Delta=0 if K controls it.
+Exact free rate in the scan geometry (scan/free_rate.py): |R-1|mix 0.0693 / 0.0433 / 0.0275 / 0.0212 / 0.0165 at w = 8/12/16/20/24;
+  overall p = 1.32, local p 1.16 / 1.57 / 1.17 / 1.39 (wobbly, not yet 2). Compare like-for-like on 8->12 only: free 1.16 vs Delta=-0.5 1.75.
