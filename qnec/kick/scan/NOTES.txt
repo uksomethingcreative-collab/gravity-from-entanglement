@@ -90,3 +90,6 @@ Pre-stated ordering test (K/umklapp: repulsion should close SLOWER than free, p 
   +0.5: 1.55 -- both interacting chains close faster than free. But the exact free chain's own local exponent wobbles 1.16 / 1.57 / 1.17 / 1.39
   between successive width steps, so a single 8->12 step cannot resolve Delta-dependence at this level. E3 has no chi=256 check (E-row accuracy
   at w=12 verified only at Delta=0, E1).
+E4 (Delta=-0.25, w=12, chi=192, 9077 s) two-site vR: 0.95729 / 0.96722 / 0.96275. |R-1|mix 0.0735 (w=8, D5) -> 0.0373 (w=12): p = 1.68.
+Rates 8->12 (mix): -0.5: 1.75 | -0.25: 1.68 | 0 (exact & TEBD): 1.16 | +0.5: 1.55. All interacting chains ~1.55-1.75; the free chain is the outlier
+  on this step (its own local exponents wobble 1.16-1.57). Main session now hands over to the pre-registered REFEREE.
