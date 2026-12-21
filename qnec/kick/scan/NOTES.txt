@@ -72,3 +72,12 @@ Width-8 summary, R(mix) shift vs free chain at same v and kick: -0.5: -0.0059 (c
 E2 (Delta=-0.5, w=12, chi=192) two-site vR: 0.96275 / 0.96663 / 0.96469 (6909 s). Free baseline at same v, eps=1, w=12 (diagnostic geometry): 0.95824
   -> shift +0.0065 (sign opposite to w=8's -0.0059). Accuracy at w=12 not yet checked (E1 has the exact rows). |R-1| mix: 0.0717 (w=8) -> 0.0353 (w=12),
   free same-v 0.0658 -> 0.0418. Do not read a rate or Delta-dependence until E1 confirms accuracy and the baseline geometry matches the TEBD one.
+E1 (Delta=0, w=12, chi=192, 10264 s) two-site TEBD vs EXACT: 0.95772 vs 0.95739, 0.96627 vs 0.96617, 0.95670 vs 0.95672 -> max diff 3.3e-4
+  (<= 0.8% of |R-1| ~ 0.043): PASSES the 10% check. EXACT matches the diagnostic v=1 baseline (0.95672) -> geometry consistent at v=1.
+CAUTION on 'shift vs free baseline' at v != 1: the diagnostic free chain evolves (3w+10) sites while TEBD evolves v(3w+10) sites, and 'same kick'
+  is ambiguous (eps vs eps*v). So the +-0.006 shifts (w=8: -0.006, w=12: +0.0065 at Delta=-0.5) are not a clean interaction effect. Use the
+  pre-registered observable instead: |R-1| vs w at fixed Delta (TEBD only).
+Two-point rates |R-1| (mix) ~ w^-p from w=8 -> 12: Delta=0: 0.0695 -> 0.0433, p = 1.17; Delta=-0.5: 0.0717 -> 0.0353, p = 1.75.
+  Luttinger K (this convention): K = pi/(2(pi - arccos Delta)): 1 (Delta=0), 1.5 (-0.5), 0.75 (+0.5). The plan-referee's umklapp candidate
+  w^-(4K-2) gives 2 / 4 / 1; measured rates are pre-asymptotic (free p=1.17 vs band-curvature 2), but the ORDERING test is: E3 (+0.5) should
+  converge slower than Delta=0 if K controls it.
