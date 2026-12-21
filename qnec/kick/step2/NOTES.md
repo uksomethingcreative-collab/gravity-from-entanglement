@@ -1,0 +1,22 @@
+# Step 2 notes (pre-registered plan: referee/plan_step2/REPORT.md)
+## Null check, Delta = 0, w = 8, chi = 128 (run_point.py; raw saved)
+dR e / j / mix = -0.0019 / +0.0012 / -0.0004 at th = 0.05. FAILS the pre-registered |dR| <= 5e-4 for e and j.
+Second referee (via Josh, 21 Dec): 'mix passes' must NOT count, since it is two failing numbers cancelling. Adopted: no mix-only fallback.
+Tail-trim diagnosis (from saved raw data):
+
+| th | 0.02 | 0.05 | 0.1 | 0.2 | 0.3 | 0.5 | 0.7 |
+|---|---|---|---|---|---|---|---|
+| dR e | -0.0020 | -0.0019 | -0.0014 | -0.0011 | +0.0001 | +0.0001 | -0.0003 |
+| dR j | +0.0015 | +0.0012 | +0.0011 | +0.0006 | -0.0001 | -0.0001 | -0.0002 |
+
+- The largest single TEBD energy error (about 0.7% of Tmax) sits at the end of the sweep, where T is about 0. So the error lives in the tails, and with th >= 0.3 all three definitions pass.
+- This is a trade-off in the estimator: a wide window smooths sampling aliasing but imports tail errors.
+
+**Free-chain smoothness at th = 0.3**, single offset (smooth_th03.txt): |R-1| = .0677 .0586 .0490 .0421 .0363 .0339 .0307 .0290 .0249 for w = 8-16.
+- Smooth up to w = 12; wiggles of about +-0.004 at w = 12-16.
+- Acceptable for dR, because geometry and offset are matched, so the wiggles cancel in the difference.
+
+**Plan**
+- Primary window th = 0.3 (0.2 and 0.5 as systematics).
+- Null checks at chi = 96 / 128 / 192 for a convergence trend.
+- Proceed to Delta != 0 only if all three definitions pass at th = 0.3 and the error shrinks with chi.
