@@ -27,3 +27,28 @@ diffstep2 R(e/j/mix) 0.723 / 0.708 / 0.719; diffstep1 0.823 / 0.811 / 0.817. Sin
 There is no exact reference at Delta=+0.5, and chi=64 already failed the 10% accuracy check at Delta=0 (see A1), so the error on these numbers is unknown.
 Do not read them as a Delta dependence or, against w=6 (two-site 0.63, chi=48), as a trend in w. A6 (same point, chi=96) is the queued convergence check.
 last-segment trunc 2.0e-05 (A1: 1.3e-05); same caveat as A1, not cumulative. Queue and chi left unchanged; the A1 recommendation on chi still stands.
+
+## 2026-12-21, after A3 (Delta=-0.5, w=8, chi=64, N=208): ran to completion in 1082 s (2 cores, essentially one used)
+Raw diffstep2 R(e/j/mix) 1.424 / 1.438 / 1.431; diffstep1 1.496 / 1.513 / 1.505. last-segment trunc 6.9e-06 (not cumulative).
+NORMALISATION ERROR: every raw R from tebd_kick.py at Delta != 0 lacks a factor of the velocity v. READ BEFORE USING ANY R.
+  e and j/v are both the energy density e = v*T. The null cut moves in units of sites, so the bound is S''+6S'^2 <= 2 pi e/v, not 2 pi e.
+  Quick proof: H -> lam*H with times rescaled leaves the state and S unchanged but multiplies e by lam, so R as coded depends on the units of H.
+  As coded, the CFT limit is 1/v (0.770 at Delta=+0.5, 1.540 at Delta=-0.5), not 1. Correct value: R = v * R_raw. Delta=0 (v=1) is unaffected.
+  The factor is constant within a run, so core selection and medians do not change; finished runs need no rerun for this.
+  Exact check without interaction (diagnostics/velocity_check_free.py/.txt), free fermions with hopping scaled to v, eps=1, w=8, two-site R(mix):
+    raw 0.714 at v=1.299 and 1.438 at v=0.6495; the interacting raw values are 0.719 (A2) and 1.431 (A3). v*R at equal eps*v is identical (0.93069).
+Two-site values times v, R(e) / R(j) / R(mix):
+  Delta   w=6 (chi=48, RESULTS.md)    w=8 (chi=64, A1-A3)
+  -0.5    0.889 / 0.907 / 0.898       0.925 / 0.934 / 0.929
+   0      0.854 / 0.874 / 0.864       0.904 / 0.949 / 0.934   (exact at w=8: 0.925 / 0.942 / 0.931)
+  +0.5    0.813 / 0.803 / 0.824       0.939 / 0.920 / 0.935
+Consequence: the "strong Delta dependence" in RESULTS.md (w=6: above 1 for attraction, well below 1 for repulsion) is mostly this missing factor.
+  At w=8 the three Deltas agree within 0.006 in R(mix). Compared with the free chain at the same v and eps (0.928 at +0.5, 0.934 at -0.5) the
+  differences are +0.007 and -0.005. The chi=64 error at Delta=0 is 0.003 (mix) and 0.02 (e), so no Delta dependence is resolved, nor excluded.
+  Both widths move toward 1, but two widths at different chi do not give a rate.
+eps=1 is also not the same state at each Delta: the kick strength is eps*v. Effect on v*R in the free chain is about 0.003 at w=8, 0.001 at w=16.
+Signal size goes as about v^2: free-chain T_max at w=8 is 1.5e-5 (v=0.6495), 3.5e-5 (v=1), 6.0e-5 (v=1.299). So Delta=-0.5 is the hardest case
+  for truncation, and it has no chi convergence check in the queue (A6 is Delta=+0.5 only). Single-site minus two-site is +0.05 after the factor.
+tebd_kick.py, RESULTS.md, QUEUE and results.txt were NOT changed: results.txt stays in the raw convention so all rows are comparable.
+  If the code is ever fixed, mark the change in results.txt so v is not applied twice. REFEREE must multiply every TEBD row at Delta != 0 by v.
+  For Josh: correct RESULTS.md, decide on the code fix, consider a chi=128 check at Delta=-0.5 (the earlier chi recommendation still stands).

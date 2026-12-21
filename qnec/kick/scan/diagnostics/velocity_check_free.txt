@@ -1,0 +1,10 @@
+free w=8 v=1.0000 eps*v=1.0000 diffstep2 raw R(mix) 0.93069  v*R 0.93069  Tmax 3.52e-05
+free w=8 v=1.2990 eps*v=1.0000 diffstep2 raw R(mix) 0.71646  v*R 0.93069  Tmax 4.58e-05
+free w=8 v=1.2990 eps*v=1.2990 diffstep2 raw R(mix) 0.71406  v*R 0.92757  Tmax 6.04e-05
+free w=8 v=0.6495 eps*v=0.6495 diffstep2 raw R(mix) 1.43840  v*R 0.93424  Tmax 1.46e-05
+free w=8 v=0.6495 eps*v=1.0000 diffstep2 raw R(mix) 1.43293  v*R 0.93069  Tmax 2.29e-05
+free w=16 v=1.0000 eps*v=1.0000 diffstep2 raw R(mix) 0.97248  v*R 0.97248  Tmax 4.55e-06
+free w=16 v=1.2990 eps*v=1.0000 diffstep2 raw R(mix) 0.74863  v*R 0.97248  Tmax 5.91e-06
+free w=16 v=1.2990 eps*v=1.2990 diffstep2 raw R(mix) 0.74809  v*R 0.97177  Tmax 7.75e-06
+free w=16 v=0.6495 eps*v=0.6495 diffstep2 raw R(mix) 1.49853  v*R 0.97329  Tmax 1.90e-06
+free w=16 v=0.6495 eps*v=1.0000 diffstep2 raw R(mix) 1.49727  v*R 0.97248  Tmax 2.96e-06

@@ -4,3 +4,5 @@ A1 EXACT-free N=264 w=8 diffstep1 R(e) 0.92865 R(j) 0.94988 R(mix) 0.93907
 A1 EXACT-free N=264 w=8 diffstep2 R(e) 0.92507 R(j) 0.94180 R(mix) 0.93069
 A2 N=310 Delta=+0.50 w=8 chi=64 diffstep1 R(e) 0.82291 R(j) 0.81062 R(mix) 0.81667 trunc 2.0e-05 maxchi 64 time 1695s
 A2 N=310 Delta=+0.50 w=8 chi=64 diffstep2 R(e) 0.72256 R(j) 0.70814 R(mix) 0.71941 trunc 2.0e-05 maxchi 64 time 1695s
+A3 N=208 Delta=-0.50 w=8 chi=64 diffstep1 R(e) 1.49589 R(j) 1.51338 R(mix) 1.50458 trunc 6.9e-06 maxchi 64 time 1082s
+A3 N=208 Delta=-0.50 w=8 chi=64 diffstep2 R(e) 1.42380 R(j) 1.43777 R(mix) 1.43075 trunc 6.9e-06 maxchi 64 time 1082s
