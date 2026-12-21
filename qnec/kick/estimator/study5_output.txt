@@ -1,0 +1,7 @@
+w=10  t0-parity0 0.03561  parity1 0.03525  both 0.03543
+w=11  t0-parity0 0.03242  parity1 0.03218  both 0.03230
+w=12  t0-parity0 0.02559  parity1 0.02562  both 0.02561
+w=13  t0-parity0 0.02344  parity1 0.02348  both 0.02346
+w=14  t0-parity0 0.02031  parity1 0.02026  both 0.02028
+w=15  t0-parity0 0.01868  parity1 0.01857  both 0.01862
+w=16  t0-parity0 0.01583  parity1 0.01580  both 0.01582

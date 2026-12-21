@@ -1,0 +1,7 @@
+w= 8  parity0 0.05479  parity1 0.05462  both 0.05471
+w= 9  parity0 0.04436  parity1 0.04479  both 0.04458
+w=10  parity0 0.03737  parity1 0.03763  both 0.03750
+w=11  parity0 0.02921  parity1 0.02891  both 0.02906
+w=12  parity0 0.02720  parity1 0.02732  both 0.02726
+w=13  parity0 0.02246  parity1 0.02251  both 0.02249
+w=14  parity0 0.02038  parity1 0.02045  both 0.02041
