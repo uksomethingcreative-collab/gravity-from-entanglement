@@ -21,8 +21,8 @@ def current_terms(D):
         co=np.trace(O.conj().T@Jm)/nrm
         if abs(co)>1e-12: terms.append((co,[(names[a],0),(names[b],1),(names[c],2)]))
     return terms
-def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True):
-    v=vel(D); x0=N//3; t0=3*w+10; xc0=int(x0+v*t0+5*w); nst=10*w//2+4
+def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None):
+    v=vel(D); x0=N//3 if x0 is None else x0; t0=3*w+10; xc0=int(x0+v*t0+5*w); nst=10*w//2+4
     base=dict(L=N,Jxx=1.,Jz=D,hz=0.,bc_MPS='finite',conserve='Sz')
     M=XXZChain(base); sites=M.lat.mps_sites()
     psi=MPS.from_product_state(sites,['up','down']*(N//2),bc='finite')

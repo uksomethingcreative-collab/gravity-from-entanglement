@@ -1,0 +1,15 @@
+# One item per scheduled run, top to bottom. Format: id Delta w chi   (status is tracked in scan/DONE.txt)
+A1 0.0 8 64
+A2 0.5 8 64
+A3 -0.5 8 64
+A4 0.25 8 64
+A5 -0.25 8 64
+A6 0.5 8 96
+B1 0.0 12 64
+B2 0.5 12 64
+B3 -0.5 12 64
+C1 0.0 16 64
+C2 0.5 16 64
+C3 -0.5 16 64
+RING 0 0 0
+REFEREE 0 0 0
