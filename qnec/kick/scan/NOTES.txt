@@ -85,3 +85,8 @@ Exact free rate in the scan geometry (scan/free_rate.py): |R-1|mix 0.0693 / 0.04
   overall p = 1.32, local p 1.16 / 1.57 / 1.17 / 1.39 (wobbly, not yet 2). Compare like-for-like on 8->12 only: free 1.16 vs Delta=-0.5 1.75.
 D3c (Delta=+0.5, w=8, chi=192): two-site vR 0.92382 / 0.93491 / 0.92883 vs D3 chi=128 0.92519 / 0.93426 / 0.92911 -> change <= 0.0014 (mix 0.0003).
   D3 is converged at chi=128 to ~0.001 (e, j) / 0.0003 (mix). |R-1|mix at Delta=+0.5, w=8 = 0.0712.
+E3 (Delta=+0.5, w=12, chi=192, 12876 s) two-site vR: 0.95947 / 0.96728 / 0.96199. |R-1|mix 0.0712 (w=8, D3c) -> 0.0380 (w=12): p = 1.55.
+Pre-stated ordering test (K/umklapp: repulsion should close SLOWER than free, p < 1.16): NOT SUPPORTED. Rates on 8->12: free 1.16, -0.5: 1.75,
+  +0.5: 1.55 -- both interacting chains close faster than free. But the exact free chain's own local exponent wobbles 1.16 / 1.57 / 1.17 / 1.39
+  between successive width steps, so a single 8->12 step cannot resolve Delta-dependence at this level. E3 has no chi=256 check (E-row accuracy
+  at w=12 verified only at Delta=0, E1).
