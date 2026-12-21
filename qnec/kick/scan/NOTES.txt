@@ -21,3 +21,9 @@ Queue left unchanged. Recommendation for Josh: raise chi to >=128 for all items 
 Reading of the chi=128 lines: max bond-energy error 1.4e-6 at t=34 is 4% of T_max at w=8, but would be about 13% at w=12 and 30% at w=16
   (worst bond, unfiltered, and evolution times are longer there). So chi=128 looks adequate for w=8 only; w=12 and w=16 probably need more.
   This supersedes the ">=128 for all items" line above. chi=128 has not been run through the full R pipeline yet.
+
+## 2026-12-21, after A2 (Delta=+0.5, w=8, chi=64, N=310): ran to completion in 1695 s (2 cores, essentially one core used)
+diffstep2 R(e/j/mix) 0.723 / 0.708 / 0.719; diffstep1 0.823 / 0.811 / 0.817. Single-site minus two-site is about 0.10, i.e. about 35% of |R-1| (two-site).
+There is no exact reference at Delta=+0.5, and chi=64 already failed the 10% accuracy check at Delta=0 (see A1), so the error on these numbers is unknown.
+Do not read them as a Delta dependence or, against w=6 (two-site 0.63, chi=48), as a trend in w. A6 (same point, chi=96) is the queued convergence check.
+last-segment trunc 2.0e-05 (A1: 1.3e-05); same caveat as A1, not cumulative. Queue and chi left unchanged; the A1 recommendation on chi still stands.
