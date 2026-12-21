@@ -7,3 +7,9 @@ A2 N=310 Delta=+0.50 w=8 chi=64 diffstep2 R(e) 0.72256 R(j) 0.70814 R(mix) 0.719
 A3 N=208 Delta=-0.50 w=8 chi=64 diffstep1 R(e) 1.49589 R(j) 1.51338 R(mix) 1.50458 trunc 6.9e-06 maxchi 64 time 1082s
 A3 N=208 Delta=-0.50 w=8 chi=64 diffstep2 R(e) 1.42380 R(j) 1.43777 R(mix) 1.43075 trunc 6.9e-06 maxchi 64 time 1082s
 # --- 2026-12-21: rows above are RAW (multiply by v at Delta != 0); rows tagged 'vR' below already include v. ---
+D2 vR N=208 Delta=-0.50 w=8 chi=128 diffstep1 R(e) 0.96732 R(j) 0.97884 R(mix) 0.97304 trunc 1.3e-07 maxchi 128 time 2505s
+D2 vR N=208 Delta=-0.50 w=8 chi=128 diffstep2 R(e) 0.92389 R(j) 0.93284 R(mix) 0.92834 trunc 1.3e-07 maxchi 128 time 2505s
+D1 vR N=264 Delta=+0.00 w=8 chi=128 diffstep1 R(e) 0.92743 R(j) 0.94894 R(mix) 0.93797 trunc 2.8e-07 maxchi 128 time 3206s
+D1 vR N=264 Delta=+0.00 w=8 chi=128 diffstep2 R(e) 0.92497 R(j) 0.94194 R(mix) 0.93054 trunc 2.8e-07 maxchi 128 time 3206s
+D1 EXACT-free N=264 w=8 diffstep1 R(e) 0.92865 R(j) 0.94988 R(mix) 0.93907
+D1 EXACT-free N=264 w=8 diffstep2 R(e) 0.92507 R(j) 0.94180 R(mix) 0.93069

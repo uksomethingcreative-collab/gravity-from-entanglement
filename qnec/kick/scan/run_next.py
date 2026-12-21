@@ -8,6 +8,7 @@ here=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.dirna
 queue=[l.split() for l in open(os.path.join(here,'QUEUE.txt')) if l.strip() and not l.startswith('#')]
 done={l.split()[0] for l in open(os.path.join(here,'DONE.txt')) if l.strip()}
 todo=[q for q in queue if q[0] not in done]
+if len(sys.argv)>1: todo=[q for q in queue if q[0]==sys.argv[1]]   # explicit item (for parallel runs)
 if not todo: print("QUEUE EMPTY"); sys.exit(0)
 iid,D,w,chi=todo[0][0],float(todo[0][1]),int(todo[0][2]),int(todo[0][3])
 print("ITEM",iid,flush=True); t=time.time(); out=open(os.path.join(here,'results.txt'),'a')

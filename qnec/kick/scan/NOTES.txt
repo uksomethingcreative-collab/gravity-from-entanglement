@@ -54,3 +54,9 @@ tebd_kick.py, RESULTS.md, QUEUE and results.txt were NOT changed: results.txt st
   For Josh: correct RESULTS.md, decide on the code fix, consider a chi=128 check at Delta=-0.5 (the earlier chi recommendation still stands).
 
 ## 2026-12-21 (main session, Josh present): v factor fixed in tebd_kick.py (rows now tagged vR); queue revised to chi=128 at w=8 (D1-D5, D1 rechecks the exact free reference), chi=192 at w=12 (E1-E3); A4-A6 and C* removed. If E* cannot finish in one run, mark FAILED with timing and move on.
+
+## 2026-12-21 (main session, run interactively): D1, D2 at chi=128
+D1 (Delta=0, w=8) two-site TEBD vs EXACT: R(e) 0.92497 vs 0.92507, R(j) 0.94194 vs 0.94180, R(mix) 0.93054 vs 0.93069.
+  Differences <= 1.5e-4, i.e. <= 0.25% of |R-1| (0.058-0.075): PASSES the pre-registered 10% check (chi=64 failed it).
+D2 (Delta=-0.5, w=8) two-site vR: 0.92389 / 0.93284 / 0.92834; chi=64 (A3 x v): 0.9248 / 0.9339 / 0.9293 -> chi change <= 0.0011.
+  Free chain at the same v and eps (velocity_check_free): mix 0.934, so the interaction shift is about -0.006 (>> 1.5e-4 accuracy).
