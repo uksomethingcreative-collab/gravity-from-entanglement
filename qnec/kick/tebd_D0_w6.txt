@@ -1,0 +1,2 @@
+N=120 Delta=+0.00 w=6 chi=48 diffstep 1: R(e) 0.7926 R(j) 0.8277 R(mix) 0.8095   [max chi 48, trunc err 1.3e-06, 844 s]
+N=120 Delta=+0.00 w=6 chi=48 diffstep 2: R(e) 0.8540 R(j) 0.8745 R(mix) 0.8638   [max chi 48, trunc err 1.3e-06, 844 s]
