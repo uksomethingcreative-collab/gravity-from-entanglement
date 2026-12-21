@@ -69,3 +69,6 @@ Width-8 summary, R(mix) shift vs free chain at same v and kick: -0.5: -0.0059 (c
   | +0.25: -0.0010 | +0.5: +0.0015 (chi convergence unverified). Attraction lowers R by ~0.006; repulsion within ~0.002 of free.
   Only -0.5 and 0 have convergence/accuracy checks. E1 (Delta=0, w=12, chi=192) started 13:43 as a timing test; E2 (-0.5, w=12) started 14:32
   to test whether the attractive shift shrinks with w.
+E2 (Delta=-0.5, w=12, chi=192) two-site vR: 0.96275 / 0.96663 / 0.96469 (6909 s). Free baseline at same v, eps=1, w=12 (diagnostic geometry): 0.95824
+  -> shift +0.0065 (sign opposite to w=8's -0.0059). Accuracy at w=12 not yet checked (E1 has the exact rows). |R-1| mix: 0.0717 (w=8) -> 0.0353 (w=12),
+  free same-v 0.0658 -> 0.0418. Do not read a rate or Delta-dependence until E1 confirms accuracy and the baseline geometry matches the TEBD one.

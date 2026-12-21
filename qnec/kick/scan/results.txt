@@ -19,3 +19,5 @@ D4 vR N=288 Delta=+0.25 w=8 chi=128 diffstep1 R(e) 1.00612 R(j) 1.04107 R(mix) 1
 D4 vR N=288 Delta=+0.25 w=8 chi=128 diffstep2 R(e) 0.92291 R(j) 0.93381 R(mix) 0.92805 trunc 3.3e-07 maxchi 128 time 3514s
 D5 vR N=238 Delta=-0.25 w=8 chi=128 diffstep1 R(e) 0.97840 R(j) 0.99392 R(mix) 0.98608 trunc 1.9e-07 maxchi 128 time 2914s
 D5 vR N=238 Delta=-0.25 w=8 chi=128 diffstep2 R(e) 0.92117 R(j) 0.93191 R(mix) 0.92648 trunc 1.9e-07 maxchi 128 time 2914s
+E2 vR N=294 Delta=-0.50 w=12 chi=192 diffstep1 R(e) 0.97208 R(j) 0.97701 R(mix) 0.97454 trunc 3.8e-08 maxchi 192 time 6909s
+E2 vR N=294 Delta=-0.50 w=12 chi=192 diffstep2 R(e) 0.96275 R(j) 0.96663 R(mix) 0.96469 trunc 3.8e-08 maxchi 192 time 6909s
