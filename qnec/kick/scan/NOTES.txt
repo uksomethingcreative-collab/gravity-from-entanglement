@@ -18,3 +18,6 @@ diffstep1 is unusable even for the exact state: exact R(mix) across the core ran
 Core has only 4 / 7 / 8 samples at w = 8 / 12 / 16; exact diffstep2 R(mix) = 0.931 / 0.957 / 0.973 on the queue geometries.
 Timing guess, scaling A1 by N x steps at chi=64: w=12 about 1 h, w=16 about 1.5 h.
 Queue left unchanged. Recommendation for Josh: raise chi to >=128 for all items (and rerun A1) before reading any trend in w or Delta.
+Reading of the chi=128 lines: max bond-energy error 1.4e-6 at t=34 is 4% of T_max at w=8, but would be about 13% at w=12 and 30% at w=16
+  (worst bond, unfiltered, and evolution times are longer there). So chi=128 looks adequate for w=8 only; w=12 and w=16 probably need more.
+  This supersedes the ">=128 for all items" line above. chi=128 has not been run through the full R pipeline yet.
