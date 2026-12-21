@@ -1,4 +1,6 @@
-# Gravity from entanglement: tests of a "breathing whole" picture
+# Lattice tests of entanglement equilibrium and the QNEC
+
+The questions explored here started from ideas in Josh Butler's book *The Breathing Whole* (gravity as clocks disagreeing; space and gravity from entanglement held in balance). The repository tests those ideas against standard physics; it does not assume them.
 
 Numerical and analytic tests of whether gravity can grow out of entanglement held in balance: tabletop gravity-mediated
 entanglement, a lattice toy of space from mutual information, entanglement equilibrium (Jacobson), the clock part of gravity

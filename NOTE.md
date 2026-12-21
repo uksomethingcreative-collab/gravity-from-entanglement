@@ -1,4 +1,4 @@
-# Gravity from entanglement: tests of a "breathing whole" picture
+# Lattice tests of entanglement equilibrium and the QNEC
 
 Josh Butler, with calculations by Claude (Anthropic). Version 1.0, 20 December 2026. Revised after an independent referee check and an extended-precision rerun (`timeless/RESULTS.md`, `precision/RESULTS.md`, `referee/`), then extended with a 1D chain (`chain1d/`) and the branch rule (`branchwise/`).
 
