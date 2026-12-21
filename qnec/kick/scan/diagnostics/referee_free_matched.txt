@@ -1,0 +1,24 @@
+# Output of referee_free_matched.py (exact free fermions, hopping = v, geometry identical to run_next.py/tebd_kick.py; diffstep2, core T>0.5Tmax, median; v-corrected)
+## v=1 fine width grid (reproduces EXACT rows at w=8, 12 to 5 digits)
+w= 8 N=264 ncore 4 | R(e/j/mix) 0.92507 0.94180 0.93069 | mix th0.3 0.93069 th0.7 0.90849 mean0.5 0.93410
+w= 9 N=292 ncore 5 | R(e/j/mix) 0.92995 0.94088 0.94288 | mix th0.3 0.94411 th0.7 0.94288 mean0.5 0.93680
+w=10 N=318 ncore 5 | R(e/j/mix) 0.94078 0.95051 0.93866 | mix th0.3 0.93866 th0.7 0.95416 mean0.5 0.94463
+w=11 N=346 ncore 5 | R(e/j/mix) 0.95140 0.96393 0.96035 | mix th0.3 0.96035 th0.7 0.96035 mean0.5 0.95671
+w=12 N=372 ncore 7 | R(e/j/mix) 0.95739 0.96617 0.95672 | mix th0.3 0.96798 th0.7 0.95672 mean0.5 0.96295
+w=13 N=400 ncore 7 | R(e/j/mix) 0.96399 0.96535 0.96965 | mix th0.3 0.96965 th0.7 0.96965 mean0.5 0.96630
+w=14 N=426 ncore 7 | R(e/j/mix) 0.96755 0.97532 0.96748 | mix th0.3 0.96748 th0.7 0.96562 mean0.5 0.97201
+w=16 N=480 ncore 8 | R(e/j/mix) 0.97100 0.97401 0.97248 | mix th0.3 0.97441 th0.7 0.97248 mean0.5 0.97226
+w=20 N=588 ncore 11 | R(e/j/mix) 0.97738 0.97654 0.97882 | mix th0.3 0.97882 th0.7 0.97882 mean0.5 0.97633
+## free chain at the interacting velocities, same N/x0/xc0/t0/sampling as the TEBD item
+v=0.64952 eps*v=1.0000 w=8 N=208 R(e/j/mix) 0.92079 0.93771 0.92719
+v=0.64952 eps*v=1.0000 w=12 N=294 R(e/j/mix) 0.95741 0.96365 0.96148
+v=0.64952 eps*v=0.6495 w=8 N=208 R(e/j/mix) 0.92493 0.94121 0.93093
+v=0.64952 eps*v=0.6495 w=12 N=294 R(e/j/mix) 0.95913 0.96512 0.96300
+v=0.83408 eps*v=1.0000 w=8 N=238 R(e/j/mix) 0.91949 0.93089 0.92504
+v=0.83408 eps*v=1.0000 w=12 N=334 R(e/j/mix) 0.96123 0.95690 0.96367
+v=0.83408 eps*v=0.8341 w=8 N=238 R(e/j/mix) 0.92135 0.93252 0.92678
+v=0.83408 eps*v=0.8341 w=12 N=334 R(e/j/mix) 0.95640 0.95761 0.96257
+v=1.29904 eps*v=1.0000 w=8 N=310 R(e/j/mix) 0.92591 0.93674 0.93122
+v=1.29904 eps*v=1.0000 w=12 N=436 R(e/j/mix) 0.96063 0.96579 0.96317
+v=1.29904 eps*v=1.2990 w=8 N=310 R(e/j/mix) 0.92283 0.93405 0.92833
+v=1.29904 eps*v=1.2990 w=12 N=436 R(e/j/mix) 0.95928 0.96461 0.96190
