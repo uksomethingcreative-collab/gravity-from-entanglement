@@ -55,7 +55,7 @@ def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None):
         Sp=(S[2*d:]-S[:-2*d])/(4*d); Spp=(S[2*d:]-2*S[d:-d]+S[:-2*d])/(4*d*d); r={}
         Te=np.array(T['e'])[d:-d]; Tj=np.array(T['j'])[d:-d]; Tm=0.5*(Te+Tj)
         for key,Tk in (('e',Te),('j',Tj),('mix',Tm)):
-            core=Tk>0.5*Tk.max(); r[key]=np.median((Spp[core]+6*Sp[core]**2)/(2*np.pi*Tk[core]))
+            core=Tk>0.5*Tk.max(); r[key]=v*np.median((Spp[core]+6*Sp[core]**2)/(2*np.pi*Tk[core]))   # factor v: bound is 2 pi e/v with the cut moving one site per sample (fixed 2026-12-21, found by scan run A3)
         res[d]=r
     return res,ph.chi,eng.trunc_err.eps
 if __name__=="__main__":

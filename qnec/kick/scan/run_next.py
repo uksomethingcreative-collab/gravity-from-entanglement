@@ -22,7 +22,7 @@ else:
     v=TK.vel(D); t0=3*w+10; nst=10*w//2+4; x0=int(3*w+v*(t0+nst)+10); N=int(x0+v*(t0+nst)+8*w+10); N+=N%2
     res,chis,te=TK.run(N,D,w,chi=chi,x0=x0)
     for d,r in res.items():
-        out.write("%s N=%d Delta=%+.2f w=%d chi=%d diffstep%d R(e) %.5f R(j) %.5f R(mix) %.5f trunc %.1e maxchi %d time %.0fs\n"%(iid,N,D,w,chi,d,r['e'],r['j'],r['mix'],te,max(chis),time.time()-t))
+        out.write("%s vR N=%d Delta=%+.2f w=%d chi=%d diffstep%d R(e) %.5f R(j) %.5f R(mix) %.5f trunc %.1e maxchi %d time %.0fs\n"%(iid,N,D,w,chi,d,r['e'],r['j'],r['mix'],te,max(chis),time.time()-t))
     if D==0.0:
         xc0=int(x0+t0+5*w)
         for d in (1,2):

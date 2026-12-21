@@ -1,15 +1,16 @@
 # One item per scheduled run, top to bottom. Format: id Delta w chi   (status is tracked in scan/DONE.txt)
+# 2026-12-21 revision (after A1-A3): code now applies the factor v (rows from here on are tagged 'vR'); chi=64 failed the accuracy check,
+# so items are rerun at chi=128 (w=8). w=12 needs chi >= 192 per NOTES; w=16 dropped unless w=12 proves affordable.
 A1 0.0 8 64
 A2 0.5 8 64
 A3 -0.5 8 64
-A4 0.25 8 64
-A5 -0.25 8 64
-A6 0.5 8 96
-B1 0.0 12 64
-B2 0.5 12 64
-B3 -0.5 12 64
-C1 0.0 16 64
-C2 0.5 16 64
-C3 -0.5 16 64
+D1 0.0 8 128
+D2 -0.5 8 128
+D3 0.5 8 128
+D4 0.25 8 128
+D5 -0.25 8 128
+E1 0.0 12 192
+E2 -0.5 12 192
+E3 0.5 12 192
 RING 0 0 0
 REFEREE 0 0 0

@@ -46,3 +46,9 @@
 - A referee pass on these numbers.
 
 Each TeNPy run at N = 120 takes about 10 minutes, so the full scan is several hours of compute.
+
+# CORRECTION (2026-12-21, found by scheduled scan run A3)
+All R values above from tebd_kick.py at Delta != 0 lack a factor v (the null cut moves one site per sample, so the bound is
+2 pi e/v). Corrected two-site R(mix) = v * raw: w=6: 0.898 (Delta=-0.5), 0.864 (0), 0.824 (+0.5); w=8 (chi=64): 0.929 / 0.934 / 0.935.
+The 'strong Delta dependence' reported above was this bug and is withdrawn. At w=8 the three Deltas agree within 0.006, which is below
+the chi=64 accuracy (chi=64 fails the pre-registered 10% check at Delta=0; see scan/NOTES.txt). Scan rerun at chi=128 / 192.
