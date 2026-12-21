@@ -60,3 +60,6 @@ D1 (Delta=0, w=8) two-site TEBD vs EXACT: R(e) 0.92497 vs 0.92507, R(j) 0.94194 
   Differences <= 1.5e-4, i.e. <= 0.25% of |R-1| (0.058-0.075): PASSES the pre-registered 10% check (chi=64 failed it).
 D2 (Delta=-0.5, w=8) two-site vR: 0.92389 / 0.93284 / 0.92834; chi=64 (A3 x v): 0.9248 / 0.9339 / 0.9293 -> chi change <= 0.0011.
   Free chain at the same v and eps (velocity_check_free): mix 0.934, so the interaction shift is about -0.006 (>> 1.5e-4 accuracy).
+D3 (Delta=+0.5, w=8, chi=128) two-site vR: 0.92519 / 0.93426 / 0.92911. chi=64 (A2 x v): 0.9386 / 0.9199 / 0.9345 -> chi=64 off by up to
+  0.014 at +0.5 (e and j in opposite directions; mix 0.005). No chi=192 check exists for +0.5, so treat D3 as converged only to ~0.005 (unknown).
+  Free baseline at the same v and kick (v=1.299, eps*v=1.299): 0.92757 -> interaction shift +0.0015 (mix), within the unverified convergence.
