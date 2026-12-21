@@ -83,3 +83,5 @@ Two-point rates |R-1| (mix) ~ w^-p from w=8 -> 12: Delta=0: 0.0695 -> 0.0433, p 
   converge slower than Delta=0 if K controls it.
 Exact free rate in the scan geometry (scan/free_rate.py): |R-1|mix 0.0693 / 0.0433 / 0.0275 / 0.0212 / 0.0165 at w = 8/12/16/20/24;
   overall p = 1.32, local p 1.16 / 1.57 / 1.17 / 1.39 (wobbly, not yet 2). Compare like-for-like on 8->12 only: free 1.16 vs Delta=-0.5 1.75.
+D3c (Delta=+0.5, w=8, chi=192): two-site vR 0.92382 / 0.93491 / 0.92883 vs D3 chi=128 0.92519 / 0.93426 / 0.92911 -> change <= 0.0014 (mix 0.0003).
+  D3 is converged at chi=128 to ~0.001 (e, j) / 0.0003 (mix). |R-1|mix at Delta=+0.5, w=8 = 0.0712.

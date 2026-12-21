@@ -25,3 +25,5 @@ E1 vR N=372 Delta=+0.00 w=12 chi=192 diffstep1 R(e) 1.48248 R(j) 1.51011 R(mix) 
 E1 vR N=372 Delta=+0.00 w=12 chi=192 diffstep2 R(e) 0.95772 R(j) 0.96627 R(mix) 0.95670 trunc 1.0e-07 maxchi 192 time 10261s
 E1 EXACT-free N=372 w=12 diffstep1 R(e) 1.47530 R(j) 1.50225 R(mix) 1.48865
 E1 EXACT-free N=372 w=12 diffstep2 R(e) 0.95739 R(j) 0.96617 R(mix) 0.95672
+D3c vR N=310 Delta=+0.50 w=8 chi=192 diffstep1 R(e) 1.01526 R(j) 1.06861 R(mix) 1.04111 trunc 4.8e-08 maxchi 192 time 6590s
+D3c vR N=310 Delta=+0.50 w=8 chi=192 diffstep2 R(e) 0.92382 R(j) 0.93491 R(mix) 0.92883 trunc 4.8e-08 maxchi 192 time 6590s
