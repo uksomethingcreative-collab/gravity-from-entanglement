@@ -15,3 +15,7 @@ D1 EXACT-free N=264 w=8 diffstep1 R(e) 0.92865 R(j) 0.94988 R(mix) 0.93907
 D1 EXACT-free N=264 w=8 diffstep2 R(e) 0.92507 R(j) 0.94180 R(mix) 0.93069
 D3 vR N=310 Delta=+0.50 w=8 chi=128 diffstep1 R(e) 1.01188 R(j) 1.06725 R(mix) 1.03869 trunc 4.5e-07 maxchi 128 time 3863s
 D3 vR N=310 Delta=+0.50 w=8 chi=128 diffstep2 R(e) 0.92519 R(j) 0.93426 R(mix) 0.92911 trunc 4.5e-07 maxchi 128 time 3863s
+D4 vR N=288 Delta=+0.25 w=8 chi=128 diffstep1 R(e) 1.00612 R(j) 1.04107 R(mix) 1.02315 trunc 3.3e-07 maxchi 128 time 3514s
+D4 vR N=288 Delta=+0.25 w=8 chi=128 diffstep2 R(e) 0.92291 R(j) 0.93381 R(mix) 0.92805 trunc 3.3e-07 maxchi 128 time 3514s
+D5 vR N=238 Delta=-0.25 w=8 chi=128 diffstep1 R(e) 0.97840 R(j) 0.99392 R(mix) 0.98608 trunc 1.9e-07 maxchi 128 time 2914s
+D5 vR N=238 Delta=-0.25 w=8 chi=128 diffstep2 R(e) 0.92117 R(j) 0.93191 R(mix) 0.92648 trunc 1.9e-07 maxchi 128 time 2914s

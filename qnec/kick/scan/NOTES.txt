@@ -63,3 +63,9 @@ D2 (Delta=-0.5, w=8) two-site vR: 0.92389 / 0.93284 / 0.92834; chi=64 (A3 x v): 
 D3 (Delta=+0.5, w=8, chi=128) two-site vR: 0.92519 / 0.93426 / 0.92911. chi=64 (A2 x v): 0.9386 / 0.9199 / 0.9345 -> chi=64 off by up to
   0.014 at +0.5 (e and j in opposite directions; mix 0.005). No chi=192 check exists for +0.5, so treat D3 as converged only to ~0.005 (unknown).
   Free baseline at the same v and kick (v=1.299, eps*v=1.299): 0.92757 -> interaction shift +0.0015 (mix), within the unverified convergence.
+D4 (Delta=+0.25, w=8, chi=128) two-site vR: 0.92291 / 0.93381 / 0.92805; free baseline (v=1.1539, eps=1): 0.92909 -> shift -0.0010.
+D5 (Delta=-0.25, w=8, chi=128) two-site vR: 0.92117 / 0.93191 / 0.92648; free baseline (v=0.8341, eps=1): 0.93238 -> shift -0.0059.
+Width-8 summary, R(mix) shift vs free chain at same v and kick: -0.5: -0.0059 (chi-converged, D2 vs A3) | -0.25: -0.0059 | 0: -0.0002 (exact check)
+  | +0.25: -0.0010 | +0.5: +0.0015 (chi convergence unverified). Attraction lowers R by ~0.006; repulsion within ~0.002 of free.
+  Only -0.5 and 0 have convergence/accuracy checks. E1 (Delta=0, w=12, chi=192) started 13:43 as a timing test; E2 (-0.5, w=12) started 14:32
+  to test whether the attractive shift shrinks with w.
