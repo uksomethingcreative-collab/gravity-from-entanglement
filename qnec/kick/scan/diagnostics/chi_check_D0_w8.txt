@@ -1,0 +1,16 @@
+chi 64 E err 2.598834801403882e-05
+vacuum max|dS| 4.74e-03 max|de| 1.63e-05  S-err 2nd-diff(step2) 3.12e-07 134s
+kick trunc 2.939341421675981e-07
+t=0 max|dS| 4.74e-03 max|de| 1.63e-05  S-err 2nd-diff(step2) 3.11e-07 176s
+cumulative trunc 0.0001787879326293846
+t=17 max|dS| 4.86e-03 max|de| 2.13e-05  S-err 2nd-diff(step2) 3.83e-07 526s
+cumulative trunc 0.0003580349758017344
+t=34 max|dS| 5.06e-03 max|de| 2.33e-05  S-err 2nd-diff(step2) 1.34e-06 874s
+chi 128 E err 4.2888028417564783e-07
+vacuum max|dS| 1.31e-04 max|de| 2.98e-07  S-err 2nd-diff(step2) 1.03e-08 198s
+kick trunc 6.836419594866236e-09
+t=0 max|dS| 1.31e-04 max|de| 2.98e-07  S-err 2nd-diff(step2) 1.03e-08 278s
+cumulative trunc 3.5863200882422903e-06
+t=17 max|dS| 1.35e-04 max|de| 2.78e-07  S-err 2nd-diff(step2) 1.45e-08 932s
+cumulative trunc 7.200861207719189e-06
+t=34 max|dS| 1.45e-04 max|de| 1.37e-06  S-err 2nd-diff(step2) 2.73e-08 1633s

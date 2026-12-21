@@ -1,0 +1,20 @@
+## 2026-12-21, after A1 (Delta=0, w=8, chi=64, N=264): ran to completion in 1729 s (2 cores)
+ACCURACY PROBLEM: chi=64 fails the plan's own check (error must be < 10% of |R-1|).
+  diffstep2 TEBD - exact: R(e) -0.0207, R(j) +0.0076, R(mix) +0.0034, i.e. 28% / 13% / 5% of the exact |R-1| (0.075 / 0.058 / 0.069).
+  The mix agreement is partly cancellation of opposite e and j errors, so do not quote it as validation.
+Diagnostic at Delta=0, same geometry, TEBD vs exact for cuts 130..199, unfiltered bond energy (not queue data; nothing in results.txt changed):
+  chi=64 : DMRG energy error 2.6e-5; max bond-energy error 1.6e-5 (vacuum) -> 2.3e-5 (t=34); cumulative TEBD trunc 3.6e-4.
+  chi=128: DMRG energy error 4.3e-7; max bond-energy error 3.0e-7 (vacuum) -> see last lines below.
+  The signal is T_max = 3.5e-5 at w=8, 1.1e-5 at w=12, 4.6e-6 at w=16 (exact, about w^-3).
+  Vacuum subtraction removes only the static part; at least 7e-6 of the chi=64 error at some bond develops during evolution, already
+  comparable with T_max at w=12 and above it at w=16. So B* and C* at chi=64 are expected to be unreliable. Do NOT reduce chi to 48.
+  chi=128 cost only about 2x chi=64 in this diagnostic.
+Raw chi=128 diagnostic, final lines:
+  cumulative trunc 7.200861207719189e-06
+  t=34 max|dS| 1.45e-04 max|de| 1.37e-06  S-err 2nd-diff(step2) 2.73e-08 1633s
+"trunc" in results.txt is only the LAST TEBD segment (the engine is recreated for every sample), not the accumulated error.
+diffstep1 is unusable even for the exact state: exact R(mix) across the core ranges 0.25..1.53 (w=8), -0.07..2.42 (w=12), -0.42..2.71 (w=16);
+  the exact w=12 median is 1.489. Agreement of single-site medians is accidental. Use diffstep2.
+Core has only 4 / 7 / 8 samples at w = 8 / 12 / 16; exact diffstep2 R(mix) = 0.931 / 0.957 / 0.973 on the queue geometries.
+Timing guess, scaling A1 by N x steps at chi=64: w=12 about 1 h, w=16 about 1.5 h.
+Queue left unchanged. Recommendation for Josh: raise chi to >=128 for all items (and rerun A1) before reading any trend in w or Delta.
