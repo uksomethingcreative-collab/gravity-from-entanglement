@@ -21,7 +21,7 @@ def current_terms(D):
         co=np.trace(O.conj().T@Jm)/nrm
         if abs(co)>1e-12: terms.append((co,[(names[a],0),(names[b],1),(names[c],2)]))
     return terms
-def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None):
+def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None,return_raw=False,tebd_dt=0.2):
     v=vel(D); x0=N//3 if x0 is None else x0; t0=3*w+10; xc0=int(x0+v*t0+5*w); nst=10*w//2+4
     base=dict(L=N,Jxx=1.,Jz=D,hz=0.,bc_MPS='finite',conserve='Sz')
     M=XXZChain(base); sites=M.lat.mps_sites()
@@ -41,7 +41,7 @@ def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None):
     tp={'order':4,'trunc_params':{'chi_max':chi,'svd_min':1e-12}}
     ph=psi.copy()
     eng=tebd.TEBDEngine(ph,Mk,dict(tp,dt=eps/20,N_steps=20)); eng.run()
-    eng=tebd.TEBDEngine(ph,M,dict(tp,dt=0.2,N_steps=int(round(t0/0.2)))); eng.run()
+    eng=tebd.TEBDEngine(ph,M,dict(tp,dt=tebd_dt,N_steps=int(round(t0/tebd_dt)))); eng.run()
     S=[];T={'e':[],'j':[]}; dtn=(1/v)/dt_per
     for n in range(nst):
         if n>0:
@@ -50,7 +50,9 @@ def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None):
         S.append(Sx[xc-1]-Sv[xc-1])
         T['e'].append(sum(wt*(eb[xc-1+o]-ebv[xc-1+o]) for o,wt in ((-1,.25),(0,.5),(1,.25))))
         T['j'].append(sum(wt*(jcur(ph,xc-2+o)-jv_vac[xc-2+o]) for o,wt in ((-1,.125),(0,.375),(1,.375),(2,.125)))/v)
-    S=np.array(S); res={}
+    S=np.array(S)
+    if return_raw: return S,np.array(T['e']),np.array(T['j']),v,ph.chi   # T['j'] is already j/v
+    res={}
     for d in diffsteps:
         Sp=(S[2*d:]-S[:-2*d])/(4*d); Spp=(S[2*d:]-2*S[d:-d]+S[:-2*d])/(4*d*d); r={}
         Te=np.array(T['e'])[d:-d]; Tj=np.array(T['j'])[d:-d]; Tm=0.5*(Te+Tj)
