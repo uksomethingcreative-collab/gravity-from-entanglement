@@ -158,7 +158,7 @@ Lattice tests of the 1+1D quantum null energy condition (QNEC), 2 pi <T_kk> >= S
 - `qnec/kick/` : smooth 'kick' states (CFT-saturating) on free and interacting (XXZ, TeNPy) chains, run under a pre-registered plan.
   R -> 1 as the kick widens for every interaction strength tested. No interaction effect is resolved; this is a null result (scan/SUMMARY.md).
 - `qnec/kick/estimator/`, `qnec/kick/step2/` : a better estimator, and a matched interacting-minus-free comparison that aims to bound any interaction effect. Ongoing; the null check is being debugged (see step2/NOTES.md).
-- Novelty: no lattice QNEC numerics were found in quick searches, but a proper citation search has not yet been done. No novelty is claimed.
+- Novelty: a keyword search (referee/citation_search/REPORT.md) found no lattice or spin-chain QNEC numerics. Kibe & Roy 2503.17448 list spin-chain tests as future work. The INSPIRE citation-graph scan was blocked, so novelty is 'not found', not confirmed, and no novelty is claimed. To cite: Wall 1701.03196; Bousso et al. 1506.02669; Balakrishnan et al. 1706.09432; Malik 1910.07594; Kibe & Roy 2503.17448; Fliss & Rolph 2510.26247; Mezei & Virrueta 1909.00919.
 
 ## Literature context
 
