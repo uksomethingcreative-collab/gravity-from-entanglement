@@ -96,3 +96,10 @@ Matched results so far, th = 0.3, dR_m e / j / mix:
 The residual flips sign with Delta, the definitions disagree with each other (e vs j at -0.5, w=8), and it does not clearly fall from w = 8 to 12. Nothing is claimed from it yet.
 
 Recorded before the Delta = +0.5, w = 12 run (referee's numbers): the mismatch alone predicts pre-registered dR(+0.5, w=12) of mix -0.00103, e -0.00109, j -0.00097 if dR_m were zero. Umklapp test, if attempted, goes on dR_m and needs a third width (w = 16): over 8 -> 16, w^-1 gives 0.50, w^-2 gives 0.25.
+
+## Matched results at w = 8 across windows (sigma_matched_*.txt; +0.5 chi256 done, 11884 s; +0.5 dt/2 not run)
+dR_m e / j / mix at th = 0.2 / 0.3 / 0.5:
+- -0.5: e +0.0016 / +0.0006 / +0.0001; j -0.0010 / -0.0018 / -0.0023; mix +0.0003 / -0.0006 / -0.0011
+- +0.5: e +0.0000 / +0.0004 / +0.0003; j -0.0004 / +0.0011 / +0.0001; mix -0.0002 / +0.0007 / +0.0002
+Reading: the spread across windows is larger than the pre-registered sigma (which has no window term), so the matched residual at w = 8 is dominated by estimator/window systematics. The only window-stable signal is j at Delta = -0.5 (negative in all three windows, -0.001 to -0.002). Nothing at Delta = +0.5 is stable in sign. Per the plan, the window spread is reported as a systematic; no "resolved" claim for the matched quantity at w = 8 except, at most, j at -0.5, and that needs w = 12 confirmation.
+Running: Delta = 0, w = 12 null; Delta = +0.5, w = 12 (chi 192).
