@@ -103,3 +103,11 @@ dR_m e / j / mix at th = 0.2 / 0.3 / 0.5:
 - +0.5: e +0.0000 / +0.0004 / +0.0003; j -0.0004 / +0.0011 / +0.0001; mix -0.0002 / +0.0007 / +0.0002
 Reading: the spread across windows is larger than the pre-registered sigma (which has no window term), so the matched residual at w = 8 is dominated by estimator/window systematics. The only window-stable signal is j at Delta = -0.5 (negative in all three windows, -0.001 to -0.002). Nothing at Delta = +0.5 is stable in sign. Per the plan, the window spread is reported as a systematic; no "resolved" claim for the matched quantity at w = 8 except, at most, j at -0.5, and that needs w = 12 confirmation.
 Running: Delta = 0, w = 12 null; Delta = +0.5, w = 12 (chi 192).
+
+## Delta = 0, w = 12 null (10756 s) and matched Delta = -0.5, w = 12
+Null passes: |dR(Delta=0, w=12)| <= 2.3e-4 at all windows and definitions (pre-registered limit 5e-4); larger than at w = 8 (<= 7e-5), about 1.5e-4 in e and j at th = 0.3.
+Matched dR_m(-0.5, w=12), e / j / mix at th = 0.2 / 0.3 / 0.5 (null-only sigma; chi256 running, dt/2 not run):
+e -0.0005 / -0.0007 / -0.0002; j -0.0009 / -0.0013 / -0.0013; mix -0.0007 / -0.0010 / -0.0008.
+At w = 12 the sign is negative in every definition and window, unlike w = 8.
+j at Delta = -0.5 is the one window-stable quantity at both widths (w = 8: -0.0010 / -0.0018 / -0.0023; w = 12: -0.0009 / -0.0013 / -0.0013). If the w = 12 chi256 check holds, it meets the pre-registered "> 3 sigma at >= 2 widths" rule (th = 0.3: 49 sigma at w = 8, 7 sigma at w = 12 null-only).
+Interpretation (not a claim): R still tends to 1 in both chains; this would say the interacting chain approaches 1 slightly differently from the free chain at these widths (order 1e-3, sign depending on Delta), i.e. a finite-width correction that depends on the interaction. Not a QNEC violation, and no rate is quoted from two widths.
