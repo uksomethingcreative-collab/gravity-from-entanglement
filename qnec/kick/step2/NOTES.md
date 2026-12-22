@@ -31,3 +31,16 @@ Tail-trim diagnosis (from saved raw data):
 - The error is not monotone between chi = 96 and 128 (chi = 128 had the larger tail error), so a single rerun would have been misleading.
 - At chi = 192 every definition passes at every threshold with |dR| <= 7e-5, and the worst tail energy error drops 27x.
 - Decision: step 2 uses chi >= 192. The Delta = +0.5, chi = 128 point is NOT trusted and is rerun at chi = 192 (with Delta = -0.5).
+
+## Delta = -0.5, w = 8, chi = 192 (first interacting point that passes the null standard)
+dR e / j / mix by threshold:
+
+| th | dR e / j / mix |
+|---|---|
+| 0.05 | +0.0037 / +0.0014 / +0.0026 |
+| 0.2 | +0.0041 / +0.0013 / +0.0027 |
+| 0.3 | +0.0038 / +0.0010 / +0.0024 |
+| 0.5 | +0.0036 / +0.0009 / +0.0023 |
+
+- dR(mix) is about +0.0024 and stable across thresholds; the null at the same chi is about 5e-5.
+- NOT yet resolved: the pre-registered sigma also needs a dt/2 check (now running, tebd_dt = 0.1 with 8 sub-steps per sample) and a chi = 256 check at Delta != 0.
