@@ -87,7 +87,7 @@ Because R depends on kick strength at order eps^2, most of the pre-registered dR
 
 Withdrawn: the reading of the Delta = -0.5, w = 8 "resolved at 20 sigma" result as an interaction effect, and the umklapp hypothesis/prediction recorded above (first-order umklapp also vanishes in the bulk, per the referee; the steep fall at -0.5 was a decaying mismatch term partly cancelling a negative remainder).
 
-Decision, recorded openly as a deviation from the pre-registered plan: the pre-registered dR (eps = 1 reference) is kept and reported, because it was pre-registered, but it is confounded. The primary quantity from now on is dR_m = R_TEBD - R_free(eps = v), same windows, same error-budget rules (sigma_matched.py). Josh to confirm.
+Decision, recorded openly as a deviation from the pre-registered plan: the pre-registered dR (eps = 1 reference) is kept and reported, because it was pre-registered, but it is confounded. The primary quantity from now on is dR_m = R_TEBD - R_free(eps = v), same windows, same error-budget rules (sigma_matched.py). Confirmed by Josh, 22 Dec 2026 17:33.
 
 Matched results so far, th = 0.3, dR_m e / j / mix:
 - -0.5, w=8 (full budget): +0.00060 (3.1 sigma) / -0.00183 (49 sigma) / -0.00061 (5.3 sigma)
