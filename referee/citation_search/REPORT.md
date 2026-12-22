@@ -27,3 +27,20 @@
 
 ## Still to do before claiming novelty
 Run the INSPIRE `refersto` scans for 1701.03196 and 1706.09432 from an unblocked machine (or ask for inspirehep.net to be allowed), and skim the 2509.01286 review. Alternatively, email a QNEC author.
+
+## Addendum, 22 Dec 2026: INSPIRE citation-graph scan (arXiv and INSPIRE now reachable)
+Papers citing Wall 1701.03196 (50), Bousso et al. 1506.02669 (404), Balakrishnan et al. 1706.09432 (254), Koeller-Leichenauer 1509.02542 (260),
+Malik 1910.07594 (26), Ecker et al. 1901.04499 (35) and Kibe-Roy 2503.17448 (4): 497 unique papers. All titles were scanned for lattice, spin chain,
+chain, numeric, tensor network, MPS, DMRG, simulation, discrete, free fermion, Luttinger, XXZ, Ising and harmonic. The relevant abstracts were read
+(arXiv API).
+
+**Result: no lattice or spin-chain numerical QNEC test was found.**
+
+Closest hits:
+- **2611.17645**, Kim, Park & Yoo: an effective holographic description of the transverse-field Ising chain. It relates entanglement curvature to stress on a lattice model, tested against exact finite-size TFIM stress. That is an 'entanglement-to-stress' relation, not a QNEC test. CITE.
+- **1802.02584**, Leichenauer, Levine & Shahbazi-Moghaddam, 'Energy is Entanglement': the diagonal QNEC is saturated in holographic theories, and they CONJECTURE saturation in all interacting theories (free theories excepted). This bears directly on our interacting-vs-free question, but their setting is d > 2. Check whether it says anything in d = 2 before using it. CITE.
+- 2410.18192 (Bousso & Tabor, discrete max-focusing): 'discrete' here is conceptual, not a lattice.
+- 2610.03576: sharp null-energy bounds for entropy excursions in 2D CFT (analytic).
+- 2509.01286 (review), 1809.05529 and 2009.07040 (numerical holography): no lattice.
+
+**Verdict.** The lattice QNEC numerics in qnec/ are not found in the literature, citation graph included. Still not proof of novelty, but the gap is now checked properly.
