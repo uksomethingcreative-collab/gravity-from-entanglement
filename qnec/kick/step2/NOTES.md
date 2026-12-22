@@ -58,3 +58,16 @@ dR e / j / mix by threshold:
 - Sign opposite to Delta = -0.5 (+0.0024).
 - Threshold spread is about 0.001 (larger than at Delta = -0.5).
 - Still pending: the dt/2 and chi = 256 checks. The dt/2 run at Delta = -0.5 was lost in a workspace restart and has been restarted.
+
+## Delta = -0.5, w = 8: error budget complete (sigma.py; sigma_m05_w8.txt)
+chi = 256 (6097 s) and dt/2 (tebd_dt = 0.1, 8 sub-steps per sample; 6959 s) both done. sigma = max(null, chi, dt) per definition.
+
+| th | e: dR, sigma, ratio | j: dR, sigma, ratio | mix: dR, sigma, ratio |
+|---|---|---|---|
+| 0.2 | +0.00412, 0.00012, 35 | +0.00132, 0.00072, 1.8 | +0.00273, 0.00034, 8 |
+| **0.3 (primary)** | **+0.00384, 0.00019, 20** | **+0.00101, 0.00004, 27** | **+0.00244, 0.00012, 21** |
+| 0.5 | +0.00357, 0.00025, 14 | +0.00090, 0.00022, 4 | +0.00225, 0.00023, 10 |
+
+- At the primary window, all three definitions exceed 3 sigma by a wide margin, with the same sign. This is the first width for the "resolved" rule; it needs a second width (w = 12, running).
+- Caveat: j at th = 0.2 is only 1.8 sigma, because the dt/2 run shifts j there by 7e-4 (2e-5 at th = 0.3). The wider window reaches samples where j is time-step sensitive. Reported as is.
+- The definitions agree in sign but not in size: dR(e) is about 4x dR(j). The interaction correction is definition-dependent at this width, as the free-chain correction was.
