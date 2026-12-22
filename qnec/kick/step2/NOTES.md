@@ -20,3 +20,14 @@ Tail-trim diagnosis (from saved raw data):
 - Primary window th = 0.3 (0.2 and 0.5 as systematics).
 - Null checks at chi = 96 / 128 / 192 for a convergence trend.
 - Proceed to Delta != 0 only if all three definitions pass at th = 0.3 and the error shrinks with chi.
+
+## Null-check accuracy trend (null_trend.txt): dR e / j / mix by window threshold
+| chi | th 0.05 | th 0.3 | max \|dTe\|/Tmax |
+|---|---|---|---|
+| 96 | -0.0007 / +0.0001 / -0.0003 | +0.0002 / -0.0003 / -0.0001 | 2.1e-3 |
+| 128 | -0.0019 / +0.0012 / -0.0004 | +0.0001 / -0.0001 / -0.0000 | 6.7e-3 |
+| 192 | +0.00007 / -0.00002 / +0.00003 | +0.00004 / +0.00002 / +0.00003 | 2.5e-4 |
+
+- The error is not monotone between chi = 96 and 128 (chi = 128 had the larger tail error), so a single rerun would have been misleading.
+- At chi = 192 every definition passes at every threshold with |dR| <= 7e-5, and the worst tail energy error drops 27x.
+- Decision: step 2 uses chi >= 192. The Delta = +0.5, chi = 128 point is NOT trusted and is rerun at chi = 192 (with Delta = -0.5).
