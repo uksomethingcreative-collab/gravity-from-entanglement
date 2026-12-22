@@ -111,3 +111,8 @@ e -0.0005 / -0.0007 / -0.0002; j -0.0009 / -0.0013 / -0.0013; mix -0.0007 / -0.0
 At w = 12 the sign is negative in every definition and window, unlike w = 8.
 j at Delta = -0.5 is the one window-stable quantity at both widths (w = 8: -0.0010 / -0.0018 / -0.0023; w = 12: -0.0009 / -0.0013 / -0.0013). If the w = 12 chi256 check holds, it meets the pre-registered "> 3 sigma at >= 2 widths" rule (th = 0.3: 49 sigma at w = 8, 7 sigma at w = 12 null-only).
 Interpretation (not a claim): R still tends to 1 in both chains; this would say the interacting chain approaches 1 slightly differently from the free chain at these widths (order 1e-3, sign depending on Delta), i.e. a finite-width correction that depends on the interaction. Not a QNEC violation, and no rate is quoted from two widths.
+
+## Delta = +0.5, w = 12 (chi 192, 14376 s): recorded prediction checked
+Pre-registered dR(+0.5, w=12) at th = 0.3, e / j / mix: -0.00125 / -0.00063 / -0.00094. The mismatch-only prediction recorded before the run: -0.00109 / -0.00097 / -0.00103. Mix agrees to 1e-4: the pre-registered dR at +0.5 is the kick-strength mismatch, as predicted.
+Matched dR_m(+0.5, w=12), e / j / mix at th = 0.2 / 0.3 / 0.5: e -0.0002 / -0.0002 / +0.0000; j -0.0004 / +0.0004 / +0.0004; mix -0.0003 / +0.0001 / +0.0002. Consistent with zero within the window spread (and e within the null). No interaction effect at Delta = +0.5 at either width.
+Status: the only surviving candidate is Delta = -0.5 (negative at w = 12 in every window; j about -0.001 at both widths), pending the w = 12 chi256 run.
