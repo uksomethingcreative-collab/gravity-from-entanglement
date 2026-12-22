@@ -116,3 +116,7 @@ Interpretation (not a claim): R still tends to 1 in both chains; this would say 
 Pre-registered dR(+0.5, w=12) at th = 0.3, e / j / mix: -0.00125 / -0.00063 / -0.00094. The mismatch-only prediction recorded before the run: -0.00109 / -0.00097 / -0.00103. Mix agrees to 1e-4: the pre-registered dR at +0.5 is the kick-strength mismatch, as predicted.
 Matched dR_m(+0.5, w=12), e / j / mix at th = 0.2 / 0.3 / 0.5: e -0.0002 / -0.0002 / +0.0000; j -0.0004 / +0.0004 / +0.0004; mix -0.0003 / +0.0001 / +0.0002. Consistent with zero within the window spread (and e within the null). No interaction effect at Delta = +0.5 at either width.
 Status: the only surviving candidate is Delta = -0.5 (negative at w = 12 in every window; j about -0.001 at both widths), pending the w = 12 chi256 run.
+
+## Delta = -0.5, w = 12, chi 256 (12697 s): the j candidate survives the bond-dimension check
+Matched dR_m(-0.5, w=12) with null + chi sigma (dt/2 running): j -0.00092 (1.7 sigma) / -0.00129 (7.1 sigma) / -0.00126 (17.6 sigma) at th = 0.2 / 0.3 / 0.5; e -0.00047 / -0.00066 / -0.00024 (1.1 / 2.1 / 0.4 sigma); mix -0.00070 / -0.00098 / -0.00075 (10 / 7.4 / 2.4 sigma).
+At the primary window j is > 3 sigma at both widths (w = 8: 49 sigma with the full budget; w = 12: 7.1 sigma, dt/2 pending). If dt/2 does not change it, j at Delta = -0.5 meets the pre-registered "resolved" rule for the matched quantity. e does not resolve at w = 12. No exponent quoted (two widths only).
