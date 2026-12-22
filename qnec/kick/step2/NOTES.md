@@ -79,3 +79,20 @@ Hypothesis, written down at 17:25 on 22 Dec 2026, before the w = 12 null, Delta 
 dR is a lattice (irrelevant-operator) correction, not an interacting violation or modification of the QNEC. If the leading correction is the umklapp operator of dimension 4K, dR ~ w^-(4K-2): Delta = -0.5 (K = 3/2) gives w^-4, a factor of 0.20 from w = 8 to 12 (observed: e 0.15, mix 0.10); Delta = +0.5 (K = 3/4) gives w^-1, a factor of 0.67.
 Prediction: |dR(+0.5, w=12)| / |dR(+0.5, w=8)| at th = 0.3 is well above the -0.5 ratio, roughly 0.5-0.8 in mix. If it is about 0.1-0.2 like -0.5, the umklapp story is wrong (a w^-2 T Tbar-type correction common to all Delta would be the next candidate).
 No exponents will be quoted from two widths (pre-registered rule).
+
+## CORRECTION (22 Dec 2026, ~17:45): the free reference was kicked at the wrong strength
+Found by the referee (referee/step2_umklapp_prediction/REPORT.md) and checked here (amp2.py, decomp.py): the TEBD kick uses the full XXZ bond, which injects v(Delta) times the energy of the free reference's kick (common.py kicks the free chain with the unscaled bond, A = H f / lam). Window-energy ratios TEBD/free: 0.642 (-0.5, w=8), 0.644 (-0.5, w=12), 1.312 (+0.5, w=8); the free chain kicked at eps = v reproduces them, and a fit for eps gives 0.650 and 1.300 = v. The null (Delta = 0, v = 1) could not catch this. My earlier note ("eps = 1 in both chains") was wrong.
+
+Because R depends on kick strength at order eps^2, most of the pre-registered dR is this mismatch, not interactions: R_free(eps=v) - R_free(1) in mix at th = 0.3 is +0.00304 (-0.5, w8), +0.00122 (-0.5, w12), -0.00246 (+0.5, w8), against dR(mix) = +0.00244, +0.00025, -0.00175.
+
+Withdrawn: the reading of the Delta = -0.5, w = 8 "resolved at 20 sigma" result as an interaction effect, and the umklapp hypothesis/prediction recorded above (first-order umklapp also vanishes in the bulk, per the referee; the steep fall at -0.5 was a decaying mismatch term partly cancelling a negative remainder).
+
+Decision, recorded openly as a deviation from the pre-registered plan: the pre-registered dR (eps = 1 reference) is kept and reported, because it was pre-registered, but it is confounded. The primary quantity from now on is dR_m = R_TEBD - R_free(eps = v), same windows, same error-budget rules (sigma_matched.py). Josh to confirm.
+
+Matched results so far, th = 0.3, dR_m e / j / mix:
+- -0.5, w=8 (full budget): +0.00060 (3.1 sigma) / -0.00183 (49 sigma) / -0.00061 (5.3 sigma)
+- +0.5, w=8 (null only so far): +0.00037 / +0.00105 / +0.00070
+- -0.5, w=12 (no budget yet): -0.00066 / -0.00129 / -0.00098
+The residual flips sign with Delta, the definitions disagree with each other (e vs j at -0.5, w=8), and it does not clearly fall from w = 8 to 12. Nothing is claimed from it yet.
+
+Recorded before the Delta = +0.5, w = 12 run (referee's numbers): the mismatch alone predicts pre-registered dR(+0.5, w=12) of mix -0.00103, e -0.00109, j -0.00097 if dR_m were zero. Umklapp test, if attempted, goes on dR_m and needs a third width (w = 16): over 8 -> 16, w^-1 gives 0.50, w^-2 gives 0.25.

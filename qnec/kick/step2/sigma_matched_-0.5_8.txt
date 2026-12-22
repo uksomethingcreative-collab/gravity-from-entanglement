@@ -1,0 +1,12 @@
+th=0.2
+  e   dR_m +0.00156 | null 0.00006 chi 0.00012 dt 0.00004 | sigma 0.00012 | 13.2 sigma
+  j   dR_m -0.00095 | null 0.00002 chi 0.00031 dt 0.00072 | sigma 0.00072 | 1.3 sigma
+  mix dR_m +0.00032 | null 0.00002 chi 0.00021 dt 0.00034 | sigma 0.00034 | 0.9 sigma
+th=0.3
+  e   dR_m +0.00060 | null 0.00004 chi 0.00019 dt 0.00004 | sigma 0.00019 | 3.1 sigma
+  j   dR_m -0.00183 | null 0.00002 chi 0.00004 dt 0.00002 | sigma 0.00004 | 48.9 sigma
+  mix dR_m -0.00061 | null 0.00003 chi 0.00012 dt 0.00003 | sigma 0.00012 | 5.3 sigma
+th=0.5
+  e   dR_m +0.00007 | null 0.00002 chi 0.00013 dt 0.00025 | sigma 0.00025 | 0.3 sigma
+  j   dR_m -0.00231 | null 0.00000 chi 0.00007 dt 0.00022 | sigma 0.00022 | 10.6 sigma
+  mix dR_m -0.00111 | null 0.00001 chi 0.00010 dt 0.00023 | sigma 0.00023 | 4.8 sigma

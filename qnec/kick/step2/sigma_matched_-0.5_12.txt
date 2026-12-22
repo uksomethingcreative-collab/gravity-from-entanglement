@@ -1,0 +1,12 @@
+th=0.2
+  e   dR_m -0.00047 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  j   dR_m -0.00092 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  mix dR_m -0.00070 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+th=0.3
+  e   dR_m -0.00066 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  j   dR_m -0.00129 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  mix dR_m -0.00098 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+th=0.5
+  e   dR_m -0.00024 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  j   dR_m -0.00126 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
+  mix dR_m -0.00075 | null   -    chi   -    dt   -    | sigma nan | nan sigma  (MISSING: null,chi256,dt/2)
