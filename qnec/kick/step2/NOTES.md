@@ -44,3 +44,17 @@ dR e / j / mix by threshold:
 
 - dR(mix) is about +0.0024 and stable across thresholds; the null at the same chi is about 5e-5.
 - NOT yet resolved: the pre-registered sigma also needs a dt/2 check (now running, tebd_dt = 0.1 with 8 sub-steps per sample) and a chi = 256 check at Delta != 0.
+
+## Delta = +0.5, w = 8, chi = 192
+dR e / j / mix by threshold:
+
+| th | dR e / j / mix |
+|---|---|
+| 0.05 | -0.0016 / -0.0013 / -0.0014 |
+| 0.2 | -0.0021 / -0.0024 / -0.0023 |
+| 0.3 | -0.0022 / -0.0013 / -0.0018 |
+| 0.5 | -0.0027 / -0.0025 / -0.0026 |
+
+- Sign opposite to Delta = -0.5 (+0.0024).
+- Threshold spread is about 0.001 (larger than at Delta = -0.5).
+- Still pending: the dt/2 and chi = 256 checks. The dt/2 run at Delta = -0.5 was lost in a workspace restart and has been restarted.
