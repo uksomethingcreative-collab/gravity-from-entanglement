@@ -71,3 +71,11 @@ chi = 256 (6097 s) and dt/2 (tebd_dt = 0.1, 8 sub-steps per sample; 6959 s) both
 - At the primary window, all three definitions exceed 3 sigma by a wide margin, with the same sign. This is the first width for the "resolved" rule; it needs a second width (w = 12, running).
 - Caveat: j at th = 0.2 is only 1.8 sigma, because the dt/2 run shifts j there by 7e-4 (2e-5 at th = 0.3). The wider window reaches samples where j is time-step sensitive. Reported as is.
 - The definitions agree in sign but not in size: dR(e) is about 4x dR(j). The interaction correction is definition-dependent at this width, as the free-chain correction was.
+
+## Delta = -0.5, w = 12 (chi 192, 7322 s) and a prediction recorded BEFORE further data
+Primary window (th = 0.3), dR e/j/mix: +0.00059 / -0.00009 / +0.00025 (w = 8: +0.00384 / +0.00101 / +0.00244). No error budget yet: the w = 12 null and chi/dt checks are missing (sigma_m05_w12_partial.txt). Not "resolved" or "unresolved" yet under the pre-registered rule.
+
+Hypothesis, written down at 17:25 on 22 Dec 2026, before the w = 12 null, Delta = +0.5 at w = 12 or any further run:
+dR is a lattice (irrelevant-operator) correction, not an interacting violation or modification of the QNEC. If the leading correction is the umklapp operator of dimension 4K, dR ~ w^-(4K-2): Delta = -0.5 (K = 3/2) gives w^-4, a factor of 0.20 from w = 8 to 12 (observed: e 0.15, mix 0.10); Delta = +0.5 (K = 3/4) gives w^-1, a factor of 0.67.
+Prediction: |dR(+0.5, w=12)| / |dR(+0.5, w=8)| at th = 0.3 is well above the -0.5 ratio, roughly 0.5-0.8 in mix. If it is about 0.1-0.2 like -0.5, the umklapp story is wrong (a w^-2 T Tbar-type correction common to all Delta would be the next candidate).
+No exponents will be quoted from two widths (pre-registered rule).

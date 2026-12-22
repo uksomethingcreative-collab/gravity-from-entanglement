@@ -20,7 +20,7 @@ for th in TH:
         parts={'null':abs(n[k]) if n else None}
         for nm,t in var.items():
             x=dR(t,th); parts[nm]=abs(x[k]-b[k]) if x else None
-        got=[p for p in parts.values() if p is not None]; s=max(got)
+        got=[p for p in parts.values() if p is not None]; s=max(got) if got else float("nan")
         miss=[nm for nm,p in parts.items() if p is None]
         print('  %-3s dR %+.5f | null %s chi %s dt %s | sigma %.5f | %.1f sigma%s'%(k,b[k],
               *('%.5f'%parts[x] if parts[x] is not None else '  -   ' for x in ('null','chi256','dt/2')),s,abs(b[k])/s,
