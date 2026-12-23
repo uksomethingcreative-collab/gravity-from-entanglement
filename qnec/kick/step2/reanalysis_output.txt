@@ -1,0 +1,14 @@
+D=-0.5 w=8  e   dR_m +0.00145 (th .4/.6: +0.00145/+0.00108) | null 0.00002 th 0.00018 5pt 0.00021 chi256 0.00016 dt/2 0.00032 | sigma 0.00032 | 4.5 sigma | dt/2 run itself +0.00177
+D=-0.5 w=8  j   dR_m -0.00113 (th .4/.6: -0.00113/-0.00124) | null 0.00001 th 0.00006 5pt 0.00020 chi256 0.00009 dt/2 0.00029 | sigma 0.00029 | 3.8 sigma | dt/2 run itself -0.00083
+D=-0.5 w=8  mix dR_m +0.00017 (th .4/.6: +0.00017/-0.00007) | null 0.00001 th 0.00012 5pt 0.00020 chi256 0.00013 dt/2 0.00031 | sigma 0.00031 | 0.6 sigma | dt/2 run itself +0.00048
+D=+0.5 w=8  e   dR_m -0.00056 (th .4/.6: -0.00056/-0.00057) | null 0.00002 th 0.00000 5pt 0.00010 chi256 0.00012 dt/2 - | sigma 0.00012 | 4.5 sigma  (MISSING dt/2)
+D=+0.5 w=8  j   dR_m -0.00072 (th .4/.6: -0.00072/-0.00145) | null 0.00001 th 0.00036 5pt 0.00010 chi256 0.00010 dt/2 - | sigma 0.00036 | 2.0 sigma  (MISSING dt/2)
+D=+0.5 w=8  mix dR_m -0.00064 (th .4/.6: -0.00064/-0.00100) | null 0.00001 th 0.00018 5pt 0.00010 chi256 0.00001 dt/2 - | sigma 0.00018 | 3.5 sigma  (MISSING dt/2)
+null w=8 dR (Delta=0 vs free eps=1): e +0.00002 j +0.00001 mix +0.00001
+D=-0.5 w=12 e   dR_m +0.00008 (th .4/.6: -0.00040/+0.00061) | null 0.00018 th 0.00050 5pt 0.00001 chi256 0.00083 dt/2 0.00099 | sigma 0.00099 | 0.1 sigma | dt/2 run itself +0.00106
+D=-0.5 w=12 j   dR_m -0.00099 (th .4/.6: -0.00129/-0.00054) | null 0.00007 th 0.00037 5pt 0.00001 chi256 0.00012 dt/2 0.00115 | sigma 0.00115 | 0.9 sigma | dt/2 run itself +0.00016
+D=-0.5 w=12 mix dR_m -0.00045 (th .4/.6: -0.00084/+0.00004) | null 0.00006 th 0.00044 5pt 0.00001 chi256 0.00047 dt/2 0.00107 | sigma 0.00107 | 0.4 sigma | dt/2 run itself +0.00061
+D=+0.5 w=12 e   dR_m -0.00007 (th .4/.6: -0.00035/-0.00004) | null 0.00018 th 0.00015 5pt 0.00000 chi256 - dt/2 - | sigma 0.00018 | 0.4 sigma  (MISSING chi256,dt/2)
+D=+0.5 w=12 j   dR_m +0.00033 (th .4/.6: -0.00069/+0.00061) | null 0.00007 th 0.00065 5pt 0.00000 chi256 - dt/2 - | sigma 0.00065 | 0.5 sigma  (MISSING chi256,dt/2)
+D=+0.5 w=12 mix dR_m +0.00013 (th .4/.6: -0.00052/+0.00028) | null 0.00006 th 0.00040 5pt 0.00000 chi256 - dt/2 - | sigma 0.00040 | 0.3 sigma  (MISSING chi256,dt/2)
+null w=12 dR (Delta=0 vs free eps=1): e -0.00018 j +0.00007 mix -0.00006

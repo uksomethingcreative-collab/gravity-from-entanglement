@@ -139,3 +139,13 @@ The free-chain study (../freechain/RESULTS.md, pre-refereed) showed the step-2 e
 - window: the stored free eps = 1 mix series, as before;
 - sigma: as before (null, chi, dt), plus the |th 0.4 - th 0.6|/2 and |primary - plain 5-point| terms of the free-chain rule.
 Decision rule unchanged ("resolved" = > 3 sigma at >= 2 widths). Both the old and the new numbers will be reported.
+
+## RE-ANALYSIS RESULT with the corrected estimator (23 Dec 2026, 13:55; reanalysis_output.txt)
+Vacuum profiles from fresh DMRG (svac_D*_w*.npz; chi 192, same settings; single-threaded BLAS, which cut the DMRG time from over an hour to 5-7 min: the first attempt was killed after 68 min of two jobs fighting over 2 cores).
+dR_m at th = 0.5 (sigma = max(null, th, 5pt, chi, dt)):
+- w = 8, Delta = -0.5: e +0.00145 (4.5 sigma), j -0.00113 (3.8 sigma), mix +0.00017 (0.6 sigma).
+- w = 8, Delta = +0.5 (no dt/2 run): e -0.00056 (4.5 sigma), j -0.00072 (2.0 sigma), mix -0.00064 (3.5 sigma).
+- w = 12, Delta = -0.5 (full budget): e +0.00008 (0.1 sigma), j -0.00099 (0.9 sigma), mix -0.00045 (0.4 sigma); sigma about 1e-3, set by the dt/2 shift.
+- w = 12, Delta = +0.5 (null and th only): e -0.00007, j +0.00033, mix +0.00013 (0.3-0.5 sigma).
+- Null (Delta = 0 vs exact free chain): w = 8 about 1e-5; w = 12 at most 1.8e-4. Much cleaner than with the old estimator.
+Verdict unchanged: nothing passes "> 3 sigma at >= 2 widths". With the corrected estimator and matched kick strength, the interacting and free chains agree at w = 12 within about 1e-3 for Delta = +-0.5 in all three definitions; at w = 8 there are definition-dependent offsets of order 1e-3 (at Delta = -0.5 of opposite sign in e and j, cancelling in mix) that do not persist to w = 12. Since the free chain's own R - 1 is C/w^2 with C of order 1 (0.009-0.024 at w = 8, 0.005-0.011 at w = 12), the interaction changes R - 1 by at most about 10-20% at these widths.
