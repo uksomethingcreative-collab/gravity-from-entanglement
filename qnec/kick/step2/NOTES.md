@@ -120,3 +120,14 @@ Status: the only surviving candidate is Delta = -0.5 (negative at w = 12 in ever
 ## Delta = -0.5, w = 12, chi 256 (12697 s): the j candidate survives the bond-dimension check
 Matched dR_m(-0.5, w=12) with null + chi sigma (dt/2 running): j -0.00092 (1.7 sigma) / -0.00129 (7.1 sigma) / -0.00126 (17.6 sigma) at th = 0.2 / 0.3 / 0.5; e -0.00047 / -0.00066 / -0.00024 (1.1 / 2.1 / 0.4 sigma); mix -0.00070 / -0.00098 / -0.00075 (10 / 7.4 / 2.4 sigma).
 At the primary window j is > 3 sigma at both widths (w = 8: 49 sigma with the full budget; w = 12: 7.1 sigma, dt/2 pending). If dt/2 does not change it, j at Delta = -0.5 meets the pre-registered "resolved" rule for the matched quantity. e does not resolve at w = 12. No exponent quoted (two widths only).
+
+## STEP 2 VERDICT (23 Dec 2026, 09:30): no interaction effect resolved at two widths
+Delta = -0.5, w = 12, dt/2 (tebd_dt = 0.1, 8 sub-steps; 16604 s, checkpointed; restarted once from scratch before its first checkpoint). Full matched budget (sigma_matched_-0.5_12.txt), th = 0.3: e -0.00066 (0.6 sigma), j -0.00129 (1.1 sigma), mix -0.00098 (0.9 sigma). The dt/2 shift (about 0.0011) is as large as the signal.
+dR_m in the dt/2 run itself, th = 0.2 / 0.3 / 0.5: e +0.0002 / +0.0004 / +0.0005; j -0.0007 / -0.0002 / -0.0004; mix -0.0003 / +0.0001 / +0.0001. The w = 12 "negative in every window" result came mostly from time-step error in the dt = 0.2 run. At w = 8 the dt/2 run agrees with dt = 0.2 (j -0.0018 at th = 0.3 in both).
+
+Verdict under the pre-registered rule (matched reference, as confirmed by Josh):
+- Not resolved. j at Delta = -0.5 is > 3 sigma at w = 8 only; at w = 12 it is 1.1 sigma. No quantity at either Delta passes "> 3 sigma at >= 2 widths". No exponent is quoted.
+- What can be said: with the kick strength matched, R in the interacting XXZ chain agrees with the free chain to within about 1e-3 at w = 12 for Delta = +-0.5 (time-step limited). At w = 8 there is a resolved j-definition offset of about -0.002 at Delta = -0.5, which is much smaller at w = 12 in the more accurate run; consistent with a finite-width correction, not established as one.
+- The pre-registered (unmatched) dR is reported as recorded; it is dominated by the kick-strength mismatch (CORRECTION section above).
+- Caveats: the w = 12 points at Delta = 0 and +0.5 have no dt/2 check; given the -0.5 result, their time-step uncertainty is probably about 1e-3 too.
+- Lessons for any follow-up: match the kick strength (eps = v) from the start; budget for dt/2 at every width (it mattered at w = 12, not at w = 8); checkpointing is in place.

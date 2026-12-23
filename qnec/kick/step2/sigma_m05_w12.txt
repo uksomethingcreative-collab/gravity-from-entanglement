@@ -1,12 +1,12 @@
 th=0.2
-  e   dR +0.00052 | null 0.00015 chi   -    dt   -    | sigma 0.00015 | 3.4 sigma  (MISSING: chi256,dt/2)
-  j   dR +0.00004 | null 0.00019 chi   -    dt   -    | sigma 0.00019 | 0.2 sigma  (MISSING: chi256,dt/2)
-  mix dR +0.00028 | null 0.00002 chi   -    dt   -    | sigma 0.00002 | 15.7 sigma  (MISSING: chi256,dt/2)
+  e   dR +0.00052 | null 0.00015 chi 0.00041 dt 0.00069 | sigma 0.00069 | 0.7 sigma
+  j   dR +0.00004 | null 0.00019 chi 0.00055 dt 0.00019 | sigma 0.00055 | 0.1 sigma
+  mix dR +0.00028 | null 0.00002 chi 0.00007 dt 0.00044 | sigma 0.00044 | 0.6 sigma
 th=0.3
-  e   dR +0.00059 | null 0.00016 chi   -    dt   -    | sigma 0.00016 | 3.6 sigma  (MISSING: chi256,dt/2)
-  j   dR -0.00009 | null 0.00018 chi   -    dt   -    | sigma 0.00018 | 0.5 sigma  (MISSING: chi256,dt/2)
-  mix dR +0.00025 | null 0.00001 chi   -    dt   -    | sigma 0.00001 | 28.1 sigma  (MISSING: chi256,dt/2)
+  e   dR +0.00059 | null 0.00016 chi 0.00031 dt 0.00106 | sigma 0.00106 | 0.6 sigma
+  j   dR -0.00009 | null 0.00018 chi 0.00005 dt 0.00114 | sigma 0.00114 | 0.1 sigma
+  mix dR +0.00025 | null 0.00001 chi 0.00013 dt 0.00110 | sigma 0.00110 | 0.2 sigma
 th=0.5
-  e   dR +0.00117 | null 0.00017 chi   -    dt   -    | sigma 0.00017 | 6.9 sigma  (MISSING: chi256,dt/2)
-  j   dR -0.00002 | null 0.00007 chi   -    dt   -    | sigma 0.00007 | 0.2 sigma  (MISSING: chi256,dt/2)
-  mix dR +0.00058 | null 0.00005 chi   -    dt   -    | sigma 0.00005 | 11.7 sigma  (MISSING: chi256,dt/2)
+  e   dR +0.00117 | null 0.00017 chi 0.00065 dt 0.00075 | sigma 0.00075 | 1.6 sigma
+  j   dR -0.00002 | null 0.00007 chi 0.00003 dt 0.00091 | sigma 0.00091 | 0.0 sigma
+  mix dR +0.00058 | null 0.00005 chi 0.00031 dt 0.00083 | sigma 0.00083 | 0.7 sigma
