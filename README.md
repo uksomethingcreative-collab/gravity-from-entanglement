@@ -1,5 +1,7 @@
 # Lattice tests of entanglement equilibrium and the QNEC
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25572107.svg)](https://doi.org/10.5281/zenodo.25572107)
+
 The questions explored here started from ideas in Josh Butler's book *The Breathing Whole* (gravity as clocks disagreeing; space and gravity from entanglement held in balance). The repository tests those ideas against standard physics; it does not assume them.
 
 Numerical and analytic tests of whether gravity can grow out of entanglement held in balance: tabletop gravity-mediated
