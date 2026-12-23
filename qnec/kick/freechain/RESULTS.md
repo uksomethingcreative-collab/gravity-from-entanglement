@@ -28,3 +28,7 @@ So C_e ≈ 0.78, C_mix ≈ 1.15, C_j ≈ 1.52, with uncertainties of a few per c
 
 ## Consequence for step 2 (TEBD dR)
 The -5/w^2 estimator error is common to both chains and largely cancels in dR, but the cross term depends on each chain's own vacuum entropy profile and need not cancel. Step 2 should be re-analysed with this estimator; that needs the XXZ vacuum S along the cut (one DMRG per Delta and width; the raw TEBD series are saved).
+
+## Extras for the note (extras.py, extras_output.txt; referee/note_draft1/REPORT.md R1, R12)
+- Size of the nonlinear term: removing 6 dS'^2 (cross term kept) shifts R by 0.0067 (w 16), 0.0045 (24), 0.0033 (32), 0.0022 (48) at eps = +1 and by 0.0016 / 0.0008 at eps = 0.25 (w 16 / 32): about 0.11 eps / w, larger than R - 1 itself. Full R is eps-independent to 1e-5 - 8e-5 (mix, eps 0.25 vs 1), so the second-order part of T_kk balances the nonlinear entropy term to about 1.5% (w 16) and 0.4% (w 32). C itself is eps-independent, so it arises at linear order.
+- Weak form: R_weak = v sum dS'' / (2 pi sum T) is not a bound (it flips sign with eps, about +-0.01: the open-boundary cross term is absent from it). With the full S'' it is dominated by the vacuum curvature S''_vac from the open boundary. So the weak form is not cleanly testable in this geometry; no claim is made.
