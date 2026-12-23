@@ -131,3 +131,11 @@ Verdict under the pre-registered rule (matched reference, as confirmed by Josh):
 - The pre-registered (unmatched) dR is reported as recorded; it is dominated by the kick-strength mismatch (CORRECTION section above).
 - Caveats: the w = 12 points at Delta = 0 and +0.5 have no dt/2 check; given the -0.5 result, their time-step uncertainty is probably about 1e-3 too.
 - Lessons for any follow-up: match the kick strength (eps = v) from the start; budget for dt/2 at every width (it mattered at w = 12, not at w = 8); checkpointing is in place.
+
+## DEVIATION, recorded before computing (23 Dec 2026, 12:15): re-analysis of step 2 with the corrected estimator
+The free-chain study (../freechain/RESULTS.md, pre-refereed) showed the step-2 estimator has a -5/w^2 truncation error and drops the vacuum cross term 12 Sv' dS'. The truncation error is common to both chains and should largely cancel in dR; the cross term depends on each chain's own vacuum entropy profile and need not. All saved TEBD runs are re-analysed (no new TEBD) with:
+- estimator: ../freechain/est.py (5-point + Richardson, cross term, th = 0.5 primary, 0.4 / 0.6 systematics), applied identically to the TEBD series and to the matched free reference (eps = v);
+- vacuum profiles: Sv along the moving cut from a fresh DMRG of each (Delta, N) with the same parameters as tebd_kick.py (chi 192), saved as svac_D*_w*.npz; free reference Sv exact;
+- window: the stored free eps = 1 mix series, as before;
+- sigma: as before (null, chi, dt), plus the |th 0.4 - th 0.6|/2 and |primary - plain 5-point| terms of the free-chain rule.
+Decision rule unchanged ("resolved" = > 3 sigma at >= 2 widths). Both the old and the new numbers will be reported.
