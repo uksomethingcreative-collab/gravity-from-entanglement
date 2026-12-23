@@ -13,7 +13,7 @@ For the kick state on the exact free-fermion chain (v = 1), R - 1 = C_def / w^2 
 So C_e ≈ 0.78, C_mix ≈ 1.15, C_j ≈ 1.52, with uncertainties of a few per cent. Values are eps-even parts at th = 0.5, primary estimator (5-point + Richardson, cross term included).
 - Kick strength: eps = 0.25 and 1 agree within sigma at w = 16 and 32 (e.g. mix w = 32: 1.087 / 1.100 for +0.25 / +1).
 - eps-odd parts: at most +-0.09 in w^2 units (j at w = 24-32, a window-edge effect), +-0.003 at w = 48; consistent with zero within sigma.
-- The approach to saturation is the expected lattice (dimension-4) correction, positive (R > 1, the QNEC holds with room to spare) and definition-dependent by a factor of 2 between e and j.
+- The approach to saturation is the expected lattice (dimension-4) correction, definition-dependent by a factor of 2 between e and j. C > 0 means R > 1: since the QNEC says R <= 1, these lattice definitions EXCEED the continuum bound by C/w^2 (corrected 23 Dec 2026; an earlier line here said the opposite). As with the chiral thermal state (../../analytic/), this is a definition-dependent lattice correction, not a QNEC violation: T_kk has no unique lattice definition and the excess vanishes as w grows.
 
 ## What the old numbers were (estimator/RESULTS.md, step2)
 - The old estimator (3-point stencil, stride 2, no cross term, th = 0.3) gave R - 1 of -0.016 to -0.019 at w = 24-48 (eps = +1) and +0.003 to +0.008 (eps = -1). Two artefacts, both found by the pre-referee and confirmed here:
