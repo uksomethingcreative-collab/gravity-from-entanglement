@@ -23,3 +23,15 @@ For the kick state on the exact free-fermion chain (v = 1), how does R - 1 appro
 
 ## Output
 freechain/RESULTS.md with the table, fits, the analytic C_def and a short conclusion, to go into the lattice QNEC note.
+
+## REVISION 1 (23 Dec 2026, after the pre-referee referee/plan_freechain/REPORT.md, BEFORE any free-chain production run)
+All seven required changes adopted:
+1. Cross term: numerator uses full S minus the vacuum's own expression, L = dS'' + 6 dS'^2 + 12 Sv' dS' (est.py). R is reported with and without it.
+2. Derivatives: 5-point stencils on the same-parity sub-grid, with Richardson in stride as the PRIMARY estimator (smallest CFT-control error); plain 5-point as cross-check. The CFT-data control (cft_control.py; exact saturating CFT data through the same estimator) is run at every w and enters sigma. Measured control error, primary, th = 0.5: -6.4e-3, -7.5e-4, -1.8e-4, -3.1e-5, -1.1e-5, -2.8e-6 at w = 8, 12, 16, 24, 32, 48. Requirement: |control| < 10% of the signal at each w used for conclusions (expected to fail at w = 8; w = 8 reported but not used for "settled").
+3. Both signs of eps: eps = +-1 at every w; +-0.25 at w = 16 and 32. eps-even and eps-odd parts reported. No surviving eps^2 piece expected.
+4. Threshold 0.5 primary; 0.4 and 0.6 systematics.
+5. Estimator B dropped.
+6. sigma(w) = max(offset spread over 4 offsets, |th 0.4 - th 0.6|/2, |primary - plain 5-point|, |CFT control|). "Settled": w^2 (R-1) constant within 2 sigma or 5% over the last three widths, and the a/w coefficient of a fit a/w + b/w^2 + c/w^3 consistent with zero. Main fit forms: a/w^2 + b/w^3 + c/w^4, separately for eps-even and eps-odd parts.
+7. The write-up will state that at fixed eps and large w this is a linear-response (first law + Bisognano-Wichmann) test; the 6 S'^2 term enters only at relative order eps/w.
+Widths: 8, 12, 16, 24, 32, 48 (64 optional). Raw series (dS, Sv, Te, Tj per offset) are saved so estimators can be re-applied without recomputing.
+Optional items (eps proportional to w, integrated estimator, T_kk^BW definition) deferred until the main result is in.

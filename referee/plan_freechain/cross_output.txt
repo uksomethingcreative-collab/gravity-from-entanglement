@@ -1,0 +1,10 @@
+w=8 eps=+1.0 mix th=0.5: R-1 plain -0.07142 with cross -0.05889; minus CFT-est err, x w^2: plain +0.55 cross +1.35
+w=8 eps=-1.0 mix th=0.5: R-1 plain -0.05324 with cross -0.06064; minus CFT-est err, x w^2: plain +1.71 cross +1.24
+w=12 eps=+1.0 mix th=0.5: R-1 plain -0.03908 with cross -0.02675; minus CFT-est err, x w^2: plain -0.55 cross +1.22
+w=12 eps=-1.0 mix th=0.5: R-1 plain -0.01869 with cross -0.02708; minus CFT-est err, x w^2: plain +2.38 cross +1.17
+w=16 eps=+1.0 mix th=0.5: R-1 plain -0.02766 with cross -0.01514; minus CFT-est err, x w^2: plain -2.00 cross +1.20
+w=16 eps=-1.0 mix th=0.5: R-1 plain -0.00599 with cross -0.01506; minus CFT-est err, x w^2: plain +3.54 cross +1.22
+w=24 eps=+1.0 mix th=0.5: R-1 plain -0.01896 with cross -0.00650; minus CFT-est err, x w^2: plain -5.91 cross +1.27
+w=24 eps=-1.0 mix th=0.5: R-1 plain +0.00244 with cross -0.00667; minus CFT-est err, x w^2: plain +6.42 cross +1.17
+
+[exited with code 0]
