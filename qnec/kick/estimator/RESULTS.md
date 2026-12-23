@@ -21,3 +21,5 @@ Free fermions in the scan geometry (v = 1), unit-step width grid. Goal: a smooth
 - The asymptotic exponent is NOT settled. The data look like a slow 1/w tail plus a 1/w^2 piece, but that is not established; the 1/w piece could be an estimator artefact (a fixed lattice step relative to w).
 
 **Plan for step 2 (to be pre-checked).** Measure dR(w) = R_TEBD(Delta, w) - R_free(v(Delta), w) using the same geometry, the same kick offset and this estimator, so that offset and estimator effects largely cancel in the difference. Then only one TEBD run is needed per point.
+
+**SUPERSEDED (23 Dec 2026):** the |R-1| values and exponents above are dominated by two estimator artefacts (a -5/w^2 truncation error and a dropped vacuum cross term). See ../freechain/RESULTS.md: with a corrected estimator R - 1 = C/w^2 with C ≈ 0.78 (e), 1.15 (mix), 1.52 (j) and no 1/w term.

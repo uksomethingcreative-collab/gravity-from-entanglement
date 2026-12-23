@@ -1,0 +1,11 @@
+done raw_w8_eps+1.00.npz 3s
+done raw_w8_eps-1.00.npz 3s
+done raw_w12_eps+1.00.npz 11s
+done raw_w12_eps-1.00.npz 11s
+done raw_w16_eps+1.00.npz 26s
+done raw_w16_eps-1.00.npz 18s
+done raw_w24_eps+1.00.npz 75s
+done raw_w24_eps-1.00.npz 73s
+done raw_w16_eps+0.25.npz 21s
+done raw_w16_eps-0.25.npz 20s
+done raw_w48_eps+1.00.npz 975s

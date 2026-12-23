@@ -1,0 +1,5 @@
+done raw_w32_eps+1.00.npz 255s
+done raw_w32_eps-1.00.npz 208s
+done raw_w32_eps+0.25.npz 222s
+done raw_w32_eps-0.25.npz 223s
+done raw_w48_eps-1.00.npz 978s
