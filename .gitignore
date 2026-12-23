@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 # raw series (*.npz) are small and kept for reproducibility
+qnec/kick/step2/ckpt/

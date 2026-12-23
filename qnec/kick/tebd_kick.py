@@ -21,7 +21,11 @@ def current_terms(D):
         co=np.trace(O.conj().T@Jm)/nrm
         if abs(co)>1e-12: terms.append((co,[(names[a],0),(names[b],1),(names[c],2)]))
     return terms
-def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None,return_raw=False,tebd_dt=0.2):
+def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None,return_raw=False,tebd_dt=0.2,ckpt=None,ckpt_every=4):
+    # ckpt: file path. If given, the state and the samples so far are pickled every ckpt_every samples (and after the
+    # kick + t0 evolution), and a run with the same path resumes from the last save. Each sample starts a fresh TEBD
+    # engine, so a resumed run does exactly the same arithmetic as an uninterrupted one. (Added 23 Dec 2026.)
+    import pickle, os
     v=vel(D); x0=N//3 if x0 is None else x0; t0=3*w+10; xc0=int(x0+v*t0+5*w); nst=10*w//2+4
     base=dict(L=N,Jxx=1.,Jz=D,hz=0.,bc_MPS='finite',conserve='Sz')
     M=XXZChain(base); sites=M.lat.mps_sites()
@@ -35,15 +39,26 @@ def run(N,D,w,eps=1.0,chi=64,dt_per=4,diffsteps=(1,2),verbose=True,x0=None,retur
             ops=[(o,b+i) for o,i in tl if o!='Id']
             tot+=co*ps.expectation_value_term(ops) if ops else co
         return np.real(tot)
-    jv_vac={b:jcur(psi,b) for b in range(N-2)}
-    f=np.exp(-((np.arange(N-1)+0.5)-x0)**2/(2*w**2))
-    Mk=XXZChain(dict(base,Jxx=f,Jz=D*f))
     tp={'order':4,'trunc_params':{'chi_max':chi,'svd_min':1e-12}}
-    ph=psi.copy()
-    eng=tebd.TEBDEngine(ph,Mk,dict(tp,dt=eps/20,N_steps=20)); eng.run()
-    eng=tebd.TEBDEngine(ph,M,dict(tp,dt=tebd_dt,N_steps=int(round(t0/tebd_dt)))); eng.run()
-    S=[];T={'e':[],'j':[]}; dtn=(1/v)/dt_per
-    for n in range(nst):
+    S=[];T={'e':[],'j':[]}; dtn=(1/v)/dt_per; n0=0
+    def save(n_done):
+        tmp=ckpt+'.tmp'
+        with open(tmp,'wb') as fh: pickle.dump(dict(ph=ph,S=S,T=T,n=n_done,Sv=Sv,ebv=ebv,jv_vac=jv_vac),fh)
+        os.replace(tmp,ckpt)
+    if ckpt and os.path.exists(ckpt):
+        with open(ckpt,'rb') as fh: c=pickle.load(fh)
+        ph,S,T,n0,Sv,ebv,jv_vac=c['ph'],c['S'],c['T'],c['n'],c['Sv'],c['ebv'],c['jv_vac']
+        if verbose: print('resumed from %s at sample %d of %d'%(ckpt,n0,nst),flush=True)
+    else: jv_vac={b:jcur(psi,b) for b in range(N-2)}
+    if n0==0:
+        f=np.exp(-((np.arange(N-1)+0.5)-x0)**2/(2*w**2))
+        Mk=XXZChain(dict(base,Jxx=f,Jz=D*f))
+        ph=psi.copy()
+        eng=tebd.TEBDEngine(ph,Mk,dict(tp,dt=eps/20,N_steps=20)); eng.run()
+        eng=tebd.TEBDEngine(ph,M,dict(tp,dt=tebd_dt,N_steps=int(round(t0/tebd_dt)))); eng.run()
+        if ckpt: save(0)
+    for n in range(n0,nst):
+        if ckpt and n>n0 and n%ckpt_every==0: save(n)
         if n>0:
             eng=tebd.TEBDEngine(ph,M,dict(tp,dt=dtn,N_steps=dt_per)); eng.run()
         xc=xc0-n; Sx=ph.entanglement_entropy(); eb=M.bond_energies(ph)
