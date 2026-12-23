@@ -11,6 +11,6 @@ Idea and direction: Josh Butler. Calculations and code: Claude (Anthropic). Ever
 explicit toy; the open question (why the balance holds) is stated in the note. The note was revised on 20 December 2026 after an
 independent referee check (`referee/`) and an extended-precision rerun (`precision/`): several earlier claims were corrected or withdrawn.
 
-Version 1.0 (20 December 2026). Later, in-progress work on lattice tests of the QNEC lives in `qnec/` (status in NOTE.md).
+Version 1.1 (23 December 2026): adds the lattice QNEC study, written up in [qnec/Lattice_tests_of_the_2D_QNEC_with_kick_states.pdf](qnec/Lattice_tests_of_the_2D_QNEC_with_kick_states.pdf) (status and summary in NOTE.md). Version 1.0 (20 December 2026) covered entanglement equilibrium.
 
 Python 3; see requirements.txt (numpy, scipy, sympy, mpmath; TeNPy for the interacting runs). Each script runs standalone; outputs in `*_output.txt`.

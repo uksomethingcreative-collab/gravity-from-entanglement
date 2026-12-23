@@ -151,14 +151,12 @@ Reading this as evidence that every place keeps its own clock (many-fingered tim
 - **Possibly new (modest).** A flat-space framing that sets Jacobson's equilibrium on expectation values against its operator form, and compares the two on BMV and Page–Geilker. No paper found, but the search was not exhaustive. The illustrative scripts (`law_vs_tendency.py`, `law_implies_branches.py`) build their key outcomes in; they illustrate, not test.
 
 
-## QNEC work (after v1.0) -- IN PROGRESS, not refereed as a whole
-Lattice tests of the 1+1D quantum null energy condition (QNEC), 2 pi <T_kk> >= S'' + (6/c)(S')^2. Each folder has its own RESULTS/referee notes.
-- `qnec/` : free-fermion ring, moving wave packet. The bound holds for single-particle states, with a large gap; claims about the tails and 'violations' were withdrawn after the referee check.
-- `qnec/analytic/` : chiral thermal state, R = 1 + (7 pi^2/30) kappa T^2 (exact; verified). The 'lattice violation' framing is WITHDRAWN: the result depends on the lattice definition of T_kk (it vanishes with the crystal-momentum definition), and a Lorentz-invariant theory shows the same effect. Textbook Sommerfeld physics.
-- `qnec/kick/` : smooth 'kick' states (CFT-saturating) on free and interacting (XXZ, TeNPy) chains, run under a pre-registered plan.
-  R -> 1 as the kick widens for every interaction strength tested. No interaction effect is resolved; this is a null result (scan/SUMMARY.md).
-- `qnec/kick/estimator/`, `qnec/kick/step2/` : a better estimator, and a matched interacting-minus-free comparison that aims to bound any interaction effect. Ongoing; the null check is being debugged (see step2/NOTES.md).
-- Novelty: a keyword search (referee/citation_search/REPORT.md) found no lattice or spin-chain QNEC numerics. Kibe & Roy 2503.17448 list spin-chain tests as future work. An INSPIRE citation-graph scan (497 papers citing the key QNEC references, 22 Dec 2026) also found no lattice or spin-chain QNEC test; closest: 2611.17645 (entanglement-to-stress on the Ising chain) and 1802.02584 (conjectured QNEC saturation in interacting theories). No novelty is claimed until the work is complete. To cite: Wall 1701.03196; Bousso et al. 1506.02669; Balakrishnan et al. 1706.09432; Malik 1910.07594; Kibe & Roy 2503.17448; Fliss & Rolph 2510.26247; Mezei & Virrueta 1909.00919; Leichenauer et al. 1802.02584; Kim, Park & Yoo 2611.17645.
+## QNEC work (v1.1, 23 December 2026)
+Lattice tests of the 1+1D quantum null energy condition (QNEC), 2 pi <T_kk> >= S'' + (6/c)(S')^2. **Written up, refereed twice, in [qnec/Lattice_tests_of_the_2D_QNEC_with_kick_states.pdf](qnec/Lattice_tests_of_the_2D_QNEC_with_kick_states.pdf)** (referee reports: referee/note_draft1, referee/note_draft2).
+- Free chain (`qnec/kick/freechain/`): for kick states R - 1 = +C/w^2, C ≈ 0.78 (e), 1.15 (mix), 1.52 (j), no 1/w term, independent of kick strength; with these lattice definitions of T_kk the continuum bound is exceeded by a definition-dependent lattice correction that vanishes as w grows. The second-order structure (6 S'^2) is balanced to 0.4-1.5%.
+- Interacting XXZ chains, Delta = +-0.5 (`qnec/kick/step2/`): with matched kick strength, no interaction effect resolved at two widths; agreement within about 1e-3 at w = 12.
+- Earlier QNEC folders: `qnec/` (free-fermion ring, single-particle packets; withdrawn tail claims), `qnec/analytic/` (chiral thermal state, R = 1 + (7 pi^2/30) kappa T^2, definition-dependent; 'lattice violation' framing withdrawn), `qnec/kick/scan/` and `qnec/kick/estimator/` (superseded by freechain/ and the step-2 re-analysis; kept for the record of corrections).
+- Novelty: we are not aware of an earlier lattice or spin-chain QNEC test (INSPIRE citation-graph title scan of 497 papers, 22 Dec 2026; referee/citation_search/REPORT.md). Evidence, not proof.
 
 ## Literature context
 
